@@ -1,0 +1,127 @@
+{
+ "label": "Seac275aa",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "cd0c990f837734cbdc6bde8a0fb9c5e94ce82a0639fbaad0399a3c6704158b95",
+ "tokens": {
+  "input_tokens": 2474,
+  "output_tokens": 609,
+  "total_tokens": 3083
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹拒绝六国使团就埃博拉风险提出的关切",
+   "summary_zh": "南苏丹外交部11月13日发表声明，拒绝德国、日本、荷兰、挪威、英国和美国六国使团就埃博拉疫情风险提出的关切，称该国尚未确认任何病例。六国使团此前联合声明警告南苏丹暴发埃博拉风险较高，并呼吁政府增加卫生领域投入、确保人道组织通行无阻。世卫组织表示南苏丹尚未记录确诊病例，但已将病毒输入风险上调至99%，并加强边境监测与实验室准备。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "South Sudan"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹政府拒绝六国使团就埃博拉疫情风险提出的关切，称该国未确认任何病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan’s government has rejected concerns raised by six Western and Asian diplomatic missions over the risk of an Ebola outbreak, saying no cases have been confirmed in the country"
+    },
+    {
+     "fact": "德国、日本、荷兰、挪威、英国和美国六国使馆发表联合声明，对南苏丹埃博拉暴发高风险表示关切",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The response followed a joint statement by the embassies of Germany, Japan, the Netherlands, Norway, the United Kingdom and the United States, which expressed concern about the high risk of an Ebola outbreak in South Sudan."
+    },
+    {
+     "fact": "世卫组织称南苏丹埃博拉输入风险在10月评估中升至99%",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the WHO said the risk of Ebola being imported into South Sudan had risen to 99% in its October assessment"
+    },
+    {
+     "fact": "世卫组织表示南苏丹尚未记录确诊病例，截至10月30日已记录76例疑似埃博拉警报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The WHO said South Sudan had not recorded a confirmed case but had strengthened surveillance... It reported that 76 suspected Ebola alerts had been recorded by October 30."
+    },
+    {
+     "fact": "刚果（金）截至11月3日报告10668例确诊病例和5198例死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the DRC had reported 10,668 confirmed cases and 5,198 deaths as of November 3"
+    }
+   ],
+   "uncertainties": [
+    "南苏丹是否会出现确诊病例尚不确定，世卫组织评估输入风险高达99%",
+    "六国使团声明未声称南苏丹已确认疫情暴发，仅警告风险",
+    "该报道为单一来源（Radio Tamazuj），尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹拒绝六国使团就埃博拉风险提出的关切",
+   "summary_zh": "南苏丹外交部11月13日发表声明，拒绝德国、日本、荷兰、挪威、英国和美国六国使团就埃博拉疫情风险提出的关切，称该国尚未确认任何病例。六国使团此前联合声明警告南苏丹暴发埃博拉风险较高，并呼吁政府增加卫生领域投入、确保人道组织通行无阻。世卫组织表示南苏丹尚未记录确诊病例，但已将病毒输入风险上调至99%，并加强边境监测与实验室准备。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "South Sudan"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹政府拒绝六国使团就埃博拉疫情风险提出的关切，称该国未确认任何病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan’s government has rejected concerns raised by six Western and Asian diplomatic missions over the risk of an Ebola outbreak, saying no cases have been confirmed in the country"
+    },
+    {
+     "fact": "德国、日本、荷兰、挪威、英国和美国六国使馆发表联合声明，对南苏丹埃博拉暴发高风险表示关切",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The response followed a joint statement by the embassies of Germany, Japan, the Netherlands, Norway, the United Kingdom and the United States, which expressed concern about the high risk of an Ebola outbreak in South Sudan."
+    },
+    {
+     "fact": "世卫组织称南苏丹埃博拉输入风险在10月评估中升至99%",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the WHO said the risk of Ebola being imported into South Sudan had risen to 99% in its October assessment"
+    },
+    {
+     "fact": "世卫组织表示南苏丹尚未记录确诊病例，截至10月30日已记录76例疑似埃博拉警报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The WHO said South Sudan had not recorded a confirmed case but had strengthened surveillance... It reported that 76 suspected Ebola alerts had been recorded by October 30."
+    },
+    {
+     "fact": "刚果（金）截至11月3日报告10668例确诊病例和5198例死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the DRC had reported 10,668 confirmed cases and 5,198 deaths as of November 3"
+    }
+   ],
+   "uncertainties": [
+    "南苏丹是否会出现确诊病例尚不确定，世卫组织评估输入风险高达99%",
+    "六国使团声明未声称南苏丹已确认疫情暴发，仅警告风险",
+    "该报道为单一来源（Radio Tamazuj），尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_ae4cfc23eac275aa",
+ "disease_event_id": null,
+ "country_code": "SS"
+}

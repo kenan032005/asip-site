@@ -1,0 +1,117 @@
+{
+ "label": "S6639bd5a",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "20e49ddbc8334ff19e0b71d074e2645400c2c238c474233b939a3a657d3cb7c4",
+ "tokens": {
+  "input_tokens": 2636,
+  "output_tokens": 532,
+  "total_tokens": 3168
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：两名男子因涉博科圣地案件被还押候审",
+   "summary_zh": "乍得恩贾梅纳法院将两名男子还押候审，二人被控诈骗及与博科圣地存在关联。据庭审披露，主要被告涉嫌收受安全部门官员钱款以换取博科圣地动向情报，但未能提供可靠信息。两名被告均否认与恐怖组织有任何牵连，法院认为调查尚不完整，决定继续羁押并补充侦查。",
+   "event_type": "terrorism",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "恩贾梅纳大审法院",
+    "raw_text": "N'Djamena, Tribunal de grande instance de N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳法院将两名涉博科圣地案件的男子还押候审",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Deux hommes poursuivis pour escroquerie et liens présumés avec Boko Haram ont été renvoyés en détention provisoire par le tribunal de N'Djamena."
+    },
+    {
+     "fact": "主要被告被指收受安全部门官员钱款以换取博科圣地动向情报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le principal prévenu aurait perçu des sommes d'argent d'un chef de service de sécurité en contrepartie d'informations stratégiques relatives aux mouvements de Boko Haram"
+    },
+    {
+     "fact": "两名被告在庭上均否认与恐怖活动有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les deux co-prévenus ont catégoriquement nié toute implication, directe ou indirecte, dans des activités terroristes ou des actes de subversion"
+    },
+    {
+     "fact": "法院认为调查保障不足，决定继续羁押并补充侦查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la juridiction a estimé que les garanties d'une instruction complète faisaient défaut. En conséquence, la juge a ordonné le maintien en détention provisoire des deux individus."
+    }
+   ],
+   "uncertainties": [
+    "与博科圣地的关联属指控和推定，尚未经法院判决确认",
+    "主要被告所称情报来源及联系方式缺乏物证",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：两名男子因涉博科圣地案件被还押候审",
+   "summary_zh": "乍得恩贾梅纳法院将两名男子还押候审，二人被控诈骗及与博科圣地存在关联。据庭审披露，主要被告涉嫌收受安全部门官员钱款以换取博科圣地动向情报，但未能提供可靠信息。两名被告均否认与恐怖组织有任何牵连，法院认为调查尚不完整，决定继续羁押并补充侦查。",
+   "event_type": "terrorism",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "恩贾梅纳大审法院",
+    "raw_text": "N'Djamena, Tribunal de grande instance de N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳法院将两名涉博科圣地案件的男子还押候审",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Deux hommes poursuivis pour escroquerie et liens présumés avec Boko Haram ont été renvoyés en détention provisoire par le tribunal de N'Djamena."
+    },
+    {
+     "fact": "主要被告被指收受安全部门官员钱款以换取博科圣地动向情报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le principal prévenu aurait perçu des sommes d'argent d'un chef de service de sécurité en contrepartie d'informations stratégiques relatives aux mouvements de Boko Haram"
+    },
+    {
+     "fact": "两名被告在庭上均否认与恐怖活动有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les deux co-prévenus ont catégoriquement nié toute implication, directe ou indirecte, dans des activités terroristes ou des actes de subversion"
+    },
+    {
+     "fact": "法院认为调查保障不足，决定继续羁押并补充侦查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la juridiction a estimé que les garanties d'une instruction complète faisaient défaut. En conséquence, la juge a ordonné le maintien en détention provisoire des deux individus."
+    }
+   ],
+   "uncertainties": [
+    "与博科圣地的关联属指控和推定，尚未经法院判决确认",
+    "主要被告所称情报来源及联系方式缺乏物证",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_3c1427076639bd5a",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
