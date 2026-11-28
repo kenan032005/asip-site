@@ -1,0 +1,105 @@
+{
+ "label": "S76412e00",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "dc6a6d0f332dd18360107ab9b3a5d449efdbac8b1ab493f6deefd5e891f77c08",
+ "tokens": {
+  "input_tokens": 2343,
+  "output_tokens": 459,
+  "total_tokens": 2802
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克卫生部需逾3500万美元重建马普托中央医院肿瘤科",
+   "summary_zh": "莫桑比克卫生部长表示，马普托中央医院（HCM）肿瘤科大楼因11月1日火灾加剧损毁，已无法继续使用，将拆除重建。政府称正筹措资源，重建预算略高于3500万美元，用于更换被毁设备并新建大楼。目前肿瘤诊疗服务暂移至皮肤科设施，并计划临时转至马普托市Polana Caniço综合医院。该报道为单一来源。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "马普托中央医院肿瘤科",
+    "raw_text": "Hospital Central de Maputo (HCM), Serviço de Oncologia"
+   },
+   "key_facts": [
+    {
+     "fact": "马普托中央医院肿瘤科大楼因11月1日大火损毁严重，将不再复用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o edifício do Serviço de Oncologia do Hospital Central de Maputo (HCM) não será reaproveitado, devido ao nível de degradação agravado pelo incêndio de 1 de Novembro"
+    },
+    {
+     "fact": "重建预算略高于3500万美元，用于更换设备并新建大楼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o orçamento está avaliado em pouco mais de 35 milhões de dólares norte-americanos"
+    },
+    {
+     "fact": "肿瘤诊疗服务目前暂在皮肤科设施提供，并计划临时转至Polana Caniço综合医院",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Actualmente, os serviços de oncologia estão a ser prestados nas instalações da Dermatologia. Entretanto, o MISAU pretende transferir temporariamente esses serviços para o Hospital Geral de Polana Caniço"
+    }
+   ],
+   "uncertainties": [
+    "重建资金筹措进展尚未证实",
+    "报道为单一来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克卫生部需逾3500万美元重建马普托中央医院肿瘤科",
+   "summary_zh": "莫桑比克卫生部长表示，马普托中央医院（HCM）肿瘤科大楼因11月1日火灾加剧损毁，已无法继续使用，将拆除重建。政府称正筹措资源，重建预算略高于3500万美元，用于更换被毁设备并新建大楼。目前肿瘤诊疗服务暂移至皮肤科设施，并计划临时转至马普托市Polana Caniço综合医院。该报道为单一来源。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "马普托中央医院肿瘤科",
+    "raw_text": "Hospital Central de Maputo (HCM), Serviço de Oncologia"
+   },
+   "key_facts": [
+    {
+     "fact": "马普托中央医院肿瘤科大楼因11月1日大火损毁严重，将不再复用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o edifício do Serviço de Oncologia do Hospital Central de Maputo (HCM) não será reaproveitado, devido ao nível de degradação agravado pelo incêndio de 1 de Novembro"
+    },
+    {
+     "fact": "重建预算略高于3500万美元，用于更换设备并新建大楼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o orçamento está avaliado em pouco mais de 35 milhões de dólares norte-americanos"
+    },
+    {
+     "fact": "肿瘤诊疗服务目前暂在皮肤科设施提供，并计划临时转至Polana Caniço综合医院",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Actualmente, os serviços de oncologia estão a ser prestados nas instalações da Dermatologia. Entretanto, o MISAU pretende transferir temporariamente esses serviços para o Hospital Geral de Polana Caniço"
+    }
+   ],
+   "uncertainties": [
+    "重建资金筹措进展尚未证实",
+    "报道为单一来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_1421888576412e00",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
