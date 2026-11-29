@@ -1,0 +1,135 @@
+{
+ "label": "Sc0878bff",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "f7619c2d780b844682b80214e2dc47ac81ab2aa9040e1f0e349c19fd5c83c0c0",
+ "tokens": {
+  "input_tokens": 2833,
+  "output_tokens": 792,
+  "total_tokens": 3625
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情：世卫组织对武装袭击影响抗疫表示担忧",
+   "summary_zh": "世界卫生组织表示，刚果（金）东部的不安全局势已成为抗击埃博拉疫情的主要障碍之一。据世卫组织称，此前一周，武装组织ADF袭击了北基伍省一处村镇，目标包括多个卫生中心，导致数千人流离失所，其中包括密切接触者。2026年11月5日，贝尼以西60公里的Cantine-Aloya村三处卫生中心遭洗劫和破坏，三名医护人员死亡，三名确诊病例和1000名密切接触者下落不明。世卫组织记录显示，疫情暴发六个月以来已发生81起针对卫生中心或医护人员的袭击；官方数据显示，超过11000例确诊病例和5387例死亡，26个省份中有8个受影响。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "北基伍省",
+    "city": "贝尼",
+    "site": "Cantine-Aloya村",
+    "raw_text": "localité de Cantine-Aloya, à 60 kilomètres à l’ouest de Beni, dans le nord-est de la République démocratique du Congo"
+   },
+   "key_facts": [
+    {
+     "fact": "世卫组织称刚果（金）东部不安全局势已成为抗击埃博拉疫情的主要障碍之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’insécurité dans l’est de la RDC est devenue l’un des plus importants obstacles à la riposte contre Ebola"
+    },
+    {
+     "fact": "武装组织ADF此前一周袭击北基伍省一处村镇，目标包括多个卫生中心，导致数千人流离失所",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "une attaque menée par le groupe armé ADF sur une localité du Nord-Kivu a ciblé plusieurs centres de santé et provoqué le déplacement de milliers de personnes, dont des cas contacts"
+    },
+    {
+     "fact": "2026年11月5日，贝尼以西60公里的Cantine-Aloya村三处卫生中心遭洗劫和破坏，三名医护人员死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois centres de santé ont été pillés et détruits le 5 novembre 2026 dans la localité de Cantine-Aloya, à 60 kilomètres à l’ouest de Beni"
+    },
+    {
+     "fact": "据世卫组织称，三名确诊病例和1000名密切接触者在此次事件中下落不明",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "trois cas confirmés d’Ebola ont également disparu à cette occasion, ainsi que 1 000 cas contacts"
+    },
+    {
+     "fact": "世卫组织记录显示，疫情暴发六个月以来已发生81起针对卫生中心或医护人员的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’organisation a enregistré 81 attaques contre des centres de santé ou du personnel de santé, depuis le début de l’épidémie, il y a six mois"
+    },
+    {
+     "fact": "官方数据显示，超过11000例确诊病例和5387例死亡，26个省份中有8个受影响",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les derniers chiffres officiels font état de plus de 11 000 cas confirmés et 5 387 décès, avec 8 provinces sur 26 du pays qui sont touchées"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（RFI）报道，尚缺乏交叉验证",
+    "三名确诊病例和1000名密切接触者下落不明的说法来自世卫组织，尚未获独立确认"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情：世卫组织对武装袭击影响抗疫表示担忧",
+   "summary_zh": "世界卫生组织表示，刚果（金）东部的不安全局势已成为抗击埃博拉疫情的主要障碍之一。据世卫组织称，此前一周，武装组织ADF袭击了北基伍省一处村镇，目标包括多个卫生中心，导致数千人流离失所，其中包括密切接触者。2026年11月5日，贝尼以西60公里的Cantine-Aloya村三处卫生中心遭洗劫和破坏，三名医护人员死亡，三名确诊病例和1000名密切接触者下落不明。世卫组织记录显示，疫情暴发六个月以来已发生81起针对卫生中心或医护人员的袭击；官方数据显示，超过11000例确诊病例和5387例死亡，26个省份中有8个受影响。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "北基伍省",
+    "city": "贝尼",
+    "site": "Cantine-Aloya村",
+    "raw_text": "localité de Cantine-Aloya, à 60 kilomètres à l’ouest de Beni, dans le nord-est de la République démocratique du Congo"
+   },
+   "key_facts": [
+    {
+     "fact": "世卫组织称刚果（金）东部不安全局势已成为抗击埃博拉疫情的主要障碍之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’insécurité dans l’est de la RDC est devenue l’un des plus importants obstacles à la riposte contre Ebola"
+    },
+    {
+     "fact": "武装组织ADF此前一周袭击北基伍省一处村镇，目标包括多个卫生中心，导致数千人流离失所",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "une attaque menée par le groupe armé ADF sur une localité du Nord-Kivu a ciblé plusieurs centres de santé et provoqué le déplacement de milliers de personnes, dont des cas contacts"
+    },
+    {
+     "fact": "2026年11月5日，贝尼以西60公里的Cantine-Aloya村三处卫生中心遭洗劫和破坏，三名医护人员死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois centres de santé ont été pillés et détruits le 5 novembre 2026 dans la localité de Cantine-Aloya, à 60 kilomètres à l’ouest de Beni"
+    },
+    {
+     "fact": "据世卫组织称，三名确诊病例和1000名密切接触者在此次事件中下落不明",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "trois cas confirmés d’Ebola ont également disparu à cette occasion, ainsi que 1 000 cas contacts"
+    },
+    {
+     "fact": "世卫组织记录显示，疫情暴发六个月以来已发生81起针对卫生中心或医护人员的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’organisation a enregistré 81 attaques contre des centres de santé ou du personnel de santé, depuis le début de l’épidémie, il y a six mois"
+    },
+    {
+     "fact": "官方数据显示，超过11000例确诊病例和5387例死亡，26个省份中有8个受影响",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les derniers chiffres officiels font état de plus de 11 000 cas confirmés et 5 387 décès, avec 8 provinces sur 26 du pays qui sont touchées"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（RFI）报道，尚缺乏交叉验证",
+    "三名确诊病例和1000名密切接触者下落不明的说法来自世卫组织，尚未获独立确认"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_af91eb7bc0878bff",
+ "disease_event_id": null,
+ "country_code": "CD"
+}

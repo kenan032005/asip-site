@@ -1,0 +1,115 @@
+{
+ "label": "S88c89fcd",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "c5ba2e5050ca7c56bf6015d80c7d8b8bbe19440d2fcb5b77d4cfb4c2f30d3858",
+ "tokens": {
+  "input_tokens": 2722,
+  "output_tokens": 493,
+  "total_tokens": 3215
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "俄罗斯驻美大使达尔奇耶夫逝世",
+   "summary_zh": "俄罗斯驻美国大使亚历山大·达尔奇耶夫于2026年11月11日星期三在莫斯科去世，享年66岁。俄罗斯外交部宣布了这一消息，其发言人扎哈罗娃称其患有慢性疾病，但未说明具体病因。美国国务院已向大使家属和亲友致哀。达尔奇耶夫自2025年3月起担任驻美大使，任内正值俄美恢复直接接触。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "俄罗斯驻美国大使亚历山大·达尔奇耶夫于2026年11月11日在莫斯科去世，享年66岁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’ambassadeur de Russie aux États-Unis, Alexandre Darchiev, est mort mercredi 11 novembre 2026 à Moscou, à l’âge de 66 ans."
+    },
+    {
+     "fact": "俄罗斯外交部发言人扎哈罗娃称其患有慢性疾病，但未说明具体病因",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La porte-parole de la diplomatie russe, Maria Zakharova, a évoqué une maladie chronique, sans en préciser la nature."
+    },
+    {
+     "fact": "美国国务院向大使家属和亲友致哀",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le département d’État américain a adressé ses condoléances à la famille et aux proches de l’ambassadeur."
+    },
+    {
+     "fact": "达尔奇耶夫自2025年3月起担任俄罗斯驻美大使",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère russe des Affaires étrangères a annoncé son décès alors que le diplomate occupait depuis mars 2025 l’un des postes centraux des relations entre Moscou et Washington."
+    }
+   ],
+   "uncertainties": [
+    "死因仅由俄方称为慢性疾病，具体病因尚未公布",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "俄罗斯驻美大使达尔奇耶夫逝世",
+   "summary_zh": "俄罗斯驻美国大使亚历山大·达尔奇耶夫于2026年11月11日星期三在莫斯科去世，享年66岁。俄罗斯外交部宣布了这一消息，其发言人扎哈罗娃称其患有慢性疾病，但未说明具体病因。美国国务院已向大使家属和亲友致哀。达尔奇耶夫自2025年3月起担任驻美大使，任内正值俄美恢复直接接触。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "俄罗斯驻美国大使亚历山大·达尔奇耶夫于2026年11月11日在莫斯科去世，享年66岁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’ambassadeur de Russie aux États-Unis, Alexandre Darchiev, est mort mercredi 11 novembre 2026 à Moscou, à l’âge de 66 ans."
+    },
+    {
+     "fact": "俄罗斯外交部发言人扎哈罗娃称其患有慢性疾病，但未说明具体病因",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La porte-parole de la diplomatie russe, Maria Zakharova, a évoqué une maladie chronique, sans en préciser la nature."
+    },
+    {
+     "fact": "美国国务院向大使家属和亲友致哀",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le département d’État américain a adressé ses condoléances à la famille et aux proches de l’ambassadeur."
+    },
+    {
+     "fact": "达尔奇耶夫自2025年3月起担任俄罗斯驻美大使",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère russe des Affaires étrangères a annoncé son décès alors que le diplomate occupait depuis mars 2025 l’un des postes centraux des relations entre Moscou et Washington."
+    }
+   ],
+   "uncertainties": [
+    "死因仅由俄方称为慢性疾病，具体病因尚未公布",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_753e6a5988c89fcd",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
