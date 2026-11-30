@@ -1,0 +1,127 @@
+{
+ "label": "S68778c42",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "68612fe231ddef62dd507f58b52ed369ae04ca703b0ef05064a33b95a9d16a21",
+ "tokens": {
+  "input_tokens": 2744,
+  "output_tokens": 727,
+  "total_tokens": 3471
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "布基纳法索：以“恐怖主义行为”为由对流亡记者和活动人士发出逮捕令",
+   "summary_zh": "布基纳法索总检察长德西雷·萨瓦多戈11月13日通报反恐诉讼进展，称约四十人因恐怖主义相关行为被起诉。当局对多名流亡海外的前部长、前军官、记者和活动人士发出逮捕令并提出引渡请求。前过渡总统保罗·亨利·达米巴被指涉嫌共谋犯罪团伙、非法持有枪支及共谋资助恐怖主义，案件仍在调查中。上述指控由总检察长在记者会上提出，目前仅RFI单一来源报道。",
+   "event_type": "terrorism",
+   "country_iso3": "BFA",
+   "location": {
+    "country_iso3": "BFA",
+    "admin1": null,
+    "city": "瓦加杜古",
+    "site": null,
+    "raw_text": "Burkina Faso"
+   },
+   "key_facts": [
+    {
+     "fact": "布基纳法索总检察长萨瓦多戈通报反恐诉讼，约四十人被起诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Une quarantaine de personnes sont poursuivies pour des faits de terrorisme selon le magistrat."
+    },
+    {
+     "fact": "当局对流亡的前部长、前军官、记者和活动人士发出逮捕令和引渡请求",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des mandats d’arrêt et des demandes d’extradition ont été émis contre plusieurs personnes parmi lesquelles des ex-ministres, des ex-officiers, des journalistes et des activistes en exil."
+    },
+    {
+     "fact": "前过渡总统达米巴被指涉嫌共谋犯罪团伙、非法持枪和共谋资助恐怖主义",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’ex-président de la transition Paul Henri Damiba est poursuivi pour des faits liés au terrorisme, dont une complicité d'association de malfaiteurs, détention illégale d'armes à feu et complicité de financement du terrorisme"
+    },
+    {
+     "fact": "另有45人被布基纳法索司法部门列为对象，包括前外长巴索莱和阿尔法·巴里",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au total, quarante-cinq autres individus sont visés par la justice burkinabè, parmi lesquels figurent les anciens ministres des Affaires étrangères Djibril Bassolé et Alpha Barry."
+    },
+    {
+     "fact": "国际逮捕令和引渡请求已发往阿比让、巴黎和华盛顿当局",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des mandats d'arrêt internationaux, des demandes d'extradition et d'entraide pénale ont été émis... Demandes transmises aux autorités d'Abidjan, de Paris et de Washington"
+    }
+   ],
+   "uncertainties": [
+    "相关恐怖主义指控由总检察长单方提出，尚未经法院审理证实",
+    "达米巴案件仍在调查中，尚未判决",
+    "目前仅RFI单一来源报道，缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "布基纳法索：以“恐怖主义行为”为由对流亡记者和活动人士发出逮捕令",
+   "summary_zh": "布基纳法索总检察长德西雷·萨瓦多戈11月13日通报反恐诉讼进展，称约四十人因恐怖主义相关行为被起诉。当局对多名流亡海外的前部长、前军官、记者和活动人士发出逮捕令并提出引渡请求。前过渡总统保罗·亨利·达米巴被指涉嫌共谋犯罪团伙、非法持有枪支及共谋资助恐怖主义，案件仍在调查中。上述指控由总检察长在记者会上提出，目前仅RFI单一来源报道。",
+   "event_type": "terrorism",
+   "country_iso3": "BFA",
+   "location": {
+    "country_iso3": "BFA",
+    "admin1": null,
+    "city": "瓦加杜古",
+    "site": null,
+    "raw_text": "Burkina Faso"
+   },
+   "key_facts": [
+    {
+     "fact": "布基纳法索总检察长萨瓦多戈通报反恐诉讼，约四十人被起诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Une quarantaine de personnes sont poursuivies pour des faits de terrorisme selon le magistrat."
+    },
+    {
+     "fact": "当局对流亡的前部长、前军官、记者和活动人士发出逮捕令和引渡请求",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des mandats d’arrêt et des demandes d’extradition ont été émis contre plusieurs personnes parmi lesquelles des ex-ministres, des ex-officiers, des journalistes et des activistes en exil."
+    },
+    {
+     "fact": "前过渡总统达米巴被指涉嫌共谋犯罪团伙、非法持枪和共谋资助恐怖主义",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’ex-président de la transition Paul Henri Damiba est poursuivi pour des faits liés au terrorisme, dont une complicité d'association de malfaiteurs, détention illégale d'armes à feu et complicité de financement du terrorisme"
+    },
+    {
+     "fact": "另有45人被布基纳法索司法部门列为对象，包括前外长巴索莱和阿尔法·巴里",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au total, quarante-cinq autres individus sont visés par la justice burkinabè, parmi lesquels figurent les anciens ministres des Affaires étrangères Djibril Bassolé et Alpha Barry."
+    },
+    {
+     "fact": "国际逮捕令和引渡请求已发往阿比让、巴黎和华盛顿当局",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des mandats d'arrêt internationaux, des demandes d'extradition et d'entraide pénale ont été émis... Demandes transmises aux autorités d'Abidjan, de Paris et de Washington"
+    }
+   ],
+   "uncertainties": [
+    "相关恐怖主义指控由总检察长单方提出，尚未经法院审理证实",
+    "达米巴案件仍在调查中，尚未判决",
+    "目前仅RFI单一来源报道，缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_5737dbf368778c42",
+ "disease_event_id": null,
+ "country_code": "BF"
+}

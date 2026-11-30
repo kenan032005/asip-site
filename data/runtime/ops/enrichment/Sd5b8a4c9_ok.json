@@ -1,0 +1,135 @@
+{
+ "label": "Sd5b8a4c9",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "5ff832f58dbe5fda29988877ec716da169d427d2412bc3f990a04b2b2bdff995",
+ "tokens": {
+  "input_tokens": 2685,
+  "output_tokens": 732,
+  "total_tokens": 3417
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "登革热疫情：乍得卫生部称病例数逐步下降趋势得到确认",
+   "summary_zh": "乍得公共卫生部登革热疫情管理负责人菲苏·亨利医生11月13日举行新闻发布会，通报该国登革热疫情形势。他表示，自2026年10月18日以来，病例数逐步下降的趋势得到确认，全国各卫生机构目前报告的情况总体平稳。疫情高峰出现在第41周（10月5日至11日），当周记录1201例疑似病例，次周降至675例。截至目前，全国累计记录7553例疑似病例，其中1111例经快速诊断检测确认为阳性，疫情已造成29人死亡。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Tchad（全国范围；死亡病例分布于N'Djamena、Wadi Fira省和Ouaddaï）"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得公共卫生部官员11月13日就登革热疫情举行新闻发布会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le responsable de la gestion de l'épidémie de dengue au ministère de la Santé publique, le Dr Fissou Henry, a fait, ce 13 novembre, un point de presse"
+    },
+    {
+     "fact": "自2026年10月18日以来病例数逐步下降",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis le 18 octobre 2026, la baisse des cas se confirme progressivement."
+    },
+    {
+     "fact": "疫情高峰在第41周（10月5日至11日）记录1201例疑似病例，次周降至675例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le pic de l'épidémie a été enregistré au cours de la semaine 41, soit entre le 5 et le 11 octobre 2026. Durant cette période, 1 201 cas suspects ont été recensés. La semaine suivante, du 12 au 18 octobre, ce chiffre est tombé à 675 cas suspects"
+    },
+    {
+     "fact": "全国累计记录7553例疑似病例，其中1111例确诊阳性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À ce jour, 7 553 cas suspects ont été enregistrés dans les formations sanitaires du pays. Parmi eux, 1 111 cas ont été confirmés positifs"
+    },
+    {
+     "fact": "疫情已造成29人死亡，其中恩贾梅纳20例、Wadi Fira省8例、Ouaddaï 1例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'épidémie a également fait 29 décès. Vingt d'entre eux ont été enregistrés à N'Djamena, huit dans la province du Wadi Fira et un dans le Ouaddaï."
+    },
+    {
+     "fact": "登革热患者在所有卫生机构均可免费获得救治",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la prise en charge des personnes atteintes de dengue est effective et gratuite dans toutes les formations sanitaires"
+    }
+   ],
+   "uncertainties": [
+    "数据来自乍得卫生部单方面通报，目前仅一个来源（Tchadinfos），尚缺乏交叉验证",
+    "疑似病例与确诊病例的统计口径及实际感染规模有待核实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "登革热疫情：乍得卫生部称病例数逐步下降趋势得到确认",
+   "summary_zh": "乍得公共卫生部登革热疫情管理负责人菲苏·亨利医生11月13日举行新闻发布会，通报该国登革热疫情形势。他表示，自2026年10月18日以来，病例数逐步下降的趋势得到确认，全国各卫生机构目前报告的情况总体平稳。疫情高峰出现在第41周（10月5日至11日），当周记录1201例疑似病例，次周降至675例。截至目前，全国累计记录7553例疑似病例，其中1111例经快速诊断检测确认为阳性，疫情已造成29人死亡。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Tchad（全国范围；死亡病例分布于N'Djamena、Wadi Fira省和Ouaddaï）"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得公共卫生部官员11月13日就登革热疫情举行新闻发布会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le responsable de la gestion de l'épidémie de dengue au ministère de la Santé publique, le Dr Fissou Henry, a fait, ce 13 novembre, un point de presse"
+    },
+    {
+     "fact": "自2026年10月18日以来病例数逐步下降",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis le 18 octobre 2026, la baisse des cas se confirme progressivement."
+    },
+    {
+     "fact": "疫情高峰在第41周（10月5日至11日）记录1201例疑似病例，次周降至675例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le pic de l'épidémie a été enregistré au cours de la semaine 41, soit entre le 5 et le 11 octobre 2026. Durant cette période, 1 201 cas suspects ont été recensés. La semaine suivante, du 12 au 18 octobre, ce chiffre est tombé à 675 cas suspects"
+    },
+    {
+     "fact": "全国累计记录7553例疑似病例，其中1111例确诊阳性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À ce jour, 7 553 cas suspects ont été enregistrés dans les formations sanitaires du pays. Parmi eux, 1 111 cas ont été confirmés positifs"
+    },
+    {
+     "fact": "疫情已造成29人死亡，其中恩贾梅纳20例、Wadi Fira省8例、Ouaddaï 1例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'épidémie a également fait 29 décès. Vingt d'entre eux ont été enregistrés à N'Djamena, huit dans la province du Wadi Fira et un dans le Ouaddaï."
+    },
+    {
+     "fact": "登革热患者在所有卫生机构均可免费获得救治",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la prise en charge des personnes atteintes de dengue est effective et gratuite dans toutes les formations sanitaires"
+    }
+   ],
+   "uncertainties": [
+    "数据来自乍得卫生部单方面通报，目前仅一个来源（Tchadinfos），尚缺乏交叉验证",
+    "疑似病例与确诊病例的统计口径及实际感染规模有待核实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_420268f5d5b8a4c9",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
