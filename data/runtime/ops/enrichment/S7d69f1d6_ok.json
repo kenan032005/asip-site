@@ -1,0 +1,128 @@
+{
+ "label": "S7d69f1d6",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "dfd199c94cd7e781a3453454925d885a98cbe490efb6f14d406c5f1a3373813a",
+ "tokens": {
+  "input_tokens": 2320,
+  "output_tokens": 541,
+  "total_tokens": 2861
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"案件是否与巫术迷信仪式有关仅为怀疑，尚未证实\", \"12岁男孩Ilton的下落尚未确认\", \"目前仅单一来源（圣艾智德团体/Club of Mozambique）报道，尚缺乏交叉验证\"]",
+    "after": "[\"案件是否与巫术迷信仪式有关仅为怀疑，尚未证实\", \"12岁男孩Ilton的下落尚未确认\", \"目前仅单一来源（圣艾智德团体/Club of Mozambique）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：圣艾智德团体报告15岁少年Juvêncio遭残忍杀害，其12岁朋友Ilton仍失踪",
+   "summary_zh": "据圣艾智德团体11月13日（周五）报告，莫桑比克南部马托拉市一名15岁男孩被杀害，另一名12岁男孩自周六起失踪。该团体将案件与迷信信仰联系起来，并呼吁迅速调查。据神父Rolando Curzi称，两名男孩于11月7日（周六）失踪，15岁男孩的遗体于11月9日（周一）在马托拉河中被渔民发现，身上有明显暴力痕迹；其残缺情况令人怀疑案件可能与巫术迷信性质的仪式有关。12岁的Ilton仍下落不明，搜寻工作仍在继续。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马托拉",
+    "site": "马托拉河",
+    "raw_text": "Matola, in the south of Mozambique"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克马托拉市一名15岁男孩被杀害，另一名12岁男孩自周六起失踪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 15-year-old boy has been killed and another, aged 12, has been missing since Saturday in the Mozambican city of Matola"
+    },
+    {
+     "fact": "15岁男孩遗体于周一在马托拉河中被渔民发现，身上有暴力痕迹",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "on Monday morning the body of that 15-year-old boy was found lifeless in the Matola River. Some fishermen found him and immediately realised that there were signs of violence on his body"
+    },
+    {
+     "fact": "圣艾智德团体将案件与迷信信仰联系起来，并呼吁迅速调查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "linking the cases to superstitious beliefs and calling for a swift investigation"
+    },
+    {
+     "fact": "12岁的Ilton仍失踪，搜寻工作在马托拉继续",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the other boy, aged 12, Ilton, remains missing, with the search continuing in Matola"
+    }
+   ],
+   "uncertainties": [
+    "案件是否与巫术迷信仪式有关仅为怀疑，尚未证实",
+    "12岁男孩Ilton的下落尚未确认",
+    "目前仅单一来源（圣艾智德团体/Club of Mozambique）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：圣艾智德团体报告15岁少年Juvêncio遭残忍杀害，其12岁朋友Ilton仍失踪",
+   "summary_zh": "据圣艾智德团体11月13日（周五）报告，莫桑比克南部马托拉市一名15岁男孩被杀害，另一名12岁男孩自周六起失踪。该团体将案件与迷信信仰联系起来，并呼吁迅速调查。据神父Rolando Curzi称，两名男孩于11月7日（周六）失踪，15岁男孩的遗体于11月9日（周一）在马托拉河中被渔民发现，身上有明显暴力痕迹；其残缺情况令人怀疑案件可能与巫术迷信性质的仪式有关。12岁的Ilton仍下落不明，搜寻工作仍在继续。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马托拉",
+    "site": "马托拉河",
+    "raw_text": "Matola, in the south of Mozambique"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克马托拉市一名15岁男孩被杀害，另一名12岁男孩自周六起失踪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 15-year-old boy has been killed and another, aged 12, has been missing since Saturday in the Mozambican city of Matola"
+    },
+    {
+     "fact": "15岁男孩遗体于周一在马托拉河中被渔民发现，身上有暴力痕迹",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "on Monday morning the body of that 15-year-old boy was found lifeless in the Matola River. Some fishermen found him and immediately realised that there were signs of violence on his body"
+    },
+    {
+     "fact": "圣艾智德团体将案件与迷信信仰联系起来，并呼吁迅速调查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "linking the cases to superstitious beliefs and calling for a swift investigation"
+    },
+    {
+     "fact": "12岁的Ilton仍失踪，搜寻工作在马托拉继续",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the other boy, aged 12, Ilton, remains missing, with the search continuing in Matola"
+    }
+   ],
+   "uncertainties": [
+    "案件是否与巫术迷信仪式有关仅为怀疑，尚未证实",
+    "12岁男孩Ilton的下落尚未确认",
+    "目前仅单一来源（圣艾智德团体/Club of Mozambique）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_cd5569b07d69f1d6",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
