@@ -1,0 +1,115 @@
+{
+ "label": "S6f3311ce",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "7890a3415821601ef1775d3e56eee53e62eec8ddb0431741a74f932c55c7dacc",
+ "tokens": {
+  "input_tokens": 2056,
+  "output_tokens": 428,
+  "total_tokens": 2484
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府警告患病公民谨慎经埃塞俄比亚中转，此前已有16人死亡",
+   "summary_zh": "尼日利亚联邦政府警告有既往病史的公民在经埃塞俄比亚亚的斯亚贝巴中转时采取预防措施。尼日利亚驻亚的斯亚贝巴外交机构今年记录了16名过境尼日利亚人死亡，据称与高海拔相关的健康并发症有关。外交部发言人发表声明称，亚的斯亚贝巴海拔约2355米。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Addis Ababa, Ethiopia"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府警告有既往病史的公民在经亚的斯亚贝巴中转时采取预防措施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Government has warned Nigerians with pre-existing medical conditions to take precautions when travelling through Addis Ababa, Ethiopia"
+    },
+    {
+     "fact": "尼日利亚驻亚的斯亚贝巴外交机构今年记录了16名过境尼日利亚人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "This year, Nigeria’s Diplomatic Mission in Addis Ababa has recorded 16 deaths involving Nigerians transiting through the city"
+    },
+    {
+     "fact": "死亡据称与高海拔相关的健康并发症有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reportedly linked to health complications associated with high altitudes"
+    },
+    {
+     "fact": "亚的斯亚贝巴海拔约2355米",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the city is located approximately 2,355 metres (7,726 feet) above sea level"
+    }
+   ],
+   "uncertainties": [
+    "死亡与高海拔并发症的关联仅为据称，尚未证实",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府警告患病公民谨慎经埃塞俄比亚中转，此前已有16人死亡",
+   "summary_zh": "尼日利亚联邦政府警告有既往病史的公民在经埃塞俄比亚亚的斯亚贝巴中转时采取预防措施。尼日利亚驻亚的斯亚贝巴外交机构今年记录了16名过境尼日利亚人死亡，据称与高海拔相关的健康并发症有关。外交部发言人发表声明称，亚的斯亚贝巴海拔约2355米。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Addis Ababa, Ethiopia"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府警告有既往病史的公民在经亚的斯亚贝巴中转时采取预防措施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Government has warned Nigerians with pre-existing medical conditions to take precautions when travelling through Addis Ababa, Ethiopia"
+    },
+    {
+     "fact": "尼日利亚驻亚的斯亚贝巴外交机构今年记录了16名过境尼日利亚人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "This year, Nigeria’s Diplomatic Mission in Addis Ababa has recorded 16 deaths involving Nigerians transiting through the city"
+    },
+    {
+     "fact": "死亡据称与高海拔相关的健康并发症有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reportedly linked to health complications associated with high altitudes"
+    },
+    {
+     "fact": "亚的斯亚贝巴海拔约2355米",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the city is located approximately 2,355 metres (7,726 feet) above sea level"
+    }
+   ],
+   "uncertainties": [
+    "死亡与高海拔并发症的关联仅为据称，尚未证实",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_83ab32796f3311ce",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
