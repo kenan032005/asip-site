@@ -1,0 +1,105 @@
+{
+ "label": "S2f2c397b",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "d9ef086a08faa9c24773e33e75ab1131d7106f801c523036f9e7de4d30b53b91",
+ "tokens": {
+  "input_tokens": 2004,
+  "output_tokens": 371,
+  "total_tokens": 2375
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚全国救援运动呼吁蒂努布谴责选举暴力",
+   "summary_zh": "尼日利亚全国救援运动党呼吁总统博拉·蒂努布公开谴责该国不断上升的选举暴力。该党全国主席奇内杜·奥比在阿布贾举行的一场宣传步行活动中表示，总统的表态具有重要影响力，可影响政治人物及其支持者的行为。他同时强调，政治抱负不应以尼日利亚人的生命为代价。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚全国救援运动党呼吁总统蒂努布公开谴责不断上升的选举暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Rescue Movement has called on President Bola Tinubu to publicly condemn the rising wave of electoral violence in the country."
+    },
+    {
+     "fact": "该党全国主席奇内杜·奥比在阿布贾一场宣传步行活动中发表上述言论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Chairman of the party, Chinedu Obi, who spoke on Friday in Abuja during a sensitisation walk organised by the party"
+    },
+    {
+     "fact": "该党称政治抱负不应以尼日利亚人的生命为代价",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "political ambition must not be pursued at the expense of Nigerians’ lives"
+    }
+   ],
+   "uncertainties": [
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "选举暴力具体案例与规模未在文中详述"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚全国救援运动呼吁蒂努布谴责选举暴力",
+   "summary_zh": "尼日利亚全国救援运动党呼吁总统博拉·蒂努布公开谴责该国不断上升的选举暴力。该党全国主席奇内杜·奥比在阿布贾举行的一场宣传步行活动中表示，总统的表态具有重要影响力，可影响政治人物及其支持者的行为。他同时强调，政治抱负不应以尼日利亚人的生命为代价。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚全国救援运动党呼吁总统蒂努布公开谴责不断上升的选举暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Rescue Movement has called on President Bola Tinubu to publicly condemn the rising wave of electoral violence in the country."
+    },
+    {
+     "fact": "该党全国主席奇内杜·奥比在阿布贾一场宣传步行活动中发表上述言论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Chairman of the party, Chinedu Obi, who spoke on Friday in Abuja during a sensitisation walk organised by the party"
+    },
+    {
+     "fact": "该党称政治抱负不应以尼日利亚人的生命为代价",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "political ambition must not be pursued at the expense of Nigerians’ lives"
+    }
+   ],
+   "uncertainties": [
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "选举暴力具体案例与规模未在文中详述"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_16f9bdb82f2c397b",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

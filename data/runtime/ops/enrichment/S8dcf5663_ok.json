@@ -1,0 +1,115 @@
+{
+ "label": "S8dcf5663",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "51f418965e505462b4dbdf4f7b9c2ab89c88b69bbd14a7e456cdf4d556ef256d",
+ "tokens": {
+  "input_tokens": 2614,
+  "output_tokens": 556,
+  "total_tokens": 3170
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "联合国南苏丹特派团召集大皮博尔社区成员共商保护挑战解决方案",
+   "summary_zh": "联合国南苏丹特派团（UNMISS）在大皮博尔行政区域召集地方当局与社区成员举行座谈，讨论如何加强对最弱势群体的保护。据琼格莱州性别、儿童与社会福利部总干事Alan Luka介绍，今年该地区已报告超过200起性别暴力案件，近几周还有多名儿童遭绑架及性别暴力受害者被报告至其办公室。与会者指出，当地最常见的暴力侵害包括针对妇女和女童的性暴力、早婚与强迫婚姻、绑架、强迫招募加入武装力量以及针对平民的道路伏击。会议还设立了35个儿童保护联络点，其中包括13名女性。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "大皮博尔行政区域",
+    "city": null,
+    "site": null,
+    "raw_text": "Greater Pibor Administrative Area"
+   },
+   "key_facts": [
+    {
+     "fact": "联合国南苏丹特派团在大皮博尔行政区域召集地方当局与社区成员座谈，讨论加强保护最弱势群体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "This was revealed during engagement between local authorities and community members, facilitated by the United Nations Mission in South Sudan (UNMISS), to discuss how to strengthen protection for the most vulnerable."
+    },
+    {
+     "fact": "据琼格莱州性别、儿童与社会福利部总干事称，今年大皮博尔行政区域已报告超过200起性别暴力案件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Over 200 cases of gender-based violence have been reported in the Greater Pibor Administrative Area this year."
+    },
+    {
+     "fact": "当地报告的暴力侵害类型包括性暴力、早婚与强迫婚姻、绑架、强迫招募及针对平民的道路伏击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The types of violent abuses most reported range from sexual violence against women and girls to early and forced marriages, abductions, forced recruitment into armed forces, and road ambushes targeting civilians."
+    },
+    {
+     "fact": "会议设立了35个儿童保护联络点，其中包括13名女性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the engagement also included the formation of 35 child protection focal points, including 13 women"
+    }
+   ],
+   "uncertainties": [
+    "性别暴力案件数量及儿童绑架情况系地方官员单方陈述，尚未获得独立核实",
+    "目前仅有一个来源（UNMISS）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "联合国南苏丹特派团召集大皮博尔社区成员共商保护挑战解决方案",
+   "summary_zh": "联合国南苏丹特派团（UNMISS）在大皮博尔行政区域召集地方当局与社区成员举行座谈，讨论如何加强对最弱势群体的保护。据琼格莱州性别、儿童与社会福利部总干事Alan Luka介绍，今年该地区已报告超过200起性别暴力案件，近几周还有多名儿童遭绑架及性别暴力受害者被报告至其办公室。与会者指出，当地最常见的暴力侵害包括针对妇女和女童的性暴力、早婚与强迫婚姻、绑架、强迫招募加入武装力量以及针对平民的道路伏击。会议还设立了35个儿童保护联络点，其中包括13名女性。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "大皮博尔行政区域",
+    "city": null,
+    "site": null,
+    "raw_text": "Greater Pibor Administrative Area"
+   },
+   "key_facts": [
+    {
+     "fact": "联合国南苏丹特派团在大皮博尔行政区域召集地方当局与社区成员座谈，讨论加强保护最弱势群体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "This was revealed during engagement between local authorities and community members, facilitated by the United Nations Mission in South Sudan (UNMISS), to discuss how to strengthen protection for the most vulnerable."
+    },
+    {
+     "fact": "据琼格莱州性别、儿童与社会福利部总干事称，今年大皮博尔行政区域已报告超过200起性别暴力案件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Over 200 cases of gender-based violence have been reported in the Greater Pibor Administrative Area this year."
+    },
+    {
+     "fact": "当地报告的暴力侵害类型包括性暴力、早婚与强迫婚姻、绑架、强迫招募及针对平民的道路伏击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The types of violent abuses most reported range from sexual violence against women and girls to early and forced marriages, abductions, forced recruitment into armed forces, and road ambushes targeting civilians."
+    },
+    {
+     "fact": "会议设立了35个儿童保护联络点，其中包括13名女性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the engagement also included the formation of 35 child protection focal points, including 13 women"
+    }
+   ],
+   "uncertainties": [
+    "性别暴力案件数量及儿童绑架情况系地方官员单方陈述，尚未获得独立核实",
+    "目前仅有一个来源（UNMISS）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_bc265f978dcf5663",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
