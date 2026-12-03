@@ -1,0 +1,115 @@
+{
+ "label": "Seda6d86d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "0f340d5945897fcabbbc396bc7039d5a0dd0d18f5dd2724911b4fff60f926393",
+ "tokens": {
+  "input_tokens": 2819,
+  "output_tokens": 528,
+  "total_tokens": 3347
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "土耳其马拉蒂亚一架S-70军用直升机坠毁，四名军人死亡",
+   "summary_zh": "土耳其国防部宣布，一架S-70军用运输直升机于周四（2026年11月12日）晚间在马拉蒂亚以南的萨曼科伊地区坠毁，机上四名军人全部死亡。警方、消防和医疗队伍赶赴现场，直升机残骸起火，火势波及附近一栋房屋，但未报告地面人员伤亡。土耳其国防部对遇难者家属及土耳其武装部队表示哀悼。",
+   "event_type": "other_security",
+   "country_iso3": "TUR",
+   "location": {
+    "country_iso3": "TUR",
+    "admin1": "马拉蒂亚省",
+    "city": "马拉蒂亚",
+    "site": "萨曼科伊地区（耶希利尤尔特区）",
+    "raw_text": "secteur de Samanköy, au sud de Malatya, dans l'est de la Turquie"
+   },
+   "key_facts": [
+    {
+     "fact": "土耳其军用S-70直升机在马拉蒂亚以南萨曼科伊地区坠毁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un hélicoptère de l’armée turque s’est écrasé jeudi 12 novembre 2026 dans le secteur de Samanköy, à Malatya, dans l’est de la Turquie."
+    },
+    {
+     "fact": "机上四名军人全部死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les quatre militaires qui se trouvaient à bord ont été tués, a annoncé le ministère turc de la Défense nationale."
+    },
+    {
+     "fact": "坠机残骸起火，火势波及附近一栋房屋，未报告地面人员伤亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’agence turque Demirören a indiqué que les flammes avaient atteint une maison voisine, sans faire état de victimes au sol."
+    },
+    {
+     "fact": "土耳其国防部对遇难者家属及武装部队表示哀悼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le ministère de la Défense a présenté ses condoléances aux proches des quatre militaires morts dans l’accident, ainsi qu’aux forces armées turques."
+    }
+   ],
+   "uncertainties": [
+    "坠机原因尚未公布",
+    "目前仅单一来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "土耳其马拉蒂亚一架S-70军用直升机坠毁，四名军人死亡",
+   "summary_zh": "土耳其国防部宣布，一架S-70军用运输直升机于周四（2026年11月12日）晚间在马拉蒂亚以南的萨曼科伊地区坠毁，机上四名军人全部死亡。警方、消防和医疗队伍赶赴现场，直升机残骸起火，火势波及附近一栋房屋，但未报告地面人员伤亡。土耳其国防部对遇难者家属及土耳其武装部队表示哀悼。",
+   "event_type": "other_security",
+   "country_iso3": "TUR",
+   "location": {
+    "country_iso3": "TUR",
+    "admin1": "马拉蒂亚省",
+    "city": "马拉蒂亚",
+    "site": "萨曼科伊地区（耶希利尤尔特区）",
+    "raw_text": "secteur de Samanköy, au sud de Malatya, dans l'est de la Turquie"
+   },
+   "key_facts": [
+    {
+     "fact": "土耳其军用S-70直升机在马拉蒂亚以南萨曼科伊地区坠毁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un hélicoptère de l’armée turque s’est écrasé jeudi 12 novembre 2026 dans le secteur de Samanköy, à Malatya, dans l’est de la Turquie."
+    },
+    {
+     "fact": "机上四名军人全部死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les quatre militaires qui se trouvaient à bord ont été tués, a annoncé le ministère turc de la Défense nationale."
+    },
+    {
+     "fact": "坠机残骸起火，火势波及附近一栋房屋，未报告地面人员伤亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’agence turque Demirören a indiqué que les flammes avaient atteint une maison voisine, sans faire état de victimes au sol."
+    },
+    {
+     "fact": "土耳其国防部对遇难者家属及武装部队表示哀悼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le ministère de la Défense a présenté ses condoléances aux proches des quatre militaires morts dans l’accident, ainsi qu’aux forces armées turques."
+    }
+   ],
+   "uncertainties": [
+    "坠机原因尚未公布",
+    "目前仅单一来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_00e3aa78eda6d86d",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}

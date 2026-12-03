@@ -1,0 +1,115 @@
+{
+ "label": "Se58f0f9e",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "1dbbfc3167eafc01fe4d32780cc94a54add49b6a45ea40e32ef569ee65f7c745",
+ "tokens": {
+  "input_tokens": 2142,
+  "output_tokens": 554,
+  "total_tokens": 2696
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：一名三岁儿童在萨拉马特省巴赫尔阿祖姆河溺亡",
+   "summary_zh": "据阿卢伊达信息网报道，一名约三岁儿童于11月12日星期四在巴赫尔阿祖姆河溺亡，事发地点位于萨拉马特省首府阿姆提曼的加纳提尔街区。据接近遇难者家属的消息源称，该儿童独自外出，母亲发现其失踪后寻找，最终发现其遗体被运回家中。该河道大部分已干涸，仅存零星水洼，常有妇女携儿童在此洗衣。目前该消息为单一来源，尚未获得交叉验证。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "萨拉马特省",
+    "city": "阿姆提曼",
+    "site": "加纳提尔街区巴赫尔阿祖姆河",
+    "raw_text": "quartier Ganatir, à Am-Timan, chef-lieu de la province du Salamat, dans le Bahr Azoum"
+   },
+   "key_facts": [
+    {
+     "fact": "一名约三岁儿童在巴赫尔阿祖姆河溺亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un enfant d'environ trois ans est mort jeudi 12 novembre, noyé dans le Bahr Azoum."
+    },
+    {
+     "fact": "事发地点为萨拉马特省首府阿姆提曼的加纳提尔街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le drame s'est produit dans le quartier Ganatir, à Am-Timan, chef-lieu de la province du Salamat."
+    },
+    {
+     "fact": "据接近遇难者的消息源称，儿童独自外出后失踪，母亲寻找后发现其遗体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon une source proche de la victime, la famille de l'enfant habite Ganatir... L'enfant serait sorti sans que sa mère le remarque."
+    },
+    {
+     "fact": "河道大部分干涸，仅存零星水洼，常有妇女携儿童在此洗衣",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le fleuve est en grande partie asséché, mais quelques flaques stagnent çà et là. Des femmes, souvent accompagnées des enfants, viennent y faire la lessive."
+    }
+   ],
+   "uncertainties": [
+    "事件细节仅来自接近遇难者的单一消息源，尚未获得交叉验证",
+    "儿童独自外出的具体经过尚未证实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：一名三岁儿童在萨拉马特省巴赫尔阿祖姆河溺亡",
+   "summary_zh": "据阿卢伊达信息网报道，一名约三岁儿童于11月12日星期四在巴赫尔阿祖姆河溺亡，事发地点位于萨拉马特省首府阿姆提曼的加纳提尔街区。据接近遇难者家属的消息源称，该儿童独自外出，母亲发现其失踪后寻找，最终发现其遗体被运回家中。该河道大部分已干涸，仅存零星水洼，常有妇女携儿童在此洗衣。目前该消息为单一来源，尚未获得交叉验证。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "萨拉马特省",
+    "city": "阿姆提曼",
+    "site": "加纳提尔街区巴赫尔阿祖姆河",
+    "raw_text": "quartier Ganatir, à Am-Timan, chef-lieu de la province du Salamat, dans le Bahr Azoum"
+   },
+   "key_facts": [
+    {
+     "fact": "一名约三岁儿童在巴赫尔阿祖姆河溺亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un enfant d'environ trois ans est mort jeudi 12 novembre, noyé dans le Bahr Azoum."
+    },
+    {
+     "fact": "事发地点为萨拉马特省首府阿姆提曼的加纳提尔街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le drame s'est produit dans le quartier Ganatir, à Am-Timan, chef-lieu de la province du Salamat."
+    },
+    {
+     "fact": "据接近遇难者的消息源称，儿童独自外出后失踪，母亲寻找后发现其遗体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon une source proche de la victime, la famille de l'enfant habite Ganatir... L'enfant serait sorti sans que sa mère le remarque."
+    },
+    {
+     "fact": "河道大部分干涸，仅存零星水洼，常有妇女携儿童在此洗衣",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le fleuve est en grande partie asséché, mais quelques flaques stagnent çà et là. Des femmes, souvent accompagnées des enfants, viennent y faire la lessive."
+    }
+   ],
+   "uncertainties": [
+    "事件细节仅来自接近遇难者的单一消息源，尚未获得交叉验证",
+    "儿童独自外出的具体经过尚未证实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_2b454a50e58f0f9e",
+ "disease_event_id": null,
+ "country_code": "TD"
+}

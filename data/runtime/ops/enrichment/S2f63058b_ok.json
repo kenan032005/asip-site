@@ -1,0 +1,127 @@
+{
+ "label": "S2f63058b",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "e9113f9e370171650f97236561c3444fb9a45b1d1f93cb1690dd4fa4bab55d5c",
+ "tokens": {
+  "input_tokens": 2548,
+  "output_tokens": 631,
+  "total_tokens": 3179
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳：一名“bili-bili”女售货员因过失杀人被起诉，庭审延期",
+   "summary_zh": "恩贾梅纳大审法院将一名因过失杀人被起诉的“bili-bili”女售货员案件延期至11月19日审理。据庭审陈述，该女子因追讨200中非法郎酒钱与一名男子发生激烈争执，据称她投掷砖块击中男子头部，男子五天后死亡。辩护方质疑争执与死亡之间的因果关系，称无医疗证明和尸检报告，且无民事当事人出庭。目前被告仍被羁押在Klessoum监狱。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "恩贾梅纳大审法院",
+    "raw_text": "N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳大审法院将案件延期至2026年11月19日审理",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le Tribunal de grande instance de N'Djamena a renvoyé l'affaire au 19 novembre 2026"
+    },
+    {
+     "fact": "被告女售货员因过失杀人被起诉并处于预防性羁押",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la femme a été placée en détention préventive à la maison d'arrêt de Klessoum avant d'être traduite devant le tribunal"
+    },
+    {
+     "fact": "据称争执起因是受害者未支付200中非法郎酒钱",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la victime présumée aurait consommé une boisson d'une valeur de 200 FCFA sans en régler le prix"
+    },
+    {
+     "fact": "被告被怀疑投掷砖块击中男子头部，男子五天后死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la prévenue est soupçonnée d'avoir lancé des projectiles, notamment des morceaux de briques, dont l'un aurait atteint l'homme à la tête. Cinq jours après les faits, ce dernier est décédé"
+    },
+    {
+     "fact": "辩护方称无医疗证明和尸检报告证明死亡与争执存在因果关系",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "aucun certificat médical versé au dossier ne permet d'établir que la mort est la conséquence des coups reçus lors de la bagarre. Il a également relevé qu'aucune autopsie n'a été pratiquée"
+    }
+   ],
+   "uncertainties": [
+    "争执与死亡之间的因果关系尚未经医疗证明或尸检确认",
+    "被告投掷砖块击中头部的情节仅为庭审陈述，尚未经判决确认",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳：一名“bili-bili”女售货员因过失杀人被起诉，庭审延期",
+   "summary_zh": "恩贾梅纳大审法院将一名因过失杀人被起诉的“bili-bili”女售货员案件延期至11月19日审理。据庭审陈述，该女子因追讨200中非法郎酒钱与一名男子发生激烈争执，据称她投掷砖块击中男子头部，男子五天后死亡。辩护方质疑争执与死亡之间的因果关系，称无医疗证明和尸检报告，且无民事当事人出庭。目前被告仍被羁押在Klessoum监狱。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "恩贾梅纳大审法院",
+    "raw_text": "N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳大审法院将案件延期至2026年11月19日审理",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le Tribunal de grande instance de N'Djamena a renvoyé l'affaire au 19 novembre 2026"
+    },
+    {
+     "fact": "被告女售货员因过失杀人被起诉并处于预防性羁押",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la femme a été placée en détention préventive à la maison d'arrêt de Klessoum avant d'être traduite devant le tribunal"
+    },
+    {
+     "fact": "据称争执起因是受害者未支付200中非法郎酒钱",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la victime présumée aurait consommé une boisson d'une valeur de 200 FCFA sans en régler le prix"
+    },
+    {
+     "fact": "被告被怀疑投掷砖块击中男子头部，男子五天后死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la prévenue est soupçonnée d'avoir lancé des projectiles, notamment des morceaux de briques, dont l'un aurait atteint l'homme à la tête. Cinq jours après les faits, ce dernier est décédé"
+    },
+    {
+     "fact": "辩护方称无医疗证明和尸检报告证明死亡与争执存在因果关系",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "aucun certificat médical versé au dossier ne permet d'établir que la mort est la conséquence des coups reçus lors de la bagarre. Il a également relevé qu'aucune autopsie n'a été pratiquée"
+    }
+   ],
+   "uncertainties": [
+    "争执与死亡之间的因果关系尚未经医疗证明或尸检确认",
+    "被告投掷砖块击中头部的情节仅为庭审陈述，尚未经判决确认",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_233fe3932f63058b",
+ "disease_event_id": null,
+ "country_code": "TD"
+}

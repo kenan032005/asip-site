@@ -1,0 +1,125 @@
+{
+ "label": "Se6a2441d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "90be5dc82e292ead6bf1438c48ddfc07762ab47568d07db9f9b936e4c6bf2fa9",
+ "tokens": {
+  "input_tokens": 2709,
+  "output_tokens": 556,
+  "total_tokens": 3265
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "布基纳法索要求科特迪瓦起诉网红卡米尔·马科索",
+   "summary_zh": "布基纳法索总检察长表示，已请求科特迪瓦当局对科特迪瓦网红卡米尔·马科索提起诉讼，指控其涉嫌为恐怖主义辩护及为恐怖组织共犯。上述指控目前仍属指控性质，尚待主管司法机关审理。该案属于涉及45名自然人或法人的六项程序之一，布基纳法索还向科特迪瓦、法国和美国等国提出司法协助与引渡请求。",
+   "event_type": "terrorism",
+   "country_iso3": "BFA",
+   "location": {
+    "country_iso3": "BFA",
+    "admin1": null,
+    "city": "瓦加杜古",
+    "site": null,
+    "raw_text": "Ouagadougou"
+   },
+   "key_facts": [
+    {
+     "fact": "布基纳法索要求科特迪瓦当局起诉网红卡米尔·马科索",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Burkina Faso a demandé aux autorités ivoiriennes d’engager des poursuites contre l’influenceur Camille Makosso."
+    },
+    {
+     "fact": "布基纳法索检方指控马科索涉嫌为恐怖主义辩护及为恐怖组织共犯",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le parquet burkinabè vise Camille Makosso pour apologie du terrorisme et complicité d’association de malfaiteurs terroristes."
+    },
+    {
+     "fact": "上述指控目前仍属指控性质，尚待主管司法机关审理",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces qualifications restent des accusations à ce stade et devront être examinées par les juridictions compétentes."
+    },
+    {
+     "fact": "该案属于涉及45名自然人或法人的六项程序之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le dossier s’inscrit dans un ensemble de six procédures impliquant 45 personnes physiques ou morales."
+    },
+    {
+     "fact": "布基纳法索向科特迪瓦、法国和美国等国提出司法协助与引渡请求",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des demandes d’entraide judiciaire et d’extradition avaient été adressées à plusieurs pays, dont la Côte d’Ivoire, la France et les États-Unis"
+    }
+   ],
+   "uncertainties": [
+    "对马科索的指控尚未经法院审理证实",
+    "目前仅单一来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "布基纳法索要求科特迪瓦起诉网红卡米尔·马科索",
+   "summary_zh": "布基纳法索总检察长表示，已请求科特迪瓦当局对科特迪瓦网红卡米尔·马科索提起诉讼，指控其涉嫌为恐怖主义辩护及为恐怖组织共犯。上述指控目前仍属指控性质，尚待主管司法机关审理。该案属于涉及45名自然人或法人的六项程序之一，布基纳法索还向科特迪瓦、法国和美国等国提出司法协助与引渡请求。",
+   "event_type": "terrorism",
+   "country_iso3": "BFA",
+   "location": {
+    "country_iso3": "BFA",
+    "admin1": null,
+    "city": "瓦加杜古",
+    "site": null,
+    "raw_text": "Ouagadougou"
+   },
+   "key_facts": [
+    {
+     "fact": "布基纳法索要求科特迪瓦当局起诉网红卡米尔·马科索",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Burkina Faso a demandé aux autorités ivoiriennes d’engager des poursuites contre l’influenceur Camille Makosso."
+    },
+    {
+     "fact": "布基纳法索检方指控马科索涉嫌为恐怖主义辩护及为恐怖组织共犯",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le parquet burkinabè vise Camille Makosso pour apologie du terrorisme et complicité d’association de malfaiteurs terroristes."
+    },
+    {
+     "fact": "上述指控目前仍属指控性质，尚待主管司法机关审理",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces qualifications restent des accusations à ce stade et devront être examinées par les juridictions compétentes."
+    },
+    {
+     "fact": "该案属于涉及45名自然人或法人的六项程序之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le dossier s’inscrit dans un ensemble de six procédures impliquant 45 personnes physiques ou morales."
+    },
+    {
+     "fact": "布基纳法索向科特迪瓦、法国和美国等国提出司法协助与引渡请求",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des demandes d’entraide judiciaire et d’extradition avaient été adressées à plusieurs pays, dont la Côte d’Ivoire, la France et les États-Unis"
+    }
+   ],
+   "uncertainties": [
+    "对马科索的指控尚未经法院审理证实",
+    "目前仅单一来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_2f4ec9a9e6a2441d",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
