@@ -1,0 +1,126 @@
+{
+ "label": "S469e33d1",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "f39a19dafcf736b22b3f486b27146f9a9235f9c09b423f85db7eec3f6dc44781",
+ "tokens": {
+  "input_tokens": 2602,
+  "output_tokens": 557,
+  "total_tokens": 3159
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"报道未说明是否已对任何商贩正式立案或处罚\", \"虚假计量问题的普遍程度尚未量化\"]",
+    "after": "[\"报道未说明是否已对任何商贩正式立案或处罚\", \"虚假计量问题的普遍程度尚未量化\", \"据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府誓言打击虚假计量并警告商贩",
+   "summary_zh": "尼日利亚联邦政府表示将打击使用虚假计量欺骗消费者的制造商和商贩。工业、贸易和投资部度量衡司司长萨利姆·穆罕默德在拉各斯伊卢佩朱的SPAR超市进行全国市场监督时发出上述警告，并呼吁消费者举报疑似虚假计量行为。检查发现，标注5公斤的Mama Bride品牌大米实际称重为4.84公斤，而同样标注5公斤的Big Bull品牌大米称重为5.2公斤。该部门表示将加强市场巡查，违规者将面临法律制裁。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "拉各斯州",
+    "city": "拉各斯",
+    "site": "伊卢佩朱SPAR超市",
+    "raw_text": "SPAR Supermarket, Ilupeju, Lagos"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府誓言打击使用虚假计量欺骗消费者的制造商和商贩",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Government has vowed to crackdown on manufacturers and traders using false measurements to short-change consumers."
+    },
+    {
+     "fact": "度量衡司司长萨利姆·穆罕默德在拉各斯伊卢佩朱SPAR超市的全国市场监督活动中发出警告",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dr Salim Mohammed, Director, Weights and Measures Department, Federal Ministry of Industry, Trade and Investment, gave the warning in Lagos on Friday. He spoke during the agency's national market surveillance at SPAR Supermarket, Ilupeju."
+    },
+    {
+     "fact": "标注5公斤的Mama Bride品牌大米实际称重为4.84公斤，Big Bull品牌大米称重为5.2公斤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mama Bride brand of rice, which was marked 5kg at at SPAR, weighed 4.84kg during measurement by the department, while Big Bull brand of rice, which was also marked 5kg, weighed 5.2kg."
+    },
+    {
+     "fact": "该部门表示将加强市场巡查，违规者将依法受到制裁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mohammed said the department would strengthen market surveillance through regular inspections of measuring instruments, goods and relevant business premises."
+    }
+   ],
+   "uncertainties": [
+    "报道未说明是否已对任何商贩正式立案或处罚",
+    "虚假计量问题的普遍程度尚未量化"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府誓言打击虚假计量并警告商贩",
+   "summary_zh": "尼日利亚联邦政府表示将打击使用虚假计量欺骗消费者的制造商和商贩。工业、贸易和投资部度量衡司司长萨利姆·穆罕默德在拉各斯伊卢佩朱的SPAR超市进行全国市场监督时发出上述警告，并呼吁消费者举报疑似虚假计量行为。检查发现，标注5公斤的Mama Bride品牌大米实际称重为4.84公斤，而同样标注5公斤的Big Bull品牌大米称重为5.2公斤。该部门表示将加强市场巡查，违规者将面临法律制裁。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "拉各斯州",
+    "city": "拉各斯",
+    "site": "伊卢佩朱SPAR超市",
+    "raw_text": "SPAR Supermarket, Ilupeju, Lagos"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府誓言打击使用虚假计量欺骗消费者的制造商和商贩",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Government has vowed to crackdown on manufacturers and traders using false measurements to short-change consumers."
+    },
+    {
+     "fact": "度量衡司司长萨利姆·穆罕默德在拉各斯伊卢佩朱SPAR超市的全国市场监督活动中发出警告",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dr Salim Mohammed, Director, Weights and Measures Department, Federal Ministry of Industry, Trade and Investment, gave the warning in Lagos on Friday. He spoke during the agency's national market surveillance at SPAR Supermarket, Ilupeju."
+    },
+    {
+     "fact": "标注5公斤的Mama Bride品牌大米实际称重为4.84公斤，Big Bull品牌大米称重为5.2公斤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mama Bride brand of rice, which was marked 5kg at at SPAR, weighed 4.84kg during measurement by the department, while Big Bull brand of rice, which was also marked 5kg, weighed 5.2kg."
+    },
+    {
+     "fact": "该部门表示将加强市场巡查，违规者将依法受到制裁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mohammed said the department would strengthen market surveillance through regular inspections of measuring instruments, goods and relevant business premises."
+    }
+   ],
+   "uncertainties": [
+    "报道未说明是否已对任何商贩正式立案或处罚",
+    "虚假计量问题的普遍程度尚未量化",
+    "据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_458ed660469e33d1",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
