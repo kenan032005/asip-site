@@ -1,0 +1,131 @@
+{
+ "label": "Sad477801",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "f52553c66a99941f9116506297e0123b0344e0947351947c85faee5b837e0855",
+ "tokens": {
+  "input_tokens": 2475,
+  "output_tokens": 467,
+  "total_tokens": 2942
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[]",
+    "after": "[\"据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚陆军参谋长在阿布贾为士兵启用120套经济适用住房，其中5%预留给负伤士兵",
+   "summary_zh": "尼日利亚陆军参谋长、中将Waidi Shaibu在阿布贾Idu地区为士兵启用120套三居室经济适用住房，属于“全体士兵经济适用住房自有方案”（AHOOAS）。其中5%的住房预留给在战斗中负伤的军人。该项目还配套道路、变压器、太阳能路灯和供水系统，第三期正在同一园区建设。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "Idu",
+    "raw_text": "Idu, Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "陆军参谋长Waidi Shaibu在阿布贾Idu为士兵启用120套三居室经济适用住房",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Chief of Army Staff (COAS), Lt.-Gen. Waidi Shaibu, has inaugurated 120 affordable three-bedroom housing units for soldiers in Abuja"
+    },
+    {
+     "fact": "其中5%的住房预留给在战斗中负伤的军人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "with five per cent of the houses reserved for personnel wounded in action"
+    },
+    {
+     "fact": "该项目属于“全体士兵经济适用住房自有方案”（AHOOAS）",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "under the Affordable Home Ownership Option for All Soldiers (AHOOAS) scheme at Idu, Abuja"
+    },
+    {
+     "fact": "项目配套2.5公里沥青道路及排水、500KVA变压器、太阳能路灯和供水系统",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the project featured 2.5 kilometres of asphalted roads with drainages, 500KVA transformers, solar-powered streetlights and water reticulation systems"
+    },
+    {
+     "fact": "住房项目第三期正在同一Idu园区建设",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Phase Three of the housing development was already under construction within the same Idu estate"
+    }
+   ],
+   "uncertainties": [],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚陆军参谋长在阿布贾为士兵启用120套经济适用住房，其中5%预留给负伤士兵",
+   "summary_zh": "尼日利亚陆军参谋长、中将Waidi Shaibu在阿布贾Idu地区为士兵启用120套三居室经济适用住房，属于“全体士兵经济适用住房自有方案”（AHOOAS）。其中5%的住房预留给在战斗中负伤的军人。该项目还配套道路、变压器、太阳能路灯和供水系统，第三期正在同一园区建设。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "Idu",
+    "raw_text": "Idu, Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "陆军参谋长Waidi Shaibu在阿布贾Idu为士兵启用120套三居室经济适用住房",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Chief of Army Staff (COAS), Lt.-Gen. Waidi Shaibu, has inaugurated 120 affordable three-bedroom housing units for soldiers in Abuja"
+    },
+    {
+     "fact": "其中5%的住房预留给在战斗中负伤的军人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "with five per cent of the houses reserved for personnel wounded in action"
+    },
+    {
+     "fact": "该项目属于“全体士兵经济适用住房自有方案”（AHOOAS）",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "under the Affordable Home Ownership Option for All Soldiers (AHOOAS) scheme at Idu, Abuja"
+    },
+    {
+     "fact": "项目配套2.5公里沥青道路及排水、500KVA变压器、太阳能路灯和供水系统",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the project featured 2.5 kilometres of asphalted roads with drainages, 500KVA transformers, solar-powered streetlights and water reticulation systems"
+    },
+    {
+     "fact": "住房项目第三期正在同一Idu园区建设",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Phase Three of the housing development was already under construction within the same Idu estate"
+    }
+   ],
+   "uncertainties": [
+    "据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_58fb1753ad477801",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
