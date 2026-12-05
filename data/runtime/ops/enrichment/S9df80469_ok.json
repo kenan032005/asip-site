@@ -1,0 +1,117 @@
+{
+ "label": "S9df80469",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "3b415a20bb0138659362f9c5ef7fad3ddff145546f4c8f41a011c5d70f1ab5e4",
+ "tokens": {
+  "input_tokens": 2054,
+  "output_tokens": 583,
+  "total_tokens": 2637
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "河流州疑似邪教成员杀害摩托车司机",
+   "summary_zh": "尼日利亚河流州警方在阿霍阿达西地方政府区姆比亚马镇一处森林中发现一名摩托车司机腐烂的遗体，据称其被两名疑似邪教成员诱骗至森林后刺死。警方称两名嫌疑人阿布巴卡尔·萨尼（24岁）和优素福·马加吉（20岁）在奥比奥/阿克波尔地方政府区乔巴汽车公园拆卸受害者摩托车时被抓获。警方发言人表示，嫌疑人随后将遗体藏于灌木丛中并骑走摩托车逃离。目前该案为单一来源报道，相关指控尚未经法院证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "河流州",
+    "city": "姆比亚马镇",
+    "site": "森林",
+    "raw_text": "Mbiama Town, Ahoada West Local Government Area, Rivers State"
+   },
+   "key_facts": [
+    {
+     "fact": "河流州警方在姆比亚马镇森林中发现摩托车司机萨尼·穆萨的腐烂遗体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Rivers State Police Command has recovered the decomposing remains of a motorcycle rider, Sani Musa, who was allegedly murdered by two suspected cultists in a forest in Mbiama Town, Ahoada West Local Government Area of the state."
+    },
+    {
+     "fact": "两名嫌疑人阿布巴卡尔·萨尼（24岁）和优素福·马加吉（20岁）在乔巴汽车公园拆卸受害者摩托车时被逮捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The police said the suspects, Abubakar Sani, 24, and Yusuf Magaji, 20, were arrested after they were allegedly sighted dismantling the victim’s motorcycle at Choba Motor Park in Obio/Akpor Local Government Area."
+    },
+    {
+     "fact": "警方称嫌疑人据称将受害者诱骗至森林刺死并藏尸后骑走摩托车逃离",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the suspects allegedly lured Musa, a motorcycle rider from Zago Town, Kafin Hausa Local Government Area of Jigawa State, into a forest in Mbiama Town, where they stabbed him to death."
+    },
+    {
+     "fact": "事件时间为2026年11月14日",
+     "evidence_field": "event_time",
+     "evidence_excerpt": "2026-11-14 08:45:38"
+    }
+   ],
+   "uncertainties": [
+    "嫌疑人是否确为邪教成员尚未证实",
+    "谋杀指控目前仅为警方说法，尚未经法院审理确认",
+    "目前仅有一个来源（Punch）报道，缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "河流州疑似邪教成员杀害摩托车司机",
+   "summary_zh": "尼日利亚河流州警方在阿霍阿达西地方政府区姆比亚马镇一处森林中发现一名摩托车司机腐烂的遗体，据称其被两名疑似邪教成员诱骗至森林后刺死。警方称两名嫌疑人阿布巴卡尔·萨尼（24岁）和优素福·马加吉（20岁）在奥比奥/阿克波尔地方政府区乔巴汽车公园拆卸受害者摩托车时被抓获。警方发言人表示，嫌疑人随后将遗体藏于灌木丛中并骑走摩托车逃离。目前该案为单一来源报道，相关指控尚未经法院证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "河流州",
+    "city": "姆比亚马镇",
+    "site": "森林",
+    "raw_text": "Mbiama Town, Ahoada West Local Government Area, Rivers State"
+   },
+   "key_facts": [
+    {
+     "fact": "河流州警方在姆比亚马镇森林中发现摩托车司机萨尼·穆萨的腐烂遗体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Rivers State Police Command has recovered the decomposing remains of a motorcycle rider, Sani Musa, who was allegedly murdered by two suspected cultists in a forest in Mbiama Town, Ahoada West Local Government Area of the state."
+    },
+    {
+     "fact": "两名嫌疑人阿布巴卡尔·萨尼（24岁）和优素福·马加吉（20岁）在乔巴汽车公园拆卸受害者摩托车时被逮捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The police said the suspects, Abubakar Sani, 24, and Yusuf Magaji, 20, were arrested after they were allegedly sighted dismantling the victim’s motorcycle at Choba Motor Park in Obio/Akpor Local Government Area."
+    },
+    {
+     "fact": "警方称嫌疑人据称将受害者诱骗至森林刺死并藏尸后骑走摩托车逃离",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the suspects allegedly lured Musa, a motorcycle rider from Zago Town, Kafin Hausa Local Government Area of Jigawa State, into a forest in Mbiama Town, where they stabbed him to death."
+    },
+    {
+     "fact": "事件时间为2026年11月14日",
+     "evidence_field": "event_time",
+     "evidence_excerpt": "2026-11-14 08:45:38"
+    }
+   ],
+   "uncertainties": [
+    "嫌疑人是否确为邪教成员尚未证实",
+    "谋杀指控目前仅为警方说法，尚未经法院审理确认",
+    "目前仅有一个来源（Punch）报道，缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_8f55668c9df80469",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
