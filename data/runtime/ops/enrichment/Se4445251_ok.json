@@ -1,0 +1,107 @@
+{
+ "label": "Se4445251",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "f4971ed8c3a02a11f29f134190094926e3440d4bc908a731e7be123027888208",
+ "tokens": {
+  "input_tokens": 2082,
+  "output_tokens": 452,
+  "total_tokens": 2534
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "律师称在英抗议INEC主席的示威者系受雇参与",
+   "summary_zh": "一名旅居英国的尼日利亚律师Dayo Babalola声称，在伦敦查塔姆研究所外针对尼日利亚独立国家选举委员会（INEC）主席Joash Amupitan教授举行抗议的部分尼日利亚人系受雇参与示威。该律师称自己当时在场，并否认抗议者代表海外尼日利亚人，称其仅为10至15人的小团体。上述指控目前仅来自单一来源，尚未获得独立证实。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "伦敦",
+    "site": "查塔姆研究所外",
+    "raw_text": "outside Chatham House in London"
+   },
+   "key_facts": [
+    {
+     "fact": "一名旅居英国的尼日利亚律师声称在伦敦抗议INEC主席的示威者系受雇参与",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A United Kingdom-based Nigerian lawyer, Dayo Babalola, has alleged that some Nigerians who protested against the Chairman of the Independent National Electoral Commission, Prof. Joash Amupitan, outside Chatham House in London, were paid to stage the demonstration."
+    },
+    {
+     "fact": "该律师称抗议者仅为10至15人的小团体，不代表海外尼日利亚人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "describing them as a small group of between 10 and 15 individuals"
+    },
+    {
+     "fact": "Amupitan出席了查塔姆研究所关于尼日利亚2027年选举的活动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Amupitan had attended a Chatham House engagement titled, “Nigeria’s 2027 Elections: Democratic Trajectory and Regional Stability Beyond the Ballot,”"
+    }
+   ],
+   "uncertainties": [
+    "示威者是否受雇参与仅为该律师单方面指控，尚未证实",
+    "目前仅有一个来源（Punch）报道，缺乏交叉验证",
+    "抗议者是否代表海外尼日利亚人存在争议"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "律师称在英抗议INEC主席的示威者系受雇参与",
+   "summary_zh": "一名旅居英国的尼日利亚律师Dayo Babalola声称，在伦敦查塔姆研究所外针对尼日利亚独立国家选举委员会（INEC）主席Joash Amupitan教授举行抗议的部分尼日利亚人系受雇参与示威。该律师称自己当时在场，并否认抗议者代表海外尼日利亚人，称其仅为10至15人的小团体。上述指控目前仅来自单一来源，尚未获得独立证实。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "伦敦",
+    "site": "查塔姆研究所外",
+    "raw_text": "outside Chatham House in London"
+   },
+   "key_facts": [
+    {
+     "fact": "一名旅居英国的尼日利亚律师声称在伦敦抗议INEC主席的示威者系受雇参与",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A United Kingdom-based Nigerian lawyer, Dayo Babalola, has alleged that some Nigerians who protested against the Chairman of the Independent National Electoral Commission, Prof. Joash Amupitan, outside Chatham House in London, were paid to stage the demonstration."
+    },
+    {
+     "fact": "该律师称抗议者仅为10至15人的小团体，不代表海外尼日利亚人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "describing them as a small group of between 10 and 15 individuals"
+    },
+    {
+     "fact": "Amupitan出席了查塔姆研究所关于尼日利亚2027年选举的活动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Amupitan had attended a Chatham House engagement titled, “Nigeria’s 2027 Elections: Democratic Trajectory and Regional Stability Beyond the Ballot,”"
+    }
+   ],
+   "uncertainties": [
+    "示威者是否受雇参与仅为该律师单方面指控，尚未证实",
+    "目前仅有一个来源（Punch）报道，缺乏交叉验证",
+    "抗议者是否代表海外尼日利亚人存在争议"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  }
+ },
+ "event_id": "EVT_0cafeedbe4445251",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

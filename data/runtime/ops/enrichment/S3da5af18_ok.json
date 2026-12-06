@@ -1,0 +1,105 @@
+{
+ "label": "S3da5af18",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "1df06c6fb27825ece3a2f73f7804b82015e7210b198d9ad7e11b2b6e0e8e9216",
+ "tokens": {
+  "input_tokens": 2087,
+  "output_tokens": 499,
+  "total_tokens": 2586
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "赞法拉州一名女子涉嫌绑架侄女并索要1000万奈拉赎金",
+   "summary_zh": "尼日利亚赞法拉州一名26岁女子萨阿迪娅·萨哈比因涉嫌绑架其三岁侄女并索要1000万奈拉赎金而被捕。警方称，嫌疑人于11月10日在邦古杜地方政府区贝拉区被捕，被绑儿童已成功获救。据称，受害者的父亲于10月29日接到匿名电话，对方声称孩子在其手中并索要赎金。目前该案为单一来源报道，相关指控尚未经法院证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "Zamfara State",
+    "city": null,
+    "site": "Bela District, Bungudu Local Government Area",
+    "raw_text": "Bela District, Bungudu Local Government Area of Zamfara State"
+   },
+   "key_facts": [
+    {
+     "fact": "一名26岁女子萨阿迪娅·萨哈比因涉嫌绑架其三岁侄女并索要1000万奈拉赎金被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 26-year-old woman, Saadiya Sahabi, has been arrested for allegedly abducting her three-year-old niece and demanding a N10m ransom for the child’s release."
+    },
+    {
+     "fact": "嫌疑人于11月10日在赞法拉州邦古杜地方政府区贝拉区被捕，儿童已成功获救",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "was arrested on November 10 at Bela District, Bungudu Local Government Area of Zamfara State, while the child was successfully rescued"
+    },
+    {
+     "fact": "据称受害者父亲于10月29日接到匿名电话，对方声称孩子在其手中并索要1000万奈拉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "he received a telephone call from a concealed number on October 29, during which the caller claimed to have his daughter in custody and demanded N10m for her release"
+    }
+   ],
+   "uncertainties": [
+    "绑架指控目前仅为警方说法，尚未经法院审理证实",
+    "案件信息目前仅来自单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "赞法拉州一名女子涉嫌绑架侄女并索要1000万奈拉赎金",
+   "summary_zh": "尼日利亚赞法拉州一名26岁女子萨阿迪娅·萨哈比因涉嫌绑架其三岁侄女并索要1000万奈拉赎金而被捕。警方称，嫌疑人于11月10日在邦古杜地方政府区贝拉区被捕，被绑儿童已成功获救。据称，受害者的父亲于10月29日接到匿名电话，对方声称孩子在其手中并索要赎金。目前该案为单一来源报道，相关指控尚未经法院证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "Zamfara State",
+    "city": null,
+    "site": "Bela District, Bungudu Local Government Area",
+    "raw_text": "Bela District, Bungudu Local Government Area of Zamfara State"
+   },
+   "key_facts": [
+    {
+     "fact": "一名26岁女子萨阿迪娅·萨哈比因涉嫌绑架其三岁侄女并索要1000万奈拉赎金被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 26-year-old woman, Saadiya Sahabi, has been arrested for allegedly abducting her three-year-old niece and demanding a N10m ransom for the child’s release."
+    },
+    {
+     "fact": "嫌疑人于11月10日在赞法拉州邦古杜地方政府区贝拉区被捕，儿童已成功获救",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "was arrested on November 10 at Bela District, Bungudu Local Government Area of Zamfara State, while the child was successfully rescued"
+    },
+    {
+     "fact": "据称受害者父亲于10月29日接到匿名电话，对方声称孩子在其手中并索要1000万奈拉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "he received a telephone call from a concealed number on October 29, during which the caller claimed to have his daughter in custody and demanded N10m for her release"
+    }
+   ],
+   "uncertainties": [
+    "绑架指控目前仅为警方说法，尚未经法院审理证实",
+    "案件信息目前仅来自单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_2f78ee473da5af18",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

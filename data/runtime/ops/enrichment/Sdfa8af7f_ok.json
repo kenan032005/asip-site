@@ -1,0 +1,138 @@
+{
+ "label": "Sdfa8af7f",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "ce53b1e143ba3b92d3fc7745e80ad6f04fe233c9f3716ef3fff7f67301f2e64f",
+ "tokens": {
+  "input_tokens": 2798,
+  "output_tokens": 501,
+  "total_tokens": 3299
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"死亡人数为政府初步统计，尚未最终确认\", \"冲突具体经过有待司法调查核实\", \"目前仅RFI单一来源报道，尚缺乏交叉验证\"]",
+    "after": "[\"死亡人数为政府初步统计，尚未最终确认\", \"冲突具体经过有待司法调查核实\", \"目前仅RFI单一来源报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "几内亚手工采金冲突：锡吉里地区冲突引发批评",
+   "summary_zh": "几内亚锡吉里金矿区的Bouré-Balato周三发生手工采金者与国防安全部队的冲突，据政府初步统计至少10人死亡。政府称冲突源于一次巡逻受阻后双方交火，多个非政府组织指责安全部队过度使用武力。反对派人士也谴责暴力。目前该事件为单一来源报道。",
+   "event_type": "civil_unrest",
+   "country_iso3": "GIN",
+   "location": {
+    "country_iso3": "GIN",
+    "admin1": "锡吉里",
+    "city": "Bouré-Balato",
+    "site": null,
+    "raw_text": "région de Siguiri, Bouré-Balato"
+   },
+   "key_facts": [
+    {
+     "fact": "几内亚锡吉里地区Bouré-Balato发生手工采金者与安全部队冲突",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'interdiction de l'orpaillage artisanal le 2 novembre a tourné à l'affrontement entre des orpailleurs et les forces de défense et de sécurité"
+    },
+    {
+     "fact": "据政府初步统计，冲突造成至少10人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "faisant au moins 10 morts selon un bilan provisoire du gouvernement"
+    },
+    {
+     "fact": "政府称冲突起因是巡逻受阻后双方交火",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des manifestants ont érigé des barricades sur la voie publique... des tirs ont été échangés entre les manifestants et les forces de défense et de sécurité"
+    },
+    {
+     "fact": "多个非政府组织指责安全部队过度使用武力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Plusieurs ONG dénoncent un usage disproportionné de la force"
+    },
+    {
+     "fact": "反对派人士Cellou Dalein Diallo谴责暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l'opposant en exil Cellou Dalein Diallo... condamne les violences et exprime son indignation"
+    }
+   ],
+   "uncertainties": [
+    "死亡人数为政府初步统计，尚未最终确认",
+    "冲突具体经过有待司法调查核实",
+    "目前仅RFI单一来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "几内亚手工采金冲突：锡吉里地区冲突引发批评",
+   "summary_zh": "几内亚锡吉里金矿区的Bouré-Balato周三发生手工采金者与国防安全部队的冲突，据政府初步统计至少10人死亡。政府称冲突源于一次巡逻受阻后双方交火，多个非政府组织指责安全部队过度使用武力。反对派人士也谴责暴力。目前该事件为单一来源报道。",
+   "event_type": "civil_unrest",
+   "country_iso3": "GIN",
+   "location": {
+    "country_iso3": "GIN",
+    "admin1": "锡吉里",
+    "city": "Bouré-Balato",
+    "site": null,
+    "raw_text": "région de Siguiri, Bouré-Balato"
+   },
+   "key_facts": [
+    {
+     "fact": "几内亚锡吉里地区Bouré-Balato发生手工采金者与安全部队冲突",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'interdiction de l'orpaillage artisanal le 2 novembre a tourné à l'affrontement entre des orpailleurs et les forces de défense et de sécurité"
+    },
+    {
+     "fact": "据政府初步统计，冲突造成至少10人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "faisant au moins 10 morts selon un bilan provisoire du gouvernement"
+    },
+    {
+     "fact": "政府称冲突起因是巡逻受阻后双方交火",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des manifestants ont érigé des barricades sur la voie publique... des tirs ont été échangés entre les manifestants et les forces de défense et de sécurité"
+    },
+    {
+     "fact": "多个非政府组织指责安全部队过度使用武力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Plusieurs ONG dénoncent un usage disproportionné de la force"
+    },
+    {
+     "fact": "反对派人士Cellou Dalein Diallo谴责暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l'opposant en exil Cellou Dalein Diallo... condamne les violences et exprime son indignation"
+    }
+   ],
+   "uncertainties": [
+    "死亡人数为政府初步统计，尚未最终确认",
+    "冲突具体经过有待司法调查核实",
+    "目前仅RFI单一来源报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_b7bdf746dfa8af7f",
+ "disease_event_id": null,
+ "country_code": "GN"
+}
