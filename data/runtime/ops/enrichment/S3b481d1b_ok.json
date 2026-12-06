@@ -1,0 +1,139 @@
+{
+ "label": "S3b481d1b",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "bc824a47211c30775e8c59608547277b92d29e468d92ef6ee7c135cccee1a6b7",
+ "tokens": {
+  "input_tokens": 2912,
+  "output_tokens": 826,
+  "total_tokens": 3738
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "马里：Jnim武装在塞古和莫普提地区袭击平民",
+   "summary_zh": "据RFI报道，与基地组织有关联的Jnim武装分子近期在马里塞古和莫普提地区针对平民发动袭击。11月8日前后，一架无人机袭击了塞古地区纳姆帕拉的市场，造成一名平民死亡、约十人受伤；当地消息源称袭击由Jnim实施，可能是对当天早些时候交火的报复，但Jnim未宣称对此负责。此外，11月3日至5日，莫普提地区多个受多佐猎人保护的村庄因遭袭和无人机射击而居民被迫逃离。马里军方则声称对布古尼和杜恩察地区的“恐怖目标”实施了空袭。",
+   "event_type": "terrorism",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": "塞古地区",
+    "city": "纳姆帕拉",
+    "site": "市场",
+    "raw_text": "Nampala, région de Ségou, Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "马里军方声称对布古尼地区卡迪亚纳和杜恩察地区布尔凯西的“恐怖目标”实施空袭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'armée malienne a revendiqué ce vendredi 13 novembre 2026 des frappes aériennes contre des cibles « terroristes » à Kadiana, région de Bougouni, et à Boulkessi, région de Douentza."
+    },
+    {
+     "fact": "Jnim武装分子声称对通布图地区莱雷军营的炮击和莫普提地区两起军事阵地袭击负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les jihadistes du Jnim, liés à al-Qaïda, avaient revendiqué des tirs d'obus contre le camp militaire de Léré, région de Tombouctou, et deux attaques contre des positions militaires de la région de Mopti."
+    },
+    {
+     "fact": "一架无人机袭击塞古地区纳姆帕拉市场，造成一名平民死亡、约十人受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dimanche dernier, vers 17 heures, un drone frappe le marché de Nampala, région de Ségou, et tue un civil ... Une dizaine d'autres personnes sont blessées, dont trois gravement."
+    },
+    {
+     "fact": "RFI联系的消息源称纳姆帕拉市场袭击由Jnim实施，可能是对当天早些时候交火的报复",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les sources jointes par RFI n'ont aucun doute : ce sont les jihadistes qui ont tiré. ... Les jihadistes auraient agi en représailles"
+    },
+    {
+     "fact": "Jnim未宣称对纳姆帕拉袭击负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les jihadistes du Jnim ... n'ont pas revendiqué cette attaque."
+    },
+    {
+     "fact": "11月3日至5日，莫普提地区四个村庄居民因遭袭和无人机射击被迫逃离",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "entre le 3 et le 5 novembre, Diengo, Goundaka et Djongué-Bambara ... et Kabio ... se sont vidés de leurs habitants, contraints à la fuite par la multiplication des attaques et des tirs de drones du Jnim."
+    }
+   ],
+   "uncertainties": [
+    "纳姆帕拉市场袭击的实施方为当地消息源说法，Jnim未宣称负责，尚未获独立确认",
+    "袭击动机为报复交火属消息源推测，未获证实",
+    "伤亡人数（一名死者、约十人受伤）来自单一来源RFI，尚缺乏交叉验证",
+    "Jnim未就近期针对平民的袭击作出表态"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "马里：Jnim武装在塞古和莫普提地区袭击平民",
+   "summary_zh": "据RFI报道，与基地组织有关联的Jnim武装分子近期在马里塞古和莫普提地区针对平民发动袭击。11月8日前后，一架无人机袭击了塞古地区纳姆帕拉的市场，造成一名平民死亡、约十人受伤；当地消息源称袭击由Jnim实施，可能是对当天早些时候交火的报复，但Jnim未宣称对此负责。此外，11月3日至5日，莫普提地区多个受多佐猎人保护的村庄因遭袭和无人机射击而居民被迫逃离。马里军方则声称对布古尼和杜恩察地区的“恐怖目标”实施了空袭。",
+   "event_type": "terrorism",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": "塞古地区",
+    "city": "纳姆帕拉",
+    "site": "市场",
+    "raw_text": "Nampala, région de Ségou, Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "马里军方声称对布古尼地区卡迪亚纳和杜恩察地区布尔凯西的“恐怖目标”实施空袭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'armée malienne a revendiqué ce vendredi 13 novembre 2026 des frappes aériennes contre des cibles « terroristes » à Kadiana, région de Bougouni, et à Boulkessi, région de Douentza."
+    },
+    {
+     "fact": "Jnim武装分子声称对通布图地区莱雷军营的炮击和莫普提地区两起军事阵地袭击负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les jihadistes du Jnim, liés à al-Qaïda, avaient revendiqué des tirs d'obus contre le camp militaire de Léré, région de Tombouctou, et deux attaques contre des positions militaires de la région de Mopti."
+    },
+    {
+     "fact": "一架无人机袭击塞古地区纳姆帕拉市场，造成一名平民死亡、约十人受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dimanche dernier, vers 17 heures, un drone frappe le marché de Nampala, région de Ségou, et tue un civil ... Une dizaine d'autres personnes sont blessées, dont trois gravement."
+    },
+    {
+     "fact": "RFI联系的消息源称纳姆帕拉市场袭击由Jnim实施，可能是对当天早些时候交火的报复",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les sources jointes par RFI n'ont aucun doute : ce sont les jihadistes qui ont tiré. ... Les jihadistes auraient agi en représailles"
+    },
+    {
+     "fact": "Jnim未宣称对纳姆帕拉袭击负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les jihadistes du Jnim ... n'ont pas revendiqué cette attaque."
+    },
+    {
+     "fact": "11月3日至5日，莫普提地区四个村庄居民因遭袭和无人机射击被迫逃离",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "entre le 3 et le 5 novembre, Diengo, Goundaka et Djongué-Bambara ... et Kabio ... se sont vidés de leurs habitants, contraints à la fuite par la multiplication des attaques et des tirs de drones du Jnim."
+    }
+   ],
+   "uncertainties": [
+    "纳姆帕拉市场袭击的实施方为当地消息源说法，Jnim未宣称负责，尚未获独立确认",
+    "袭击动机为报复交火属消息源推测，未获证实",
+    "伤亡人数（一名死者、约十人受伤）来自单一来源RFI，尚缺乏交叉验证",
+    "Jnim未就近期针对平民的袭击作出表态"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_7af2f87a3b481d1b",
+ "disease_event_id": null,
+ "country_code": "ML"
+}
