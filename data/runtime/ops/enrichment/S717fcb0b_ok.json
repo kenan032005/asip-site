@@ -1,0 +1,105 @@
+{
+ "label": "S717fcb0b",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "cc413e8d18ff04082a6c939985f439d734f7855ed48c9f47d5750c20e56cb4c8",
+ "tokens": {
+  "input_tokens": 1990,
+  "output_tokens": 379,
+  "total_tokens": 2369
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "暴徒袭击联邦首都区消防员，一名队员受伤",
+   "summary_zh": "尼日利亚阿布贾Gwarimpa地区发生火灾紧急事件期间，消防人员遭到疑似暴徒投掷石块袭击，一名消防员头部受伤。联邦消防局联邦首都区指挥部谴责了这起针对急救人员的袭击，伤者已被送医治疗。目前该事件为单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "阿布贾",
+    "site": "Gwarimpa地区",
+    "raw_text": "Abuja's Gwarimpa area"
+   },
+   "key_facts": [
+    {
+     "fact": "阿布贾Gwarimpa地区消防员在火灾应急响应中遭疑似暴徒投掷石块袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The firefighters were attacked by suspected hoodlums who pelted them with stones, leaving one of the crew members injured."
+    },
+    {
+     "fact": "一名消防员头部受伤并被立即送医",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "leaving one firefighter with a head injury... The injured firefighter was immediately taken to the hospital for medical attention."
+    },
+    {
+     "fact": "联邦消防局联邦首都区指挥部谴责针对急救人员的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Fire Service (FFS), FCT Command, has condemned the attack on some firefighters by residents of the Gwarimpa area during a fire emergency on Friday."
+    }
+   ],
+   "uncertainties": [
+    "袭击者身份尚未证实，报道仅称疑似暴徒",
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "暴徒袭击联邦首都区消防员，一名队员受伤",
+   "summary_zh": "尼日利亚阿布贾Gwarimpa地区发生火灾紧急事件期间，消防人员遭到疑似暴徒投掷石块袭击，一名消防员头部受伤。联邦消防局联邦首都区指挥部谴责了这起针对急救人员的袭击，伤者已被送医治疗。目前该事件为单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "阿布贾",
+    "site": "Gwarimpa地区",
+    "raw_text": "Abuja's Gwarimpa area"
+   },
+   "key_facts": [
+    {
+     "fact": "阿布贾Gwarimpa地区消防员在火灾应急响应中遭疑似暴徒投掷石块袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The firefighters were attacked by suspected hoodlums who pelted them with stones, leaving one of the crew members injured."
+    },
+    {
+     "fact": "一名消防员头部受伤并被立即送医",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "leaving one firefighter with a head injury... The injured firefighter was immediately taken to the hospital for medical attention."
+    },
+    {
+     "fact": "联邦消防局联邦首都区指挥部谴责针对急救人员的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Federal Fire Service (FFS), FCT Command, has condemned the attack on some firefighters by residents of the Gwarimpa area during a fire emergency on Friday."
+    }
+   ],
+   "uncertainties": [
+    "袭击者身份尚未证实，报道仅称疑似暴徒",
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_b3118d7d717fcb0b",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
