@@ -1,0 +1,126 @@
+{
+ "label": "Sf53b4190",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "420b66e56d1306f10af9d4e31c26bc82cdc5793f29a3775c32da5ceac633295a",
+ "tokens": {
+  "input_tokens": 2466,
+  "output_tokens": 547,
+  "total_tokens": 3013
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"收入数字为受访者自述，未获独立核实\", \"目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证\"]",
+    "after": "[\"收入数字为受访者自述，未获独立核实\", \"目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳：季节性捕鱼成为第九区青年的生计来源",
+   "summary_zh": "在乍得恩贾梅纳第九区Gardolé Djedid街区，部分青年利用雨季积水形成的临时水域从事手工捕鱼，以获取食物和收入。据Alwihda Info报道，一名青年渔民称其与弟弟从事该活动已近五年，每日收入约3000至5000中非法郎。该活动严格受季节限制，属非正规生计方式。",
+   "event_type": "natural_disaster",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "Gardolé Djedid街区（第九区）",
+    "raw_text": "Au quartier Gardolé Djedid, dans le 9ᵉ arrondissement de N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳第九区Gardolé Djedid街区青年利用季节性积水从事手工捕鱼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au quartier Gardolé Djedid, dans le 9ᵉ arrondissement de N'Djamena, certains jeunes pratiquent la pêche artisanale pour se nourrir et gagner leur vie."
+    },
+    {
+     "fact": "一名青年渔民称与弟弟从事该活动已近五年，捕鱼期通常为3月至4月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« Cela fait presque cinq ans que nous pratiquons cette activité, mon petit frère et moi. Pendant les périodes d'inondation, nous pêchons jusqu'à ce que l'eau tarisse, généralement entre mars et avril »"
+    },
+    {
+     "fact": "每日收入通常在3000至5000中非法郎之间",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "ils génèrent généralement entre 3 000 et 5 000 francs CFA par jour, selon les volumes pêchés et vendus"
+    },
+    {
+     "fact": "该捕鱼活动为季节性且不稳定，积水退去后渔获减少",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette activité demeure précaire et strictement saisonnière. Dès que les inondations refluent, les prises s'amenuisent"
+    }
+   ],
+   "uncertainties": [
+    "收入数字为受访者自述，未获独立核实",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳：季节性捕鱼成为第九区青年的生计来源",
+   "summary_zh": "在乍得恩贾梅纳第九区Gardolé Djedid街区，部分青年利用雨季积水形成的临时水域从事手工捕鱼，以获取食物和收入。据Alwihda Info报道，一名青年渔民称其与弟弟从事该活动已近五年，每日收入约3000至5000中非法郎。该活动严格受季节限制，属非正规生计方式。",
+   "event_type": "natural_disaster",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": "Gardolé Djedid街区（第九区）",
+    "raw_text": "Au quartier Gardolé Djedid, dans le 9ᵉ arrondissement de N'Djamena"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳第九区Gardolé Djedid街区青年利用季节性积水从事手工捕鱼",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au quartier Gardolé Djedid, dans le 9ᵉ arrondissement de N'Djamena, certains jeunes pratiquent la pêche artisanale pour se nourrir et gagner leur vie."
+    },
+    {
+     "fact": "一名青年渔民称与弟弟从事该活动已近五年，捕鱼期通常为3月至4月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« Cela fait presque cinq ans que nous pratiquons cette activité, mon petit frère et moi. Pendant les périodes d'inondation, nous pêchons jusqu'à ce que l'eau tarisse, généralement entre mars et avril »"
+    },
+    {
+     "fact": "每日收入通常在3000至5000中非法郎之间",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "ils génèrent généralement entre 3 000 et 5 000 francs CFA par jour, selon les volumes pêchés et vendus"
+    },
+    {
+     "fact": "该捕鱼活动为季节性且不稳定，积水退去后渔获减少",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette activité demeure précaire et strictement saisonnière. Dès que les inondations refluent, les prises s'amenuisent"
+    }
+   ],
+   "uncertainties": [
+    "收入数字为受访者自述，未获独立核实",
+    "目前仅单一来源（Alwihda Info）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_860e164af53b4190",
+ "disease_event_id": null,
+ "country_code": "TD"
+}

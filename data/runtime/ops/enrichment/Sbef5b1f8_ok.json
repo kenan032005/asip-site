@@ -1,0 +1,137 @@
+{
+ "label": "Sbef5b1f8",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "d2cfa987e3e0f906f5d8fd741f00c0fc56d939dbd3805be20923e035542c1fa6",
+ "tokens": {
+  "input_tokens": 2451,
+  "output_tokens": 565,
+  "total_tokens": 3016
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "民间社会呼吁对瓦乌解除武装部队进行监督",
+   "summary_zh": "西加扎勒河州民间社会组织呼吁政府监督在瓦乌县开展解除武装行动的安全部队，此前有报道称行动期间发生抢劫，民众安全引发担忧。该组织要求追究士兵不当行为责任，包括据称在行动中盗窃居民财产。瓦乌县上周在总统萨尔瓦·基尔宣布的紧急状态下开展了此次行动，行动指挥官称紧急措施将持续六个月。民间社会还警告不安全局势可能影响准备参加小学毕业考试的学生。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "西加扎勒河州",
+    "city": "瓦乌县",
+    "site": null,
+    "raw_text": "Wau County, Western Bahr el Ghazal State"
+   },
+   "key_facts": [
+    {
+     "fact": "西加扎勒河州民间社会组织呼吁政府监督瓦乌县解除武装行动的安全部队",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Civil society groups in Western Bahr el Ghazal State have urged the government to monitor security forces conducting a disarmament operation in Wau County"
+    },
+    {
+     "fact": "此前有报道称行动期间发生抢劫，民众安全引发担忧",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following reports of looting and concerns over civilian safety"
+    },
+    {
+     "fact": "该组织要求追究士兵不当行为责任，包括据称盗窃居民财产",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "hold soldiers accountable for misconduct, including the alleged theft of residents' property during the operation"
+    },
+    {
+     "fact": "瓦乌县上周在总统萨尔瓦·基尔宣布的紧急状态下开展解除武装行动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Wau County experienced a disarmament operation last week under a state of emergency declared by President Salva Kiir"
+    },
+    {
+     "fact": "行动指挥官称紧急措施将持续六个月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The commander overseeing the operation said the emergency measures would last six months"
+    },
+    {
+     "fact": "大巴加里帕亚姆最高酋长报告行动期间发生抢劫，医院和法院财物被拿走",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Paramount Chief of Greater Bagari Payam reported looting during the operation, saying hospitals had been looted and furniture and a solar power system had been taken from a court"
+    }
+   ],
+   "uncertainties": [
+    "士兵盗窃居民财产为据称，尚未证实",
+    "抢劫报道来自单一来源（Radio Tamazuj），尚缺乏交叉验证",
+    "解除武装行动对考试安全的具体影响尚未评估"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "民间社会呼吁对瓦乌解除武装部队进行监督",
+   "summary_zh": "西加扎勒河州民间社会组织呼吁政府监督在瓦乌县开展解除武装行动的安全部队，此前有报道称行动期间发生抢劫，民众安全引发担忧。该组织要求追究士兵不当行为责任，包括据称在行动中盗窃居民财产。瓦乌县上周在总统萨尔瓦·基尔宣布的紧急状态下开展了此次行动，行动指挥官称紧急措施将持续六个月。民间社会还警告不安全局势可能影响准备参加小学毕业考试的学生。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "西加扎勒河州",
+    "city": "瓦乌县",
+    "site": null,
+    "raw_text": "Wau County, Western Bahr el Ghazal State"
+   },
+   "key_facts": [
+    {
+     "fact": "西加扎勒河州民间社会组织呼吁政府监督瓦乌县解除武装行动的安全部队",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Civil society groups in Western Bahr el Ghazal State have urged the government to monitor security forces conducting a disarmament operation in Wau County"
+    },
+    {
+     "fact": "此前有报道称行动期间发生抢劫，民众安全引发担忧",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following reports of looting and concerns over civilian safety"
+    },
+    {
+     "fact": "该组织要求追究士兵不当行为责任，包括据称盗窃居民财产",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "hold soldiers accountable for misconduct, including the alleged theft of residents' property during the operation"
+    },
+    {
+     "fact": "瓦乌县上周在总统萨尔瓦·基尔宣布的紧急状态下开展解除武装行动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Wau County experienced a disarmament operation last week under a state of emergency declared by President Salva Kiir"
+    },
+    {
+     "fact": "行动指挥官称紧急措施将持续六个月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The commander overseeing the operation said the emergency measures would last six months"
+    },
+    {
+     "fact": "大巴加里帕亚姆最高酋长报告行动期间发生抢劫，医院和法院财物被拿走",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Paramount Chief of Greater Bagari Payam reported looting during the operation, saying hospitals had been looted and furniture and a solar power system had been taken from a court"
+    }
+   ],
+   "uncertainties": [
+    "士兵盗窃居民财产为据称，尚未证实",
+    "抢劫报道来自单一来源（Radio Tamazuj），尚缺乏交叉验证",
+    "解除武装行动对考试安全的具体影响尚未评估"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_488be340bef5b1f8",
+ "disease_event_id": null,
+ "country_code": "SS"
+}

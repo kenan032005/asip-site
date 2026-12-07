@@ -1,0 +1,115 @@
+{
+ "label": "Sa69d08d9",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "8e9c430bcd0f5a8aaed5326c9a4cefe3ab2bbf1b3db22d06a5f1d6a909f67f75",
+ "tokens": {
+  "input_tokens": 2693,
+  "output_tokens": 477,
+  "total_tokens": 3170
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "肯尼亚内罗毕附近一在建楼房坍塌致六人死亡",
+   "summary_zh": "2026年11月13日，肯尼亚内罗毕东南部Syokimau一处在建楼房在浇筑混凝土作业期间发生部分坍塌，造成六名工人死亡、五人受伤。警方初步判断可能是支撑新浇混凝土的模板出现故障。现场405名工人已全部清点完毕，工地已被关闭以进行技术检查。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "KEN",
+   "location": {
+    "country_iso3": "KEN",
+    "admin1": "内罗毕郡",
+    "city": "内罗毕",
+    "site": "Syokimau在建工地",
+    "raw_text": "Syokimau, au sud-est de Nairobi, au Kenya"
+   },
+   "key_facts": [
+    {
+     "fact": "2026年11月13日，内罗毕东南部Syokimau一处在建楼房部分坍塌，六名工人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Six ouvriers ont été tués vendredi 13 novembre 2026 dans l'effondrement partiel d'un immeuble en construction à Syokimau, au sud-est de Nairobi, au Kenya."
+    },
+    {
+     "fact": "另有五人在事故中受伤并住院",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cinq autres personnes ont été blessées lors de cet accident survenu pendant des travaux de bétonnage."
+    },
+    {
+     "fact": "警方初步判断可能是支撑新浇混凝土的模板出现故障",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les premiers constats rapportés par la police évoquent une possible défaillance du coffrage utilisé pour soutenir le béton frais."
+    },
+    {
+     "fact": "现场405名工人已全部清点完毕，工地被关闭以进行技术检查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les 405 ouvriers présents sur le site avaient tous été recensés. Les autorités ont fermé le chantier et engagé des examens techniques"
+    }
+   ],
+   "uncertainties": [
+    "坍塌原因尚未证实，警方仅称可能是模板故障",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "肯尼亚内罗毕附近一在建楼房坍塌致六人死亡",
+   "summary_zh": "2026年11月13日，肯尼亚内罗毕东南部Syokimau一处在建楼房在浇筑混凝土作业期间发生部分坍塌，造成六名工人死亡、五人受伤。警方初步判断可能是支撑新浇混凝土的模板出现故障。现场405名工人已全部清点完毕，工地已被关闭以进行技术检查。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "KEN",
+   "location": {
+    "country_iso3": "KEN",
+    "admin1": "内罗毕郡",
+    "city": "内罗毕",
+    "site": "Syokimau在建工地",
+    "raw_text": "Syokimau, au sud-est de Nairobi, au Kenya"
+   },
+   "key_facts": [
+    {
+     "fact": "2026年11月13日，内罗毕东南部Syokimau一处在建楼房部分坍塌，六名工人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Six ouvriers ont été tués vendredi 13 novembre 2026 dans l'effondrement partiel d'un immeuble en construction à Syokimau, au sud-est de Nairobi, au Kenya."
+    },
+    {
+     "fact": "另有五人在事故中受伤并住院",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cinq autres personnes ont été blessées lors de cet accident survenu pendant des travaux de bétonnage."
+    },
+    {
+     "fact": "警方初步判断可能是支撑新浇混凝土的模板出现故障",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les premiers constats rapportés par la police évoquent une possible défaillance du coffrage utilisé pour soutenir le béton frais."
+    },
+    {
+     "fact": "现场405名工人已全部清点完毕，工地被关闭以进行技术检查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les 405 ouvriers présents sur le site avaient tous été recensés. Les autorités ont fermé le chantier et engagé des examens techniques"
+    }
+   ],
+   "uncertainties": [
+    "坍塌原因尚未证实，警方仅称可能是模板故障",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_d8784a3ea69d08d9",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
