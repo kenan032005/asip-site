@@ -1,0 +1,115 @@
+{
+ "label": "S0610b690",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "c07f7b840285986e2021e61a3abe79d6d1dc7f5ed555bfcc530a65328e3791be",
+ "tokens": {
+  "input_tokens": 2007,
+  "output_tokens": 437,
+  "total_tokens": 2444
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "ADC指控尼日利亚律师协会在卡卢言论争议中偏袒执政党",
+   "summary_zh": "非洲民主大会（ADC）指控尼日利亚律师协会（NBA）因律师卡卢·卡卢就联邦高等法院法官发表评论而将其移交纪律小组，认为此举存在偏见。ADC称，上诉法院曾批评法官彼得·利夫的操守，但NBA未表现出同等关切。ADC于周六发表声明，警告NBA不要卷入涉及反对派的政治危机。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "非洲民主大会指控尼日利亚律师协会在针对反对派的政治斗争中选边站",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The African Democratic Congress has accused the Nigerian Bar Association of taking sides in the political battle against the opposition"
+    },
+    {
+     "fact": "尼日利亚律师协会因律师卡卢·卡卢评论联邦高等法院法官而将其移交纪律小组",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following its decision to refer a lawyer, Kalu Kalu, to a disciplinary panel over his comments about a Federal High Court judge"
+    },
+    {
+     "fact": "ADC称NBA未对上诉法院批评法官彼得·利夫操守一事表现出同等关切",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "It argued that it had failed to show similar concern when the Court of Appeal criticised the conduct of the judge, Justice Peter Lifu"
+    },
+    {
+     "fact": "ADC警告NBA不要卷入涉及反对派的政治危机",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the ADC warned the NBA against allowing itself to be drawn into the political crisis involving the opposition"
+    }
+   ],
+   "uncertainties": [
+    "ADC的指控为单方面说法，NBA方面回应未在报道中体现",
+    "目前仅一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "ADC指控尼日利亚律师协会在卡卢言论争议中偏袒执政党",
+   "summary_zh": "非洲民主大会（ADC）指控尼日利亚律师协会（NBA）因律师卡卢·卡卢就联邦高等法院法官发表评论而将其移交纪律小组，认为此举存在偏见。ADC称，上诉法院曾批评法官彼得·利夫的操守，但NBA未表现出同等关切。ADC于周六发表声明，警告NBA不要卷入涉及反对派的政治危机。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "非洲民主大会指控尼日利亚律师协会在针对反对派的政治斗争中选边站",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The African Democratic Congress has accused the Nigerian Bar Association of taking sides in the political battle against the opposition"
+    },
+    {
+     "fact": "尼日利亚律师协会因律师卡卢·卡卢评论联邦高等法院法官而将其移交纪律小组",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following its decision to refer a lawyer, Kalu Kalu, to a disciplinary panel over his comments about a Federal High Court judge"
+    },
+    {
+     "fact": "ADC称NBA未对上诉法院批评法官彼得·利夫操守一事表现出同等关切",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "It argued that it had failed to show similar concern when the Court of Appeal criticised the conduct of the judge, Justice Peter Lifu"
+    },
+    {
+     "fact": "ADC警告NBA不要卷入涉及反对派的政治危机",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the ADC warned the NBA against allowing itself to be drawn into the political crisis involving the opposition"
+    }
+   ],
+   "uncertainties": [
+    "ADC的指控为单方面说法，NBA方面回应未在报道中体现",
+    "目前仅一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_91cf65dd0610b690",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
