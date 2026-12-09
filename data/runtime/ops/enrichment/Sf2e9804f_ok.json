@@ -1,0 +1,124 @@
+{
+ "label": "Sf2e9804f",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "84be4b76bb75d01fdc0343d9256fc411a70dd492588f565ef7394852f1792c40",
+ "tokens": {
+  "input_tokens": 2806,
+  "output_tokens": 429,
+  "total_tokens": 3235
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"目前仅有一个来源（Tchadinfos）报道，尚缺乏交叉验证\"]",
+    "after": "[\"目前仅有一个来源（Tchadinfos）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得改革党在阿贝歇举行第二次全国代表大会",
+   "summary_zh": "乍得改革党（PR）于2026年11月14日星期六在阿贝歇召开第二次全国代表大会，会议由该党全国主席亚辛·阿卜德拉曼·萨基内主持，多名党内负责人及众多党员出席。大会主题为“改革国家、加强民主、要求轮替、服务人民”。据单一来源报道，会议期间还向多位党内人士颁发了表彰证书。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "阿贝歇",
+    "site": null,
+    "raw_text": "Abéché"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得改革党在阿贝歇召开第二次全国代表大会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Parti réformiste (PR) a ouvert ce samedi 14 novembre 2026, son deuxième congrès ordinaire à Abéché."
+    },
+    {
+     "fact": "大会由该党全国主席亚辛·阿卜德拉曼·萨基内主持",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les travaux se sont déroulés sous la présidence de son président national, Yacine Abdraman Sakine"
+    },
+    {
+     "fact": "大会主题为“改革国家、加强民主、要求轮替、服务人民”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Placée sous le thème « Réformer l’État, renforcer la démocratie, exiger l’alternance et servir le peuple »"
+    },
+    {
+     "fact": "会议期间多位党内人士获颁表彰证书",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "plusieurs personnalités du Parti réformiste ont reçu des attestations de reconnaissance"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Tchadinfos）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "none",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得改革党在阿贝歇举行第二次全国代表大会",
+   "summary_zh": "乍得改革党（PR）于2026年11月14日星期六在阿贝歇召开第二次全国代表大会，会议由该党全国主席亚辛·阿卜德拉曼·萨基内主持，多名党内负责人及众多党员出席。大会主题为“改革国家、加强民主、要求轮替、服务人民”。据单一来源报道，会议期间还向多位党内人士颁发了表彰证书。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "阿贝歇",
+    "site": null,
+    "raw_text": "Abéché"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得改革党在阿贝歇召开第二次全国代表大会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Parti réformiste (PR) a ouvert ce samedi 14 novembre 2026, son deuxième congrès ordinaire à Abéché."
+    },
+    {
+     "fact": "大会由该党全国主席亚辛·阿卜德拉曼·萨基内主持",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les travaux se sont déroulés sous la présidence de son président national, Yacine Abdraman Sakine"
+    },
+    {
+     "fact": "大会主题为“改革国家、加强民主、要求轮替、服务人民”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Placée sous le thème « Réformer l’État, renforcer la démocratie, exiger l’alternance et servir le peuple »"
+    },
+    {
+     "fact": "会议期间多位党内人士获颁表彰证书",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "plusieurs personnalités du Parti réformiste ont reçu des attestations de reconnaissance"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Tchadinfos）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "none",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_55fdc16ff2e9804f",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
