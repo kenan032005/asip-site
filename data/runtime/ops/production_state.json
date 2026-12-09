@@ -5,7 +5,7 @@
  "last_ai_run": null,
  "last_successful_ai": "2026-12-09T02:58:29Z",
  "last_disease_run": null,
- "last_daily_report": "2026-12-07T16:03:44Z",
+ "last_daily_report": "2026-12-09T15:29:24Z",
  "last_weekly_report": "2026-12-06T00:59:51Z",
  "last_deploy": null,
  "processed_hashes": {
@@ -357,6 +357,10 @@
    "daily:canonical:2026-12-08": {
     "classification": "FALLBACK",
     "fact_pack_hash": "1e1bb275a1cddbeafc60ed4b8d421443261a1873d8d09e4b5660382f93edc819"
+   },
+   "daily:canonical:2026-12-09": {
+    "classification": "HOLD",
+    "fact_pack_hash": "0bebf7c26cdca9c689d2e874221c7f70d04278c3fcde17c85fe634bebdcfe8cd"
    }
   },
   "social_enrichment": {
@@ -20376,6 +20380,42 @@
     "cache_hit": false,
     "enriched_at": "2026-12-09T02:58:28Z",
     "gate": "PASS"
+   },
+   "EVT_75d266e34e1aa83b": {
+    "status": "ok",
+    "public_eligible": true,
+    "content_hash": "81479c2eba120367d0dfdc8599c3929ea5da12ac1ae8c6cceb0f09e75dca9cc0",
+    "ai_input_hash": "17117a5660f144ca1e1b64aefa3b0136c21705ac86e859dfbb2acdeeaa1ba1b5",
+    "cache_hit": false,
+    "enriched_at": "2026-12-09T15:29:11Z",
+    "gate": "PASS"
+   },
+   "EVT_28c8c8e1661fb0e8": {
+    "status": "ok",
+    "public_eligible": true,
+    "content_hash": "5be43c6b15a78da3c856fd068b212f8df048ce7a885da04257722ce874b4a74a",
+    "ai_input_hash": "c087f2b21da86905283415e67ba780cceccf93152cd9628a75e728b0f21e7a61",
+    "cache_hit": false,
+    "enriched_at": "2026-12-09T15:29:15Z",
+    "gate": "PASS"
+   },
+   "EVT_b142bede88214dc3": {
+    "status": "ok",
+    "public_eligible": true,
+    "content_hash": "8e60d3b2aa1fe1ee84aaf72a80fbbca6388d7a16e4c26d187042a18043a1c99a",
+    "ai_input_hash": "c24f623885116b4938744581d8870b420ad9b3c3ae1eab900bd605372aab507d",
+    "cache_hit": false,
+    "enriched_at": "2026-12-09T15:29:19Z",
+    "gate": "PASS"
+   },
+   "EVT_0f095d0fa3bb7eb2": {
+    "status": "invalid_response_shape",
+    "public_eligible": false,
+    "content_hash": "8c84590cf5c9147d629ca880ef2665a4febe5173c0c641f0dda25bd7308f6194",
+    "ai_input_hash": "575d77f8c31cb8c999e5d860d672cea913622eb3c5c13ef4bec335a9d139b853",
+    "cache_hit": false,
+    "enriched_at": "2026-12-09T15:29:23Z",
+    "gate": null
    }
   },
   "disease_enrichment": {
@@ -21562,14 +21602,20 @@
    "record_id": "EVT_981f16420c4c1273",
    "status": "schema_failure",
    "reason": "schema_failure"
+  },
+  {
+   "kind": "social",
+   "record_id": "EVT_0f095d0fa3bb7eb2",
+   "status": "invalid_response_shape",
+   "reason": "invalid_response_shape"
   }
  ],
  "ai_usage_totals": {
   "social_enrichment": {
-   "input_tokens": 6048047,
-   "output_tokens": 1200289,
-   "total_tokens": 7248336,
-   "calls": 2649
+   "input_tokens": 6058713,
+   "output_tokens": 1202306,
+   "total_tokens": 7261019,
+   "calls": 2653
   },
   "disease_enrichment": {
    "input_tokens": 28433,
@@ -21592,6 +21638,6 @@
   "brief_analysis": {}
  },
  "reports": {},
- "last_successful_daily_report": "2026-12-07T16:03:44Z",
+ "last_successful_daily_report": "2026-12-09T15:29:24Z",
  "last_successful_weekly_report": "2026-12-06T00:59:51Z"
 }

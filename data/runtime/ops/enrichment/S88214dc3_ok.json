@@ -1,0 +1,121 @@
+{
+ "label": "S88214dc3",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "c24f623885116b4938744581d8870b420ad9b3c3ae1eab900bd605372aab507d",
+ "tokens": {
+  "input_tokens": 2882,
+  "output_tokens": 478,
+  "total_tokens": 3360
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[]",
+    "after": "[\"据ANP(尼日尔官方通讯社)报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   },
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"据ANP(尼日尔官方通讯社)报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "after": "[\"据ANP(尼日尔官方通讯社)报道，目前仅获单一来源支持，尚缺乏交叉验证。\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼亚美：向国防与安全部队人员妻子说明总动员的原则与目标",
+   "summary_zh": "尼日尔总动员委员会主席、准将马马内·苏莱于2026年11月14日星期六在尼亚美会议宫主持了国防与安全部队（FDS）人员妻子会议，介绍总动员的原则与目标。会上强调总动员已被共和国总统提升为战略选项，以应对敌人对国家的持续敌意，并称FDS人员妻子联合会是支持战斗人员的最适格结构。与会者表示将把相关指导转化为家庭与社区中的具体行动。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": null,
+    "city": "尼亚美",
+    "site": "会议宫",
+    "raw_text": "palais des Congrès de Niamey"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔总动员委员会主席、准将马马内·苏莱在尼亚美会议宫主持国防与安全部队人员妻子会议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Président de la Comission de la Mobilisation Générale, le Général de Brigade Mamane Souley, a présidé, ce Samedi 14 novembre 2026 au palais des Congrès de Niamey, la rencontre des épouses des Forces de Défense et de Sécurité (FDS)"
+    },
+    {
+     "fact": "总动员被共和国总统提升为战略选项，理由是敌人对国家持续敌视",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la Mobilisation Générale pour la Défense de la Patrie ... a été érigée au rang d'option stratégique par le Président de la République du Niger, prenant en compte l'hostilité persistante de nos ennemis à l'égard de notre pays"
+    },
+    {
+     "fact": "会议旨在就总动员工作征求FDS人员妻子联合会的意见与支持",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette rencontre est particulière. Sa spécificité réside dans le fait que nous soumettons notre travail à votre sanction"
+    }
+   ],
+   "uncertainties": [],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼亚美：向国防与安全部队人员妻子说明总动员的原则与目标",
+   "summary_zh": "尼日尔总动员委员会主席、准将马马内·苏莱于2026年11月14日星期六在尼亚美会议宫主持了国防与安全部队（FDS）人员妻子会议，介绍总动员的原则与目标。会上强调总动员已被共和国总统提升为战略选项，以应对敌人对国家的持续敌意，并称FDS人员妻子联合会是支持战斗人员的最适格结构。与会者表示将把相关指导转化为家庭与社区中的具体行动。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": null,
+    "city": "尼亚美",
+    "site": "会议宫",
+    "raw_text": "palais des Congrès de Niamey"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔总动员委员会主席、准将马马内·苏莱在尼亚美会议宫主持国防与安全部队人员妻子会议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Président de la Comission de la Mobilisation Générale, le Général de Brigade Mamane Souley, a présidé, ce Samedi 14 novembre 2026 au palais des Congrès de Niamey, la rencontre des épouses des Forces de Défense et de Sécurité (FDS)"
+    },
+    {
+     "fact": "总动员被共和国总统提升为战略选项，理由是敌人对国家持续敌视",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la Mobilisation Générale pour la Défense de la Patrie ... a été érigée au rang d'option stratégique par le Président de la République du Niger, prenant en compte l'hostilité persistante de nos ennemis à l'égard de notre pays"
+    },
+    {
+     "fact": "会议旨在就总动员工作征求FDS人员妻子联合会的意见与支持",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette rencontre est particulière. Sa spécificité réside dans le fait que nous soumettons notre travail à votre sanction"
+    }
+   ],
+   "uncertainties": [
+    "据ANP(尼日尔官方通讯社)报道，目前仅获单一来源支持，尚缺乏交叉验证。",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_b142bede88214dc3",
+ "disease_event_id": null,
+ "country_code": "NE"
+}
