@@ -1,0 +1,126 @@
+{
+ "label": "S98f94ea1",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "b48ae8ceab50e602f4ca01f96220c0bcf9648b6d6e280902bf519d3a959474e0",
+ "tokens": {
+  "input_tokens": 2507,
+  "output_tokens": 592,
+  "total_tokens": 3099
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"起火具体原因尚未确认，仅称卸油时突然起火\", \"目前仅单一来源（Sahara Reporters）报道，尚缺乏交叉验证\"]",
+    "after": "[\"起火具体原因尚未确认，仅称卸油时突然起火\", \"目前仅单一来源（Sahara Reporters）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚夸拉州加油站油罐车起火 险情被成功控制",
+   "summary_zh": "尼日利亚夸拉州Moro地方政府区Aadogun村一加油站内，一辆载有约5.5万升汽油的油罐车在卸油时起火。夸拉州消防局接警后赶赴现场扑救，火势于次日凌晨被控制，加油站及油罐车所载燃油均被成功保护，未酿成更大灾难。消防部门强调燃油转运属高风险作业，须严格遵守安全规程。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "Kwara State",
+    "city": null,
+    "site": "A'A BA'AGEE Nigeria Limited加油站，Aadogun村，Bode Saadu–Kaiama公路沿线",
+    "raw_text": "A'A BA'AGEE Nigeria Limited, a filling station located in Aadogun Village, along the Bode Saadu–Kaiama Road in the Moro Local Government Area of Kwara State"
+   },
+   "key_facts": [
+    {
+     "fact": "一辆载有约5.5万升汽油的油罐车在夸拉州一加油站卸油时起火",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A petrol tanker loaded with approximately 55,000 litres of Premium Motor Spirit (PMS) was engulfed by fire while attempting to discharge its contents at a filling station in Kwara State."
+    },
+    {
+     "fact": "起火地点为Moro地方政府区Aadogun村Bode Saadu–Kaiama公路沿线的A'A BA'AGEE Nigeria Limited加油站",
+     "evidence_field": "location",
+     "evidence_excerpt": "at A'A BA'AGEE Nigeria Limited, a filling station located in Aadogun Village, along the Bode Saadu–Kaiama Road in the Moro Local Government Area of the state"
+    },
+    {
+     "fact": "消防部门于约21:58接警出动，火势于次日约00:20被控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "dispatched firefighters to the scene at approximately 21:58hrs... The fire was eventually brought under control at approximately 00:20hrs on Saturday, November 14"
+    },
+    {
+     "fact": "加油站及油罐车所载约5.5万升汽油被成功保护",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the filling station and the approximately 55,000 litres of PMS carried by the tanker were successfully protected"
+    }
+   ],
+   "uncertainties": [
+    "起火具体原因尚未确认，仅称卸油时突然起火",
+    "目前仅单一来源（Sahara Reporters）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚夸拉州加油站油罐车起火 险情被成功控制",
+   "summary_zh": "尼日利亚夸拉州Moro地方政府区Aadogun村一加油站内，一辆载有约5.5万升汽油的油罐车在卸油时起火。夸拉州消防局接警后赶赴现场扑救，火势于次日凌晨被控制，加油站及油罐车所载燃油均被成功保护，未酿成更大灾难。消防部门强调燃油转运属高风险作业，须严格遵守安全规程。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "Kwara State",
+    "city": null,
+    "site": "A'A BA'AGEE Nigeria Limited加油站，Aadogun村，Bode Saadu–Kaiama公路沿线",
+    "raw_text": "A'A BA'AGEE Nigeria Limited, a filling station located in Aadogun Village, along the Bode Saadu–Kaiama Road in the Moro Local Government Area of Kwara State"
+   },
+   "key_facts": [
+    {
+     "fact": "一辆载有约5.5万升汽油的油罐车在夸拉州一加油站卸油时起火",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A petrol tanker loaded with approximately 55,000 litres of Premium Motor Spirit (PMS) was engulfed by fire while attempting to discharge its contents at a filling station in Kwara State."
+    },
+    {
+     "fact": "起火地点为Moro地方政府区Aadogun村Bode Saadu–Kaiama公路沿线的A'A BA'AGEE Nigeria Limited加油站",
+     "evidence_field": "location",
+     "evidence_excerpt": "at A'A BA'AGEE Nigeria Limited, a filling station located in Aadogun Village, along the Bode Saadu–Kaiama Road in the Moro Local Government Area of the state"
+    },
+    {
+     "fact": "消防部门于约21:58接警出动，火势于次日约00:20被控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "dispatched firefighters to the scene at approximately 21:58hrs... The fire was eventually brought under control at approximately 00:20hrs on Saturday, November 14"
+    },
+    {
+     "fact": "加油站及油罐车所载约5.5万升汽油被成功保护",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the filling station and the approximately 55,000 litres of PMS carried by the tanker were successfully protected"
+    }
+   ],
+   "uncertainties": [
+    "起火具体原因尚未确认，仅称卸油时突然起火",
+    "目前仅单一来源（Sahara Reporters）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_c5c40cee98f94ea1",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
