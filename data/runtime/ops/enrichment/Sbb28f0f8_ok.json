@@ -1,0 +1,127 @@
+{
+ "label": "Sbb28f0f8",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "c934dc5bedc25d2c39bad2020c1a793e8f2c2e0214dcaadaed98c0a924ba1b68",
+ "tokens": {
+  "input_tokens": 2523,
+  "output_tokens": 535,
+  "total_tokens": 3058
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "ADC警告尼日利亚律师协会勿卷入针对反对派的斗争",
+   "summary_zh": "非洲民主大会党（ADC）警告尼日利亚律师协会（NBA），不要在对律师兼政治人物卡卢·卡卢启动纪律程序一事上被拖入针对反对派政治人物的政治斗争。ADC指控NBA选择性愤怒，质疑其为何在上诉法院已对法官彼得·利富行为提出更严厉批评的情况下，仅对卡卢的言论采取纪律行动。NBA方面尚未就此作出回应，相关指控均来自ADC单方面声明。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "非洲民主大会党警告尼日利亚律师协会不要卷入针对反对派的政治斗争",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The African Democratic Congress (ADC) has warned the Nigerian Bar Association (NBA) against allowing itself to be drawn into the political battle against opposition figures"
+    },
+    {
+     "fact": "尼日利亚律师协会决定对律师兼政治人物卡卢·卡卢就其涉法官彼得·利富的言论启动纪律程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following the Association’s decision to initiate disciplinary proceedings against lawyer and politician, Kalu Kalu, over his comments concerning Justice Peter Lifu"
+    },
+    {
+     "fact": "ADC指控尼日利亚律师协会存在选择性愤怒",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The opposition party accused the NBA of selective outrage"
+    },
+    {
+     "fact": "ADC称上诉法院在2026年6月裁决中将利富法官行为描述为“最高形式的司法傲慢”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Court of Appeal’s June 2026 ruling, which it said described Justice Lifu’s conduct as the “highest form of judicial impertinence.”"
+    },
+    {
+     "fact": "ADC指控存在为当权政客服务的“客户法官”网络",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "lawyers who are alleged to operate a network of client judges in the service of conscienceless politicians in power"
+    }
+   ],
+   "uncertainties": [
+    "尼日利亚律师协会尚未对ADC的指控作出回应",
+    "ADC关于“客户法官”网络及法官不当行为的说法为指控，尚未获独立证实",
+    "事件目前仅有一个来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "ADC警告尼日利亚律师协会勿卷入针对反对派的斗争",
+   "summary_zh": "非洲民主大会党（ADC）警告尼日利亚律师协会（NBA），不要在对律师兼政治人物卡卢·卡卢启动纪律程序一事上被拖入针对反对派政治人物的政治斗争。ADC指控NBA选择性愤怒，质疑其为何在上诉法院已对法官彼得·利富行为提出更严厉批评的情况下，仅对卡卢的言论采取纪律行动。NBA方面尚未就此作出回应，相关指控均来自ADC单方面声明。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "非洲民主大会党警告尼日利亚律师协会不要卷入针对反对派的政治斗争",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The African Democratic Congress (ADC) has warned the Nigerian Bar Association (NBA) against allowing itself to be drawn into the political battle against opposition figures"
+    },
+    {
+     "fact": "尼日利亚律师协会决定对律师兼政治人物卡卢·卡卢就其涉法官彼得·利富的言论启动纪律程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "following the Association’s decision to initiate disciplinary proceedings against lawyer and politician, Kalu Kalu, over his comments concerning Justice Peter Lifu"
+    },
+    {
+     "fact": "ADC指控尼日利亚律师协会存在选择性愤怒",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The opposition party accused the NBA of selective outrage"
+    },
+    {
+     "fact": "ADC称上诉法院在2026年6月裁决中将利富法官行为描述为“最高形式的司法傲慢”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Court of Appeal’s June 2026 ruling, which it said described Justice Lifu’s conduct as the “highest form of judicial impertinence.”"
+    },
+    {
+     "fact": "ADC指控存在为当权政客服务的“客户法官”网络",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "lawyers who are alleged to operate a network of client judges in the service of conscienceless politicians in power"
+    }
+   ],
+   "uncertainties": [
+    "尼日利亚律师协会尚未对ADC的指控作出回应",
+    "ADC关于“客户法官”网络及法官不当行为的说法为指控，尚未获独立证实",
+    "事件目前仅有一个来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  }
+ },
+ "event_id": "EVT_a265b762bb28f0f8",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

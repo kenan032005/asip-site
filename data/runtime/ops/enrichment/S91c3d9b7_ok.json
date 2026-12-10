@@ -1,0 +1,160 @@
+{
+ "label": "S91c3d9b7",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "9d99205c46a38e8a4cc29d7b24db37762da0bb53b0fc57510d54ac690d873f80",
+ "tokens": {
+  "input_tokens": 2534,
+  "output_tokens": 803,
+  "total_tokens": 3337
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近\", \"博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认\", \"部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实\", \"绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源\"]",
+    "after": "[\"被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近\", \"博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认\", \"部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实\", \"绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源\", \"据Sahara Reporters报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   },
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近\", \"博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认\", \"部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实\", \"绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源\", \"据Sahara Reporters报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "after": "[\"被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近\", \"博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认\", \"部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实\", \"绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源\", \"据Sahara Reporters报道，目前仅获单一来源支持，尚缺乏交叉验证。\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚博尔诺与尼日尔州被绑儿童在绑匪手中滞留数月",
+   "summary_zh": "尼日利亚博尔诺州和尼日尔州发生多起绑架学童事件，数十名儿童被武装分子劫持数月仍未获释。博尔诺州阿斯基拉-乌巴地方政府区穆萨和拉萨社区的78名儿童截至2026年11月14日已被关押213天；尼日尔州拉菲地方政府区一所伊斯兰学校的15名女学生于10月31日被绑。家长指责当局救援不力，并称绑匪索要1亿奈拉赎金。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "博尔诺州、尼日尔州",
+    "city": null,
+    "site": "阿斯基拉-乌巴地方政府区穆萨和拉萨社区学校；拉菲地方政府区迈库杰里社区伊斯兰学校",
+    "raw_text": "Borno and Niger states, Nigeria; Mussa and Lassa communities in Askira-Uba LGA; Maikujeri community, Rafi LGA"
+   },
+   "key_facts": [
+    {
+     "fact": "博尔诺州穆萨和拉萨社区78名被绑儿童截至2026年11月14日已被关押213天",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In Borno State, 78 children abducted from Mussa and Lassa communities in Askira-Uba Local Government Area have spent 213 days in captivity as of Saturday, November 14, 2026."
+    },
+    {
+     "fact": "5月15日穆萨中小学至少42名学生被绑，6月29日拉萨政府日间中学36名学生被绑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The first incident occurred on May 15, when at least 42 pupils and students were abducted from Mussa Primary and Secondary School. On June 29, another 36 students were kidnapped from Government Day Secondary School in Lassa"
+    },
+    {
+     "fact": "尼日尔州拉菲地方政府区伊斯兰学校15名女学生于2026年10月31日被绑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In Niger State, 15 female students of Madarasatul Nurul Islam, an Islamiyyah school in Maikujeri community, Rafi Local Government Area, have also remained in captivity more than two weeks after their abduction. The students were kidnapped on October 31, 2026"
+    },
+    {
+     "fact": "绑匪于11月3日首次联系家属，索要1亿奈拉赎金",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the kidnappers first contacted the families on November 3, four days after the incident, demanding N100m for the students' release"
+    },
+    {
+     "fact": "家长指责当局未展现足够紧迫的救援行动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "parents accusing the authorities of failing to demonstrate sufficient urgency in rescuing them"
+    },
+    {
+     "fact": "家长担心孩子可能被关押在桑比萨森林和曼达拉山脉附近藏身处",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The parents expressed fears that the children could still be held in hideouts around the Sambisa Forest and Mandara Mountains"
+    }
+   ],
+   "uncertainties": [
+    "被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近",
+    "博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认",
+    "部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实",
+    "绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 88
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚博尔诺与尼日尔州被绑儿童在绑匪手中滞留数月",
+   "summary_zh": "尼日利亚博尔诺州和尼日尔州发生多起绑架学童事件，数十名儿童被武装分子劫持数月仍未获释。博尔诺州阿斯基拉-乌巴地方政府区穆萨和拉萨社区的78名儿童截至2026年11月14日已被关押213天；尼日尔州拉菲地方政府区一所伊斯兰学校的15名女学生于10月31日被绑。家长指责当局救援不力，并称绑匪索要1亿奈拉赎金。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "博尔诺州、尼日尔州",
+    "city": null,
+    "site": "阿斯基拉-乌巴地方政府区穆萨和拉萨社区学校；拉菲地方政府区迈库杰里社区伊斯兰学校",
+    "raw_text": "Borno and Niger states, Nigeria; Mussa and Lassa communities in Askira-Uba LGA; Maikujeri community, Rafi LGA"
+   },
+   "key_facts": [
+    {
+     "fact": "博尔诺州穆萨和拉萨社区78名被绑儿童截至2026年11月14日已被关押213天",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In Borno State, 78 children abducted from Mussa and Lassa communities in Askira-Uba Local Government Area have spent 213 days in captivity as of Saturday, November 14, 2026."
+    },
+    {
+     "fact": "5月15日穆萨中小学至少42名学生被绑，6月29日拉萨政府日间中学36名学生被绑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The first incident occurred on May 15, when at least 42 pupils and students were abducted from Mussa Primary and Secondary School. On June 29, another 36 students were kidnapped from Government Day Secondary School in Lassa"
+    },
+    {
+     "fact": "尼日尔州拉菲地方政府区伊斯兰学校15名女学生于2026年10月31日被绑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In Niger State, 15 female students of Madarasatul Nurul Islam, an Islamiyyah school in Maikujeri community, Rafi Local Government Area, have also remained in captivity more than two weeks after their abduction. The students were kidnapped on October 31, 2026"
+    },
+    {
+     "fact": "绑匪于11月3日首次联系家属，索要1亿奈拉赎金",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the kidnappers first contacted the families on November 3, four days after the incident, demanding N100m for the students' release"
+    },
+    {
+     "fact": "家长指责当局未展现足够紧迫的救援行动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "parents accusing the authorities of failing to demonstrate sufficient urgency in rescuing them"
+    },
+    {
+     "fact": "家长担心孩子可能被关押在桑比萨森林和曼达拉山脉附近藏身处",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The parents expressed fears that the children could still be held in hideouts around the Sambisa Forest and Mandara Mountains"
+    }
+   ],
+   "uncertainties": [
+    "被绑儿童具体关押地点尚未证实，家长仅表示担心在桑比萨森林和曼达拉山脉附近",
+    "博尔诺州州长称儿童即将获释的说法为家长转述，未获官方确认",
+    "部分被绑儿童为两岁以下幼儿的说法为据报道，尚未独立核实",
+    "绑匪索要1亿奈拉赎金及未允许家长与孩子直接通话的说法来自单一家长来源",
+    "据Sahara Reporters报道，目前仅获单一来源支持，尚缺乏交叉验证。",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 88
+  }
+ },
+ "event_id": "EVT_a83e698891c3d9b7",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
