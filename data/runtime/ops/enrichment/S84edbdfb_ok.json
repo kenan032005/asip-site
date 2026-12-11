@@ -1,0 +1,129 @@
+{
+ "label": "S84edbdfb",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "76a14201f1d23db8bf84b459b643d02d5312ef31af7b7d970fef2cfe3c6ccbf5",
+ "tokens": {
+  "input_tokens": 2182,
+  "output_tokens": 495,
+  "total_tokens": 2677
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚瓜瓜拉达国际市场发生火灾",
+   "summary_zh": "尼日利亚联邦首都区瓜瓜拉达地区委员会的瓜瓜拉达国际市场发生火灾，消防人员正在现场全力扑救，并设法阻止火势蔓延至其他商铺。目前起火原因尚未查明，一名目击者称火灾可能由电气故障引发，但这一说法尚未得到证实。截至报道时，火灾造成的损失程度和受影响商铺数量仍不清楚。安全人员已封锁市场，防止店主和闲杂人员进入。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "瓜瓜拉达",
+    "site": "瓜瓜拉达国际市场",
+    "raw_text": "Gwagwalada International Market, in Gwagwalada Area Council of the Federal Capital Territory (FCT)"
+   },
+   "key_facts": [
+    {
+     "fact": "瓜瓜拉达国际市场发生火灾",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Gwagwalada International Market, in Gwagwalada Area Council of the Federal Capital Territory (FCT) is engulfed in fire."
+    },
+    {
+     "fact": "消防人员正在现场扑救并防止火势蔓延",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "personnel of the fire service were at the scene making frantic efforts to put out the fire. They were also trying to prevent the fire from spreading to other shops"
+    },
+    {
+     "fact": "起火原因尚未查明",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the cause of the fire is not yet known"
+    },
+    {
+     "fact": "安全人员已封锁市场",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Security personnel had confined off the market to prevent shop owners and hoodlums from gaining access."
+    },
+    {
+     "fact": "损失程度和受影响商铺数量尚不清楚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the extent of damage caused by the fire and the number of shops affected were not yet known"
+    }
+   ],
+   "uncertainties": [
+    "起火原因尚未查明",
+    "目击者称火灾可能由电气故障引发，但该说法尚未得到证实",
+    "火灾造成的损失程度和受影响商铺数量尚不清楚",
+    "目前仅有一个来源（尼日利亚通讯社）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚瓜瓜拉达国际市场发生火灾",
+   "summary_zh": "尼日利亚联邦首都区瓜瓜拉达地区委员会的瓜瓜拉达国际市场发生火灾，消防人员正在现场全力扑救，并设法阻止火势蔓延至其他商铺。目前起火原因尚未查明，一名目击者称火灾可能由电气故障引发，但这一说法尚未得到证实。截至报道时，火灾造成的损失程度和受影响商铺数量仍不清楚。安全人员已封锁市场，防止店主和闲杂人员进入。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "瓜瓜拉达",
+    "site": "瓜瓜拉达国际市场",
+    "raw_text": "Gwagwalada International Market, in Gwagwalada Area Council of the Federal Capital Territory (FCT)"
+   },
+   "key_facts": [
+    {
+     "fact": "瓜瓜拉达国际市场发生火灾",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Gwagwalada International Market, in Gwagwalada Area Council of the Federal Capital Territory (FCT) is engulfed in fire."
+    },
+    {
+     "fact": "消防人员正在现场扑救并防止火势蔓延",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "personnel of the fire service were at the scene making frantic efforts to put out the fire. They were also trying to prevent the fire from spreading to other shops"
+    },
+    {
+     "fact": "起火原因尚未查明",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the cause of the fire is not yet known"
+    },
+    {
+     "fact": "安全人员已封锁市场",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Security personnel had confined off the market to prevent shop owners and hoodlums from gaining access."
+    },
+    {
+     "fact": "损失程度和受影响商铺数量尚不清楚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the extent of damage caused by the fire and the number of shops affected were not yet known"
+    }
+   ],
+   "uncertainties": [
+    "起火原因尚未查明",
+    "目击者称火灾可能由电气故障引发，但该说法尚未得到证实",
+    "火灾造成的损失程度和受影响商铺数量尚不清楚",
+    "目前仅有一个来源（尼日利亚通讯社）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_b915f28b84edbdfb",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

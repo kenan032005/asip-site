@@ -1,0 +1,146 @@
+{
+ "label": "Sbac80875",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "ff38a4679e50bae7cdd3ad7e65009214781dc51c53d8883cc7055f466b2383b9",
+ "tokens": {
+  "input_tokens": 2938,
+  "output_tokens": 504,
+  "total_tokens": 3442
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握\", \"武装团体活动地区的疫情数据可能不完整\"]",
+    "after": "[\"疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握\", \"武装团体活动地区的疫情数据可能不完整\", \"据RFI Afrique报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   },
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握\", \"武装团体活动地区的疫情数据可能不完整\", \"据RFI Afrique报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "after": "[\"疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握\", \"武装团体活动地区的疫情数据可能不完整\", \"据RFI Afrique报道，目前仅获单一来源支持，尚缺乏交叉验证。\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情暴发六个月后持续蔓延",
+   "summary_zh": "刚果（金）东部埃博拉疫情自5月15日正式宣布以来已持续六个月，从伊图里省扩散至全国八个省份，累计超过5500例死亡、11200例确诊病例，成为该国最致命的一次疫情。非洲疾控中心指出，接触者追踪不足、社区不信任以及武装团体暴力袭击医疗人员和设施，构成防控工作的三大障碍。治疗和疫苗研究仍在推进，多个临床试验正在进行。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "伊图里省",
+    "city": null,
+    "site": "Mongwalu矿区",
+    "raw_text": "cité minière de Mongwalu, en Ituri, à une cinquantaine de kilomètres au nord de Bunia"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）埃博拉疫情已扩散至八个省份",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "six mois après avoir éclaté en Ituri, celle-ci touche désormais huit provinces du territoire congolais"
+    },
+    {
+     "fact": "疫情累计超过5500例死亡、11200例确诊病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "à ce jour, le bilan y dépasse les 5 500 décès pour 11 200 cas confirmés"
+    },
+    {
+     "fact": "病毒最初出现在伊图里省Mongwalu矿区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Officiellement apparu dans la cité minière de Mongwalu, en Ituri"
+    },
+    {
+     "fact": "非洲疾控中心记录到六个月内约60起针对医疗人员或卫生中心的袭击事件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Africa CDC a enregistré une soixantaine d’incidents de ce type en six mois"
+    },
+    {
+     "fact": "64%的死亡发生在社区，患者未就医也未被发现",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Soixante-quatre pour cent des décès se font ainsi au sein de la communauté"
+    }
+   ],
+   "uncertainties": [
+    "疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握",
+    "武装团体活动地区的疫情数据可能不完整"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情暴发六个月后持续蔓延",
+   "summary_zh": "刚果（金）东部埃博拉疫情自5月15日正式宣布以来已持续六个月，从伊图里省扩散至全国八个省份，累计超过5500例死亡、11200例确诊病例，成为该国最致命的一次疫情。非洲疾控中心指出，接触者追踪不足、社区不信任以及武装团体暴力袭击医疗人员和设施，构成防控工作的三大障碍。治疗和疫苗研究仍在推进，多个临床试验正在进行。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "伊图里省",
+    "city": null,
+    "site": "Mongwalu矿区",
+    "raw_text": "cité minière de Mongwalu, en Ituri, à une cinquantaine de kilomètres au nord de Bunia"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）埃博拉疫情已扩散至八个省份",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "six mois après avoir éclaté en Ituri, celle-ci touche désormais huit provinces du territoire congolais"
+    },
+    {
+     "fact": "疫情累计超过5500例死亡、11200例确诊病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "à ce jour, le bilan y dépasse les 5 500 décès pour 11 200 cas confirmés"
+    },
+    {
+     "fact": "病毒最初出现在伊图里省Mongwalu矿区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Officiellement apparu dans la cité minière de Mongwalu, en Ituri"
+    },
+    {
+     "fact": "非洲疾控中心记录到六个月内约60起针对医疗人员或卫生中心的袭击事件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Africa CDC a enregistré une soixantaine d’incidents de ce type en six mois"
+    },
+    {
+     "fact": "64%的死亡发生在社区，患者未就医也未被发现",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Soixante-quatre pour cent des décès se font ainsi au sein de la communauté"
+    }
+   ],
+   "uncertainties": [
+    "疫情在部分地区的实际传播范围可能因接触者追踪不足而未被完全掌握",
+    "武装团体活动地区的疫情数据可能不完整",
+    "据RFI Afrique报道，目前仅获单一来源支持，尚缺乏交叉验证。",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_16b2f965bac80875",
+ "disease_event_id": null,
+ "country_code": "CD"
+}

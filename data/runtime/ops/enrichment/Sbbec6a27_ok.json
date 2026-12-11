@@ -1,0 +1,139 @@
+{
+ "label": "Sbbec6a27",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "72b0253d996a1487529a213c510c68f4c84a32fb4febbf2f7571a6acf16293d0",
+ "tokens": {
+  "input_tokens": 2306,
+  "output_tokens": 524,
+  "total_tokens": 2830
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "阿科博学生抗议全国考试安排不明",
+   "summary_zh": "南苏丹琼莱州阿科博镇的学生于周六举行和平示威，呼吁当局确保他们能够参加全国考试。示威发生在八年级考试定于周一开始前两天，而考试安排仍存在不确定性。阿科博教育当局警告，若必要安排不到位，数百名考生可能错过考试，并暗示官员间的政治分歧可能加剧协调困难。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博镇",
+    "site": null,
+    "raw_text": "Akobo town in South Sudan’s Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹琼莱州阿科博镇学生举行和平示威",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Akobo town in South Sudan’s Jonglei State staged a peaceful demonstration on Saturday"
+    },
+    {
+     "fact": "学生呼吁当局确保他们能参加全国考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "calling on authorities to ensure they can sit their national examinations amid uncertainty over arrangements for the tests"
+    },
+    {
+     "fact": "八年级考试定于周一开始，十二年级考试定于11月23日开始",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Grade 8 examinations are scheduled to begin on Monday, November 16, with Grade 12 examinations due to start on November 23"
+    },
+    {
+     "fact": "阿科博教育当局警告数百名考生可能错过考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "warning that hundreds of candidates could miss the examinations if the necessary arrangements are not made"
+    },
+    {
+     "fact": "教育当局称尚未获得考生参加全国考试所需准入与协调安排",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the authority said it had yet to secure the access and coordination arrangements required for candidates in the county to participate in the national examinations"
+    },
+    {
+     "fact": "教育当局暗示官员间政治分歧可能加剧协调困难",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The authority suggested that political disagreements among officials could be contributing to the difficulties"
+    }
+   ],
+   "uncertainties": [
+    "考试安排能否及时到位尚未确认",
+    "政治分歧是否为协调困难原因仅为教育当局推测",
+    "数百名考生可能错过考试为警告性表述，尚未证实",
+    "目前仅单一来源（Radio Tamazuj）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "阿科博学生抗议全国考试安排不明",
+   "summary_zh": "南苏丹琼莱州阿科博镇的学生于周六举行和平示威，呼吁当局确保他们能够参加全国考试。示威发生在八年级考试定于周一开始前两天，而考试安排仍存在不确定性。阿科博教育当局警告，若必要安排不到位，数百名考生可能错过考试，并暗示官员间的政治分歧可能加剧协调困难。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博镇",
+    "site": null,
+    "raw_text": "Akobo town in South Sudan’s Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹琼莱州阿科博镇学生举行和平示威",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Akobo town in South Sudan’s Jonglei State staged a peaceful demonstration on Saturday"
+    },
+    {
+     "fact": "学生呼吁当局确保他们能参加全国考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "calling on authorities to ensure they can sit their national examinations amid uncertainty over arrangements for the tests"
+    },
+    {
+     "fact": "八年级考试定于周一开始，十二年级考试定于11月23日开始",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Grade 8 examinations are scheduled to begin on Monday, November 16, with Grade 12 examinations due to start on November 23"
+    },
+    {
+     "fact": "阿科博教育当局警告数百名考生可能错过考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "warning that hundreds of candidates could miss the examinations if the necessary arrangements are not made"
+    },
+    {
+     "fact": "教育当局称尚未获得考生参加全国考试所需准入与协调安排",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the authority said it had yet to secure the access and coordination arrangements required for candidates in the county to participate in the national examinations"
+    },
+    {
+     "fact": "教育当局暗示官员间政治分歧可能加剧协调困难",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The authority suggested that political disagreements among officials could be contributing to the difficulties"
+    }
+   ],
+   "uncertainties": [
+    "考试安排能否及时到位尚未确认",
+    "政治分歧是否为协调困难原因仅为教育当局推测",
+    "数百名考生可能错过考试为警告性表述，尚未证实",
+    "目前仅单一来源（Radio Tamazuj）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_39385bbabbec6a27",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
