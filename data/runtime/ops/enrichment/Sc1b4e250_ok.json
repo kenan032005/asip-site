@@ -1,0 +1,127 @@
+{
+ "label": "Sc1b4e250",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "419e7090b9dd3a727fa756f719296c3c779812e05f416eabbe7a16a2a51b9d60",
+ "tokens": {
+  "input_tokens": 2708,
+  "output_tokens": 543,
+  "total_tokens": 3251
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日利亚：大选前两个月，选举委员会面临猛烈批评",
+   "summary_zh": "距离1月16日大选仅剩两个月，尼日利亚独立国家选举委员会（Inec）正被迫为其公正性和专业性辩护。竞选活动伴随诸多争议议题和政治暴力激增。Inec主席Joash Amupitan于11月12日周四在伦敦发表讲话，承认2023年选举的争议严重损害了选民信任。此前Inec宣布因违规从选民名册中删除160万个名字，54名选举工作人员面临纪律处分。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Nigeria / Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚大选将于1月16日举行，距报道时约两个月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À deux mois des élections générales qui se tiendront le 16 janvier prochain"
+    },
+    {
+     "fact": "Inec主席Joash Amupitan于11月12日在伦敦Chatham House发表讲话",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Son président, Joash Amupitan, s'est exprimé à Londres jeudi 12 novembre."
+    },
+    {
+     "fact": "Inec宣布因违规从选民名册中删除160万个名字",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "celle-ci a alors indiqué avoir retiré 1,6 million de noms du registre électoral, à la suite d'irrégularités"
+    },
+    {
+     "fact": "54名选举工作人员因此面临纪律处分",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cinquante-quatre agents électoraux font l'objet de poursuites disciplinaires dans ce cadre."
+    },
+    {
+     "fact": "抗议者围堵Amupitan座车，要求其辞职并指控其领导犯罪组织",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des manifestants nigérians entourer la voiture de Joash Amupitan, réclamer sa démission et l’accuser d’être à la tête d’une « organisation criminelle »"
+    }
+   ],
+   "uncertainties": [
+    "抗议者对Inec主席的犯罪组织指控未经证实",
+    "单一来源报道，尚缺乏交叉验证",
+    "ADC党领导层被司法取消资格对Atiku Abubakar候选资格的影响尚待法院裁决"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日利亚：大选前两个月，选举委员会面临猛烈批评",
+   "summary_zh": "距离1月16日大选仅剩两个月，尼日利亚独立国家选举委员会（Inec）正被迫为其公正性和专业性辩护。竞选活动伴随诸多争议议题和政治暴力激增。Inec主席Joash Amupitan于11月12日周四在伦敦发表讲话，承认2023年选举的争议严重损害了选民信任。此前Inec宣布因违规从选民名册中删除160万个名字，54名选举工作人员面临纪律处分。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Nigeria / Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚大选将于1月16日举行，距报道时约两个月",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À deux mois des élections générales qui se tiendront le 16 janvier prochain"
+    },
+    {
+     "fact": "Inec主席Joash Amupitan于11月12日在伦敦Chatham House发表讲话",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Son président, Joash Amupitan, s'est exprimé à Londres jeudi 12 novembre."
+    },
+    {
+     "fact": "Inec宣布因违规从选民名册中删除160万个名字",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "celle-ci a alors indiqué avoir retiré 1,6 million de noms du registre électoral, à la suite d'irrégularités"
+    },
+    {
+     "fact": "54名选举工作人员因此面临纪律处分",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cinquante-quatre agents électoraux font l'objet de poursuites disciplinaires dans ce cadre."
+    },
+    {
+     "fact": "抗议者围堵Amupitan座车，要求其辞职并指控其领导犯罪组织",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "des manifestants nigérians entourer la voiture de Joash Amupitan, réclamer sa démission et l’accuser d’être à la tête d’une « organisation criminelle »"
+    }
+   ],
+   "uncertainties": [
+    "抗议者对Inec主席的犯罪组织指控未经证实",
+    "单一来源报道，尚缺乏交叉验证",
+    "ADC党领导层被司法取消资格对Atiku Abubakar候选资格的影响尚待法院裁决"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_32c9adedc1b4e250",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

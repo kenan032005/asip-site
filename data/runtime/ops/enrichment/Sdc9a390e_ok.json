@@ -1,0 +1,117 @@
+{
+ "label": "Sdc9a390e",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "6f25969487225887da5de5d7027230e299def0c4142ce66cc2bfe4cb7efcc01b",
+ "tokens": {
+  "input_tokens": 2471,
+  "output_tokens": 525,
+  "total_tokens": 2996
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "马普托中央医院肿瘤科火灾后，PODEMOS党提议动用主权基金建设肿瘤研究所",
+   "summary_zh": "马普托中央医院肿瘤科发生火灾一天后，PODEMOS党呼吁政府动用主权基金建设一所肿瘤研究所。CIP指出，第1/2024号法律规定主权基金资源投资于境外，向国家预算转移须符合法定条件并经议会批准，公共需求的紧迫性不能绕过这些规则。CIP还称政府曾将预算支出列为主权基金出资、议会未加质疑即予批准，而主权基金监督委员会至今未发布任何公开报告。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "马普托中央医院肿瘤科",
+    "raw_text": "Serviço de Oncologia do Hospital Central de Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "马普托中央医院肿瘤科发生火灾",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Um dia depois do incêndio que atingiu o Serviço de Oncologia do Hospital Central de Maputo"
+    },
+    {
+     "fact": "PODEMOS党呼吁政府动用主权基金建设肿瘤研究所",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o partido PODEMOS pediu ao Governo que recorresse ao Fundo Soberano para construir um Instituto Oncológico"
+    },
+    {
+     "fact": "CIP称第1/2024号法律规定主权基金资源投资于境外，向国家预算转移须经议会批准",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Lei n.º 1/2024 é clara. Os recursos do Fundo são investidos no estrangeiro, e as transferências para o Orçamento do Estado só podem ocorrer nas condições que a lei prevê, com aprovação da Assembleia da República"
+    },
+    {
+     "fact": "CIP称主权基金监督委员会至今未发布任何公开报告",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o Comité de Supervisão, criado para fiscalizar o Fundo, continua sem um único relatório público"
+    }
+   ],
+   "uncertainties": [
+    "火灾原因及损失情况未在文中说明",
+    "PODEMOS党提议的具体细节及政府回应尚未获确认",
+    "目前仅单一来源（CIP）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "马普托中央医院肿瘤科火灾后，PODEMOS党提议动用主权基金建设肿瘤研究所",
+   "summary_zh": "马普托中央医院肿瘤科发生火灾一天后，PODEMOS党呼吁政府动用主权基金建设一所肿瘤研究所。CIP指出，第1/2024号法律规定主权基金资源投资于境外，向国家预算转移须符合法定条件并经议会批准，公共需求的紧迫性不能绕过这些规则。CIP还称政府曾将预算支出列为主权基金出资、议会未加质疑即予批准，而主权基金监督委员会至今未发布任何公开报告。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "马普托中央医院肿瘤科",
+    "raw_text": "Serviço de Oncologia do Hospital Central de Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "马普托中央医院肿瘤科发生火灾",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Um dia depois do incêndio que atingiu o Serviço de Oncologia do Hospital Central de Maputo"
+    },
+    {
+     "fact": "PODEMOS党呼吁政府动用主权基金建设肿瘤研究所",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o partido PODEMOS pediu ao Governo que recorresse ao Fundo Soberano para construir um Instituto Oncológico"
+    },
+    {
+     "fact": "CIP称第1/2024号法律规定主权基金资源投资于境外，向国家预算转移须经议会批准",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Lei n.º 1/2024 é clara. Os recursos do Fundo são investidos no estrangeiro, e as transferências para o Orçamento do Estado só podem ocorrer nas condições que a lei prevê, com aprovação da Assembleia da República"
+    },
+    {
+     "fact": "CIP称主权基金监督委员会至今未发布任何公开报告",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o Comité de Supervisão, criado para fiscalizar o Fundo, continua sem um único relatório público"
+    }
+   ],
+   "uncertainties": [
+    "火灾原因及损失情况未在文中说明",
+    "PODEMOS党提议的具体细节及政府回应尚未获确认",
+    "目前仅单一来源（CIP）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 60
+  }
+ },
+ "event_id": "EVT_85bd629ddc9a390e",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
