@@ -1,0 +1,105 @@
+{
+ "label": "S4b73d9ff",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "ac19ef64c9b44f1bedf28c88fedc6a3e73362c631bfe8bbe527a475e96b6c1a4",
+ "tokens": {
+  "input_tokens": 2060,
+  "output_tokens": 428,
+  "total_tokens": 2488
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府发布旅行警示：16名尼日利亚人在埃塞俄比亚死亡",
+   "summary_zh": "尼日利亚联邦政府就今年16名尼日利亚人在埃塞俄比亚亚的斯亚贝巴死亡一事发布旅行警示。据尼日利亚驻埃塞俄比亚使馆记录，这些死亡据称与亚的斯亚贝巴高海拔环境引发的健康并发症有关。政府提醒患有心血管和呼吸系统疾病的旅客在预订经停亚的斯亚贝巴的航班前先咨询医生。该信息目前仅来自单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "ETH",
+    "admin1": null,
+    "city": "亚的斯亚贝巴",
+    "site": null,
+    "raw_text": "Addis Ababa, Ethiopia"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府就16名尼日利亚人在埃塞俄比亚死亡发布旅行警示",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "FG issues alert after 16 Nigerians die in Ethiopia"
+    },
+    {
+     "fact": "死亡事件据称与亚的斯亚贝巴高海拔环境引发的健康并发症有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the fatalities were recorded by Nigeria's diplomatic mission in the Ethiopian capital and were reportedly linked to health complications associated with the city's high-altitude environment"
+    },
+    {
+     "fact": "亚的斯亚贝巴海拔约2355米，气压较低、氧气较少，可能对患有基础疾病者构成健康风险",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Ethiopian capital is situated approximately 2,355 metres above sea level, where lower atmospheric pressure and reduced oxygen availability could pose health risks to people with certain pre-existing medical conditions"
+    }
+   ],
+   "uncertainties": [
+    "死亡与高海拔健康并发症的关联为据称，尚未获独立证实",
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚联邦政府发布旅行警示：16名尼日利亚人在埃塞俄比亚死亡",
+   "summary_zh": "尼日利亚联邦政府就今年16名尼日利亚人在埃塞俄比亚亚的斯亚贝巴死亡一事发布旅行警示。据尼日利亚驻埃塞俄比亚使馆记录，这些死亡据称与亚的斯亚贝巴高海拔环境引发的健康并发症有关。政府提醒患有心血管和呼吸系统疾病的旅客在预订经停亚的斯亚贝巴的航班前先咨询医生。该信息目前仅来自单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "ETH",
+    "admin1": null,
+    "city": "亚的斯亚贝巴",
+    "site": null,
+    "raw_text": "Addis Ababa, Ethiopia"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚联邦政府就16名尼日利亚人在埃塞俄比亚死亡发布旅行警示",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "FG issues alert after 16 Nigerians die in Ethiopia"
+    },
+    {
+     "fact": "死亡事件据称与亚的斯亚贝巴高海拔环境引发的健康并发症有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the fatalities were recorded by Nigeria's diplomatic mission in the Ethiopian capital and were reportedly linked to health complications associated with the city's high-altitude environment"
+    },
+    {
+     "fact": "亚的斯亚贝巴海拔约2355米，气压较低、氧气较少，可能对患有基础疾病者构成健康风险",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Ethiopian capital is situated approximately 2,355 metres above sea level, where lower atmospheric pressure and reduced oxygen availability could pose health risks to people with certain pre-existing medical conditions"
+    }
+   ],
+   "uncertainties": [
+    "死亡与高海拔健康并发症的关联为据称，尚未获独立证实",
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_2297ab554b73d9ff",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
