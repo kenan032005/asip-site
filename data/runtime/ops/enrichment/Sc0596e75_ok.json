@@ -1,0 +1,126 @@
+{
+ "label": "Sc0596e75",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "c85ff003c3be26ca4d7a8074376b047c89081139cc30e5a962cf5f7b74587f37",
+ "tokens": {
+  "input_tokens": 2080,
+  "output_tokens": 545,
+  "total_tokens": 2625
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"选举暴力事件的具体数量与细节尚未披露\", \"目前仅单一来源（Punch）报道，尚缺乏交叉验证\"]",
+    "after": "[\"选举暴力事件的具体数量与细节尚未披露\", \"目前仅单一来源（Punch）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "SERAP要求INEC起诉选举暴力嫌疑人，否则将面临法律行动",
+   "summary_zh": "社会经济权利与问责项目（SERAP）向尼日利亚独立国家选举委员会（INEC）发出七天最后通牒，要求其获取警方关于选举暴力案件的卷宗，并在证据充分的情况下起诉嫌疑人。SERAP在2026年11月14日的信函中要求INEC主席Joash Amupitan教授向尼日利亚警察部队调取自2027年大选竞选活动开始以来因选举和政治暴力事件被捕人员的调查材料。该组织敦促INEC法律官员审查案卷，并依据《2026年选举法》起诉已有充分证据的嫌疑人。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "SERAP向INEC发出七天最后通牒，要求起诉选举暴力嫌疑人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Socio-Economic Rights and Accountability Project has given the Independent National Electoral Commission seven days to obtain police case files on reported electoral violence and prosecute suspects where sufficient evidence exists."
+    },
+    {
+     "fact": "SERAP要求INEC主席向尼日利亚警察部队调取2027年大选竞选活动以来被捕人员的调查材料",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "SERAP asked INEC Chairman, Prof Joash Amupitan, to obtain investigation materials from the Nigeria Police Force concerning people arrested over reported incidents of electoral and political violence since the commencement of campaigns for the 2027 general elections."
+    },
+    {
+     "fact": "相关要求载于2026年11月14日的信函",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The demands are in a letter dated November 14, 2026, and signed by the NGO’s Deputy Director, Kolawole Oluwadare"
+    },
+    {
+     "fact": "SERAP敦促依据《2026年选举法》起诉证据充分的被捕人员",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "direct INEC’s legal officers or legal practitioners appointed by the Commission to promptly review the case files and prosecute persons already arrested where the available evidence establishes offences under the Electoral Act 2026."
+    }
+   ],
+   "uncertainties": [
+    "选举暴力事件的具体数量与细节尚未披露",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "SERAP要求INEC起诉选举暴力嫌疑人，否则将面临法律行动",
+   "summary_zh": "社会经济权利与问责项目（SERAP）向尼日利亚独立国家选举委员会（INEC）发出七天最后通牒，要求其获取警方关于选举暴力案件的卷宗，并在证据充分的情况下起诉嫌疑人。SERAP在2026年11月14日的信函中要求INEC主席Joash Amupitan教授向尼日利亚警察部队调取自2027年大选竞选活动开始以来因选举和政治暴力事件被捕人员的调查材料。该组织敦促INEC法律官员审查案卷，并依据《2026年选举法》起诉已有充分证据的嫌疑人。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "SERAP向INEC发出七天最后通牒，要求起诉选举暴力嫌疑人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Socio-Economic Rights and Accountability Project has given the Independent National Electoral Commission seven days to obtain police case files on reported electoral violence and prosecute suspects where sufficient evidence exists."
+    },
+    {
+     "fact": "SERAP要求INEC主席向尼日利亚警察部队调取2027年大选竞选活动以来被捕人员的调查材料",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "SERAP asked INEC Chairman, Prof Joash Amupitan, to obtain investigation materials from the Nigeria Police Force concerning people arrested over reported incidents of electoral and political violence since the commencement of campaigns for the 2027 general elections."
+    },
+    {
+     "fact": "相关要求载于2026年11月14日的信函",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The demands are in a letter dated November 14, 2026, and signed by the NGO’s Deputy Director, Kolawole Oluwadare"
+    },
+    {
+     "fact": "SERAP敦促依据《2026年选举法》起诉证据充分的被捕人员",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "direct INEC’s legal officers or legal practitioners appointed by the Commission to promptly review the case files and prosecute persons already arrested where the available evidence establishes offences under the Electoral Act 2026."
+    }
+   ],
+   "uncertainties": [
+    "选举暴力事件的具体数量与细节尚未披露",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_8d515161c0596e75",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
