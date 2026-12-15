@@ -1,0 +1,115 @@
+{
+ "label": "S2e8880dd",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "6df1d140163807c009d9d3f85944c404516c02030f15614f402206dad5135c79",
+ "tokens": {
+  "input_tokens": 2792,
+  "output_tokens": 578,
+  "total_tokens": 3370
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "约旦：三名男子因教堂袭击致九人死亡被判死刑",
+   "summary_zh": "约旦国家安全法院于11月15日判处三名男子死刑，罪名涉及10月23日卡拉克省哈穆德一座希腊东正教教堂葬礼期间发生的枪击事件，该袭击造成九人死亡。判决将依法自动提交约旦最高上诉法院复核。此前约旦曾对叙利亚境内被指与袭击有关的团体实施空袭，叙利亚方面称造成七人死亡，约旦随后承认有平民死亡。",
+   "event_type": "terrorism",
+   "country_iso3": "JOR",
+   "location": {
+    "country_iso3": "JOR",
+    "admin1": "卡拉克省",
+    "city": "哈穆德",
+    "site": "圣乔治教堂",
+    "raw_text": "église Saint-Georges, dans le village de Hammoud, près de Karak, dans le sud du royaume"
+   },
+   "key_facts": [
+    {
+     "fact": "约旦国家安全法院判处三名男子死刑，罪名涉及教堂袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois hommes ont été condamnés à mort dimanche 15 novembre par la Cour de sûreté de l’État de Jordanie pour l’attaque d’une église grecque-orthodoxe à Hammoud"
+    },
+    {
+     "fact": "10月23日哈穆德圣乔治教堂葬礼期间发生枪击，造成九人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 23 octobre, des hommes armés avaient ouvert le feu sur des personnes réunies pour une cérémonie funéraire à l’église Saint-Georges, dans le village de Hammoud... L’attaque a fait neuf morts et plusieurs blessés."
+    },
+    {
+     "fact": "三名嫌疑人于10月26日在卡拉克一处废弃房屋交火后被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les forces de sécurité ont arrêté trois suspects le 26 octobre, à l’issue d’un échange de tirs dans une maison abandonnée de Karak."
+    },
+    {
+     "fact": "约旦曾对叙利亚境内被指与袭击有关的团体实施空袭，叙利亚称造成七人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 26 octobre, la Jordanie y a mené des frappes contre des groupes qu’elle accusait d’être liés à l’attaque. Les autorités syriennes ont fait état de sept morts, dont des civils."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证",
+    "约旦对叙利亚空袭造成平民死亡的具体情况仍有待联合委员会审查"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "约旦：三名男子因教堂袭击致九人死亡被判死刑",
+   "summary_zh": "约旦国家安全法院于11月15日判处三名男子死刑，罪名涉及10月23日卡拉克省哈穆德一座希腊东正教教堂葬礼期间发生的枪击事件，该袭击造成九人死亡。判决将依法自动提交约旦最高上诉法院复核。此前约旦曾对叙利亚境内被指与袭击有关的团体实施空袭，叙利亚方面称造成七人死亡，约旦随后承认有平民死亡。",
+   "event_type": "terrorism",
+   "country_iso3": "JOR",
+   "location": {
+    "country_iso3": "JOR",
+    "admin1": "卡拉克省",
+    "city": "哈穆德",
+    "site": "圣乔治教堂",
+    "raw_text": "église Saint-Georges, dans le village de Hammoud, près de Karak, dans le sud du royaume"
+   },
+   "key_facts": [
+    {
+     "fact": "约旦国家安全法院判处三名男子死刑，罪名涉及教堂袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois hommes ont été condamnés à mort dimanche 15 novembre par la Cour de sûreté de l’État de Jordanie pour l’attaque d’une église grecque-orthodoxe à Hammoud"
+    },
+    {
+     "fact": "10月23日哈穆德圣乔治教堂葬礼期间发生枪击，造成九人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 23 octobre, des hommes armés avaient ouvert le feu sur des personnes réunies pour une cérémonie funéraire à l’église Saint-Georges, dans le village de Hammoud... L’attaque a fait neuf morts et plusieurs blessés."
+    },
+    {
+     "fact": "三名嫌疑人于10月26日在卡拉克一处废弃房屋交火后被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les forces de sécurité ont arrêté trois suspects le 26 octobre, à l’issue d’un échange de tirs dans une maison abandonnée de Karak."
+    },
+    {
+     "fact": "约旦曾对叙利亚境内被指与袭击有关的团体实施空袭，叙利亚称造成七人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 26 octobre, la Jordanie y a mené des frappes contre des groupes qu’elle accusait d’être liés à l’attaque. Les autorités syriennes ont fait état de sept morts, dont des civils."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证",
+    "约旦对叙利亚空袭造成平民死亡的具体情况仍有待联合委员会审查"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_909b03b82e8880dd",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
