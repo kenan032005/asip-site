@@ -1,0 +1,136 @@
+{
+ "label": "S6e9c1e60",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "640ea753ad9908c59142dadfc36029892d65d802eba3ce5dcfe6dcf14fd19f17",
+ "tokens": {
+  "input_tokens": 2592,
+  "output_tokens": 584,
+  "total_tokens": 3176
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"卡姆万加称自己可能是在防护措施不足的情况下接触患者而感染，属其个人判断，尚未证实\", \"报道中死亡与感染数字为报道所述，未提供独立核实来源\"]",
+    "after": "[\"卡姆万加称自己可能是在防护措施不足的情况下接触患者而感染，属其个人判断，尚未证实\", \"报道中死亡与感染数字为报道所述，未提供独立核实来源\", \"据BBC News (Africa)报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "刚果（金）医生讲述埃博拉康复经历：母亲曾称就医会死",
+   "summary_zh": "刚果（金）东部北基伍省布滕博市医生卡姆万加在疑似感染埃博拉后前往治疗中心，最终康复。其母亲曾因恐惧与错误信息劝他不要就医，称治疗中心是“死亡之屋”。报道称，自世卫组织宣布该疫情为国际关注的突发公共卫生事件以来，已有5400人死亡、11000人感染，为有记录以来第二致命的埃博拉疫情。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "北基伍省",
+    "city": "布滕博",
+    "site": "卡图瓦医院",
+    "raw_text": "Butembo in eastern Democratic Republic of Congo; North Kivu province; Katwa Hospital"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）东部布滕博市医生卡姆万加疑似感染埃博拉后前往治疗中心并康复",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When Dr Raymond Kasereka Kamwanga told his family he suspected he had Ebola and was going to a treatment centre in the city of Butembo in eastern Democratic Republic of Congo"
+    },
+    {
+     "fact": "其母亲因恐惧和错误信息劝他不要就医，称治疗中心是“死亡之屋”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They regarded the specialised unit as a \"death house\" ... His 50-year-old mother was in tears, pleading with him not to go there."
+    },
+    {
+     "fact": "报道称自世卫组织宣布疫情为国际关注的突发公共卫生事件以来，已有5400人死亡、11000人感染",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Since then 5,400 people have died and 11,000 have been infected, making it the second-most deadly outbreak ever recorded."
+    },
+    {
+     "fact": "布滕博位于北基伍省，是此次疫情的中心，报告病例数最多",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Butembo is in North Kivu province, the epicentre of the crisis, with the highest number of reported cases, according to the Congolese health ministry."
+    },
+    {
+     "fact": "卡姆万加是3031名幸存者之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dr Kamwanga is one of 3,031 people who have survived"
+    }
+   ],
+   "uncertainties": [
+    "卡姆万加称自己可能是在防护措施不足的情况下接触患者而感染，属其个人判断，尚未证实",
+    "报道中死亡与感染数字为报道所述，未提供独立核实来源"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "刚果（金）医生讲述埃博拉康复经历：母亲曾称就医会死",
+   "summary_zh": "刚果（金）东部北基伍省布滕博市医生卡姆万加在疑似感染埃博拉后前往治疗中心，最终康复。其母亲曾因恐惧与错误信息劝他不要就医，称治疗中心是“死亡之屋”。报道称，自世卫组织宣布该疫情为国际关注的突发公共卫生事件以来，已有5400人死亡、11000人感染，为有记录以来第二致命的埃博拉疫情。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": "北基伍省",
+    "city": "布滕博",
+    "site": "卡图瓦医院",
+    "raw_text": "Butembo in eastern Democratic Republic of Congo; North Kivu province; Katwa Hospital"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）东部布滕博市医生卡姆万加疑似感染埃博拉后前往治疗中心并康复",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When Dr Raymond Kasereka Kamwanga told his family he suspected he had Ebola and was going to a treatment centre in the city of Butembo in eastern Democratic Republic of Congo"
+    },
+    {
+     "fact": "其母亲因恐惧和错误信息劝他不要就医，称治疗中心是“死亡之屋”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They regarded the specialised unit as a \"death house\" ... His 50-year-old mother was in tears, pleading with him not to go there."
+    },
+    {
+     "fact": "报道称自世卫组织宣布疫情为国际关注的突发公共卫生事件以来，已有5400人死亡、11000人感染",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Since then 5,400 people have died and 11,000 have been infected, making it the second-most deadly outbreak ever recorded."
+    },
+    {
+     "fact": "布滕博位于北基伍省，是此次疫情的中心，报告病例数最多",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Butembo is in North Kivu province, the epicentre of the crisis, with the highest number of reported cases, according to the Congolese health ministry."
+    },
+    {
+     "fact": "卡姆万加是3031名幸存者之一",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dr Kamwanga is one of 3,031 people who have survived"
+    }
+   ],
+   "uncertainties": [
+    "卡姆万加称自己可能是在防护措施不足的情况下接触患者而感染，属其个人判断，尚未证实",
+    "报道中死亡与感染数字为报道所述，未提供独立核实来源",
+    "据BBC News (Africa)报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_b15377206e9c1e60",
+ "disease_event_id": null,
+ "country_code": "CD"
+}
