@@ -1,0 +1,127 @@
+{
+ "label": "S9149a53d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "822a8fd4d582a9c0ca2597706aba2d369d5622becb8fc2bf3af030927a45771d",
+ "tokens": {
+  "input_tokens": 2044,
+  "output_tokens": 581,
+  "total_tokens": 2625
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚军队击退扎姆法拉袭击，击毙多名恐怖分子",
+   "summary_zh": "尼日利亚西北部联合特遣部队“Fansan Yamma行动”部队击退了恐怖分子对扎姆法拉州安卡地方政府区社区的连续袭击，并在空中和地面支援下击毙多名恐怖分子。军方称，部队还在卡杜纳州的一次单独行动中击毙一名疑似恐怖分子，并缴获两支自制步枪和两辆摩托车等物品。相关行动于2026年11月14日进行，消息来自尼日利亚陆军总部脸书页面。目前该报道为单一来源。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "扎姆法拉州",
+    "city": null,
+    "site": "安卡地方政府区Wuya和Yarzabia社区",
+    "raw_text": "Anka Local Government Area of Zamfara State; Wuya and Yarzabia communities"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚军队击退了恐怖分子对扎姆法拉州安卡地方政府区社区的连续袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Troops of the Joint Task Force, North-West, Operation Fansan Yamma, have repelled successive attacks by terrorists on communities in Anka Local Government Area of Zamfara State."
+    },
+    {
+     "fact": "军方称击毙多名恐怖分子，并有空中和地面支援",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "repelled successive attacks by terrorists in Anka LGA, Zamfara State, neutralising scores with air and ground support"
+    },
+    {
+     "fact": "部队在卡杜纳州击毙一名疑似恐怖分子并缴获两支自制步枪和两辆摩托车",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The troops also neutralised a suspected terrorist in Kaduna State and recovered two fabricated rifles, two motorcycles and other items during separate operations."
+    },
+    {
+     "fact": "相关行动于2026年11月14日进行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the operations were conducted on November 14, 2026"
+    },
+    {
+     "fact": "袭击者为骑摩托车的恐怖分子，袭击Wuya和Yarzabia社区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "troops of Sector 2 responded to an attack by motorcycle-riding terrorists on Wuya and Yarzabia communities in Anka LGA"
+    }
+   ],
+   "uncertainties": [
+    "击毙恐怖分子的具体人数未获确认，报道仅称“scores”",
+    "卡杜纳州被击毙者仅为疑似恐怖分子，身份尚未证实",
+    "目前仅有一个来源（Punch），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚军队击退扎姆法拉袭击，击毙多名恐怖分子",
+   "summary_zh": "尼日利亚西北部联合特遣部队“Fansan Yamma行动”部队击退了恐怖分子对扎姆法拉州安卡地方政府区社区的连续袭击，并在空中和地面支援下击毙多名恐怖分子。军方称，部队还在卡杜纳州的一次单独行动中击毙一名疑似恐怖分子，并缴获两支自制步枪和两辆摩托车等物品。相关行动于2026年11月14日进行，消息来自尼日利亚陆军总部脸书页面。目前该报道为单一来源。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "扎姆法拉州",
+    "city": null,
+    "site": "安卡地方政府区Wuya和Yarzabia社区",
+    "raw_text": "Anka Local Government Area of Zamfara State; Wuya and Yarzabia communities"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚军队击退了恐怖分子对扎姆法拉州安卡地方政府区社区的连续袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Troops of the Joint Task Force, North-West, Operation Fansan Yamma, have repelled successive attacks by terrorists on communities in Anka Local Government Area of Zamfara State."
+    },
+    {
+     "fact": "军方称击毙多名恐怖分子，并有空中和地面支援",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "repelled successive attacks by terrorists in Anka LGA, Zamfara State, neutralising scores with air and ground support"
+    },
+    {
+     "fact": "部队在卡杜纳州击毙一名疑似恐怖分子并缴获两支自制步枪和两辆摩托车",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The troops also neutralised a suspected terrorist in Kaduna State and recovered two fabricated rifles, two motorcycles and other items during separate operations."
+    },
+    {
+     "fact": "相关行动于2026年11月14日进行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the operations were conducted on November 14, 2026"
+    },
+    {
+     "fact": "袭击者为骑摩托车的恐怖分子，袭击Wuya和Yarzabia社区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "troops of Sector 2 responded to an attack by motorcycle-riding terrorists on Wuya and Yarzabia communities in Anka LGA"
+    }
+   ],
+   "uncertainties": [
+    "击毙恐怖分子的具体人数未获确认，报道仅称“scores”",
+    "卡杜纳州被击毙者仅为疑似恐怖分子，身份尚未证实",
+    "目前仅有一个来源（Punch），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_15857eca9149a53d",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
