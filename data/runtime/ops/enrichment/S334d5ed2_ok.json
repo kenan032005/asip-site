@@ -1,0 +1,127 @@
+{
+ "label": "S334d5ed2",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "d3a5889810a06170e629fd9c3125d2a5849d63bcfe1fdc89834b3dbc0b83b161",
+ "tokens": {
+  "input_tokens": 2110,
+  "output_tokens": 558,
+  "total_tokens": 2668
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "纽约布鲁克林倒塌建筑业主为尼日利亚裔，曾多次列入最差房东名单",
+   "summary_zh": "据Punch报道，美国纽约布鲁克林一栋公寓楼于周三下午约4点倒塌，造成8人死亡。该楼登记负责人为尼日利亚出生的房东Olufemi Falade，据称其欠缴罚款、税款和水费超过45万美元，过去十年六次被列入纽约市最差房东观察名单。报道还称他2006年因未处理逾1800项违规被判处12天监禁并罚款5万美元。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "USA",
+    "admin1": "纽约州",
+    "city": "纽约",
+    "site": "布鲁克林Flatbush大道1321号公寓楼",
+    "raw_text": "1321 Flatbush Avenue, Brooklyn, New York"
+   },
+   "key_facts": [
+    {
+     "fact": "布鲁克林一栋三层公寓楼于周三下午约4点倒塌，造成8人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the three-storey apartment building located in the Flatbush area of Brooklyn collapsed at about 4 pm on Wednesday, November 11, plunging into an adjoining construction site"
+    },
+    {
+     "fact": "Olufemi Falade被列为该倒塌建筑的登记负责人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Falade is the registered head officer of 1321 Flatbush Avenue, the Brooklyn apartment building that collapsed on Wednesday, killing eight people"
+    },
+    {
+     "fact": "据称Falade欠缴罚款、税款和水费超过45万美元",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reportedly owes more than $450,000 in fines, unpaid taxes and water bills"
+    },
+    {
+     "fact": "Falade过去十年六次被列入纽约市最差房东观察名单",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "has appeared on New York City’s Worst Landlord Watchlist six different times in the last decade"
+    },
+    {
+     "fact": "2006年Falade因民事藐视法庭被判处12天监禁并罚款5万美元",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Falade was also sentenced to 12 days in jail in 2006 and fined $50,000 for civil contempt after failing to address more than 1,800 violations"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "Falade欠缴金额及违规记录为据称信息，尚未获独立确认",
+    "倒塌原因尚未在报道中确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "纽约布鲁克林倒塌建筑业主为尼日利亚裔，曾多次列入最差房东名单",
+   "summary_zh": "据Punch报道，美国纽约布鲁克林一栋公寓楼于周三下午约4点倒塌，造成8人死亡。该楼登记负责人为尼日利亚出生的房东Olufemi Falade，据称其欠缴罚款、税款和水费超过45万美元，过去十年六次被列入纽约市最差房东观察名单。报道还称他2006年因未处理逾1800项违规被判处12天监禁并罚款5万美元。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "USA",
+    "admin1": "纽约州",
+    "city": "纽约",
+    "site": "布鲁克林Flatbush大道1321号公寓楼",
+    "raw_text": "1321 Flatbush Avenue, Brooklyn, New York"
+   },
+   "key_facts": [
+    {
+     "fact": "布鲁克林一栋三层公寓楼于周三下午约4点倒塌，造成8人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the three-storey apartment building located in the Flatbush area of Brooklyn collapsed at about 4 pm on Wednesday, November 11, plunging into an adjoining construction site"
+    },
+    {
+     "fact": "Olufemi Falade被列为该倒塌建筑的登记负责人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Falade is the registered head officer of 1321 Flatbush Avenue, the Brooklyn apartment building that collapsed on Wednesday, killing eight people"
+    },
+    {
+     "fact": "据称Falade欠缴罚款、税款和水费超过45万美元",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reportedly owes more than $450,000 in fines, unpaid taxes and water bills"
+    },
+    {
+     "fact": "Falade过去十年六次被列入纽约市最差房东观察名单",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "has appeared on New York City’s Worst Landlord Watchlist six different times in the last decade"
+    },
+    {
+     "fact": "2006年Falade因民事藐视法庭被判处12天监禁并罚款5万美元",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Falade was also sentenced to 12 days in jail in 2006 and fined $50,000 for civil contempt after failing to address more than 1,800 violations"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "Falade欠缴金额及违规记录为据称信息，尚未获独立确认",
+    "倒塌原因尚未在报道中确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_7b2c99d4334d5ed2",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

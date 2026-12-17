@@ -1,0 +1,139 @@
+{
+ "label": "S665f36e4",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "5a07810d762dc6a5c32a7f0a75e82d72e5cefa98422142c9b1511706658936a8",
+ "tokens": {
+  "input_tokens": 2535,
+  "output_tokens": 686,
+  "total_tokens": 3221
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹团结州帕尼吉亚尔学生抗议，全国考试安排仍不确定",
+   "summary_zh": "南苏丹团结州帕尼吉亚尔县的中小学生周五举行和平抗议，要求确保能够参加2026年全国考试。琼莱州阿科博县学生也于11月14日就类似考试安排问题举行和平示威。两县均处于反对派苏丹人民解放军（SPLA-IO）控制之下，考试协调因政治与行政分歧而复杂化。州政府称已提议将考生运往邻近的利尔县参加考试，但据称遭到当地官员拒绝。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "团结州",
+    "city": "帕尼吉亚尔县",
+    "site": "加尼耶尔（县总部）",
+    "raw_text": "Panyijiar County, Unity State"
+   },
+   "key_facts": [
+    {
+     "fact": "帕尼吉亚尔县中小学生周五举行和平抗议，要求参加全国考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Panyijiar County, Unity State, staged a peaceful protest on Friday, demanding access to national examinations"
+    },
+    {
+     "fact": "阿科博县学生于11月14日就类似考试安排问题举行和平示威",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Akobo County in Jonglei State also staged a peaceful demonstration on Saturday, November 14, over similar concerns"
+    },
+    {
+     "fact": "帕尼吉亚尔县共有599名考生报名参加考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He said 599 candidates had registered for the examinations in the county, including 393 Primary Eight pupils and 206 Senior Four students."
+    },
+    {
+     "fact": "州政府称已提议将帕尼吉亚尔考生运往利尔县参加考试，并称联合国儿童基金会同意协助运输",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the state government had proposed transporting Primary Eight candidates from Panyijiar to neighbouring Leer County to sit their examinations ... UNICEF had agreed to facilitate the transportation arrangements"
+    },
+    {
+     "fact": "州信息部长声称帕尼吉亚尔县专员及塔普·杰奇指挥的部队拒绝了该安排并阻止考生离开",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "she alleged that Panyijiar County Commissioner Stephen Gai Riak and forces under the command of Tap Jiech had rejected the arrangement and prevented the candidates from leaving the county"
+    },
+    {
+     "fact": "帕尼吉亚尔和阿科博两县由反对派SPLA-IO管理，而非朱巴政府",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Both Panyijiar and Akobo are under the administration of the Sudan People’s Liberation Army in Opposition (SPLA-IO), rather than the government in Juba."
+    }
+   ],
+   "uncertainties": [
+    "州信息部长关于县专员及塔普·杰奇部队拒绝运输安排的说法为指控，尚未获独立证实",
+    "考试材料状态及如何运抵该县尚不明确",
+    "考生能否参加考试及最终安排尚未确定",
+    "报道为单一来源（Radio Tamazuj），缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹团结州帕尼吉亚尔学生抗议，全国考试安排仍不确定",
+   "summary_zh": "南苏丹团结州帕尼吉亚尔县的中小学生周五举行和平抗议，要求确保能够参加2026年全国考试。琼莱州阿科博县学生也于11月14日就类似考试安排问题举行和平示威。两县均处于反对派苏丹人民解放军（SPLA-IO）控制之下，考试协调因政治与行政分歧而复杂化。州政府称已提议将考生运往邻近的利尔县参加考试，但据称遭到当地官员拒绝。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "团结州",
+    "city": "帕尼吉亚尔县",
+    "site": "加尼耶尔（县总部）",
+    "raw_text": "Panyijiar County, Unity State"
+   },
+   "key_facts": [
+    {
+     "fact": "帕尼吉亚尔县中小学生周五举行和平抗议，要求参加全国考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Panyijiar County, Unity State, staged a peaceful protest on Friday, demanding access to national examinations"
+    },
+    {
+     "fact": "阿科博县学生于11月14日就类似考试安排问题举行和平示威",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Students in Akobo County in Jonglei State also staged a peaceful demonstration on Saturday, November 14, over similar concerns"
+    },
+    {
+     "fact": "帕尼吉亚尔县共有599名考生报名参加考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He said 599 candidates had registered for the examinations in the county, including 393 Primary Eight pupils and 206 Senior Four students."
+    },
+    {
+     "fact": "州政府称已提议将帕尼吉亚尔考生运往利尔县参加考试，并称联合国儿童基金会同意协助运输",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the state government had proposed transporting Primary Eight candidates from Panyijiar to neighbouring Leer County to sit their examinations ... UNICEF had agreed to facilitate the transportation arrangements"
+    },
+    {
+     "fact": "州信息部长声称帕尼吉亚尔县专员及塔普·杰奇指挥的部队拒绝了该安排并阻止考生离开",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "she alleged that Panyijiar County Commissioner Stephen Gai Riak and forces under the command of Tap Jiech had rejected the arrangement and prevented the candidates from leaving the county"
+    },
+    {
+     "fact": "帕尼吉亚尔和阿科博两县由反对派SPLA-IO管理，而非朱巴政府",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Both Panyijiar and Akobo are under the administration of the Sudan People’s Liberation Army in Opposition (SPLA-IO), rather than the government in Juba."
+    }
+   ],
+   "uncertainties": [
+    "州信息部长关于县专员及塔普·杰奇部队拒绝运输安排的说法为指控，尚未获独立证实",
+    "考试材料状态及如何运抵该县尚不明确",
+    "考生能否参加考试及最终安排尚未确定",
+    "报道为单一来源（Radio Tamazuj），缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_ae3b284e665f36e4",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
