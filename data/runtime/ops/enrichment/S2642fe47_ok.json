@@ -1,0 +1,117 @@
+{
+ "label": "S2642fe47",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "1f9c17238a0ef8c3886a7249b12e9b00aa2d48b5df0864f0d8b8221ac24461ab",
+ "tokens": {
+  "input_tokens": 2011,
+  "output_tokens": 470,
+  "total_tokens": 2481
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚贝努埃州枪手射伤司机并绑架三名乘客",
+   "summary_zh": "据Punch报道，尼日利亚贝努埃州奥希米尼地方政府区奥格莱武附近，一辆从埃努古开往阿布贾的商业巴士遭疑似枪手拦截。司机被枪击，三名乘客被绑架，另有一人据称逃脱但随后被发现。该事件目前为单一来源报道，细节尚未获独立证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "贝努埃州",
+    "city": "奥格莱武",
+    "site": "奥图克波-奥韦托公路",
+    "raw_text": "Oglewu in Ohimini Local Government Area of Benue State, along the Otukpo-Oweto Highway"
+   },
+   "key_facts": [
+    {
+     "fact": "枪手在贝努埃州拦截一辆从埃努古开往阿布贾的商业巴士",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Some gunmen intercepted a commercial bus travelling to Abuja along Otukpo-Oweto Highway Saturday night."
+    },
+    {
+     "fact": "司机被枪击，三名乘客被绑架",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Gunmen shoot driver, abduct three passengers in Benue"
+    },
+    {
+     "fact": "事件发生在周六晚约9点25分至9点30分，地点为奥希米尼地方政府区奥格莱武附近",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The incident occurred on Saturday at about 9:25 pm when certain persons were said to be travelling from Enugu and intercepted as the driver of the vehicle was shot, three passengers kidnapped"
+    },
+    {
+     "fact": "一名乘客据称逃脱但随后被发现",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "one allegedly escaped but later found"
+    }
+   ],
+   "uncertainties": [
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "枪手身份及事件细节来自一名不愿具名的当地消息人士，尚未获官方证实",
+    "一名乘客据称逃脱但随后被发现，该说法尚未证实"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚贝努埃州枪手射伤司机并绑架三名乘客",
+   "summary_zh": "据Punch报道，尼日利亚贝努埃州奥希米尼地方政府区奥格莱武附近，一辆从埃努古开往阿布贾的商业巴士遭疑似枪手拦截。司机被枪击，三名乘客被绑架，另有一人据称逃脱但随后被发现。该事件目前为单一来源报道，细节尚未获独立证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "贝努埃州",
+    "city": "奥格莱武",
+    "site": "奥图克波-奥韦托公路",
+    "raw_text": "Oglewu in Ohimini Local Government Area of Benue State, along the Otukpo-Oweto Highway"
+   },
+   "key_facts": [
+    {
+     "fact": "枪手在贝努埃州拦截一辆从埃努古开往阿布贾的商业巴士",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Some gunmen intercepted a commercial bus travelling to Abuja along Otukpo-Oweto Highway Saturday night."
+    },
+    {
+     "fact": "司机被枪击，三名乘客被绑架",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Gunmen shoot driver, abduct three passengers in Benue"
+    },
+    {
+     "fact": "事件发生在周六晚约9点25分至9点30分，地点为奥希米尼地方政府区奥格莱武附近",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The incident occurred on Saturday at about 9:25 pm when certain persons were said to be travelling from Enugu and intercepted as the driver of the vehicle was shot, three passengers kidnapped"
+    },
+    {
+     "fact": "一名乘客据称逃脱但随后被发现",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "one allegedly escaped but later found"
+    }
+   ],
+   "uncertainties": [
+    "事件目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "枪手身份及事件细节来自一名不愿具名的当地消息人士，尚未获官方证实",
+    "一名乘客据称逃脱但随后被发现，该说法尚未证实"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_b20bd71a2642fe47",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
