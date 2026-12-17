@@ -1,0 +1,115 @@
+{
+ "label": "Sbbdcacb8",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "fcd977cc2b4c7f2a7fda3318fb83d38b512ddda5cb2828ef42a0f90572f874f5",
+ "tokens": {
+  "input_tokens": 2011,
+  "output_tokens": 452,
+  "total_tokens": 2463
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚索科托州发生袭击：匪徒杀害三人并绑架居民",
+   "summary_zh": "据索科托州警方称，匪徒在拉巴地方政府区Yartsakuwa社区发动袭击，造成至少三人死亡，并绑架了数量不详的居民、抢走牲畜。袭击发生在周日凌晨。警方发言人艾哈迈德·鲁法伊通过WhatsApp向记者确认了上述情况。目前该事件仅有单一来源报道。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "索科托州",
+    "city": null,
+    "site": "Yartsakuwa社区",
+    "raw_text": "Yartsakuwa community in the Rabah Local Government Area of Sokoto State"
+   },
+   "key_facts": [
+    {
+     "fact": "匪徒在索科托州拉巴地方政府区Yartsakuwa社区发动袭击，造成至少三人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "No fewer than three people have been killed by bandits, who also abducted an unspecified number of residents and rustled livestock during an attack on the Yartsakuwa community in the Rabah Local Government Area of Sokoto State."
+    },
+    {
+     "fact": "袭击中数量不详的居民被绑架，牲畜被抢走",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "three people were killed, while some residents were abducted, and livestock were rustled"
+    },
+    {
+     "fact": "袭击发生在周日凌晨，由索科托州警察指挥部通报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The attack occurred in the early hours of Sunday, according to the Sokoto State Police Command."
+    },
+    {
+     "fact": "警方发言人艾哈迈德·鲁法伊确认三人死亡、部分人员被绑架",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "“Yes, three killed and also some persons kidnapped and animals rustled,” Rufai said."
+    }
+   ],
+   "uncertainties": [
+    "被绑架居民的具体人数尚未明确",
+    "目前仅有单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚索科托州发生袭击：匪徒杀害三人并绑架居民",
+   "summary_zh": "据索科托州警方称，匪徒在拉巴地方政府区Yartsakuwa社区发动袭击，造成至少三人死亡，并绑架了数量不详的居民、抢走牲畜。袭击发生在周日凌晨。警方发言人艾哈迈德·鲁法伊通过WhatsApp向记者确认了上述情况。目前该事件仅有单一来源报道。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "索科托州",
+    "city": null,
+    "site": "Yartsakuwa社区",
+    "raw_text": "Yartsakuwa community in the Rabah Local Government Area of Sokoto State"
+   },
+   "key_facts": [
+    {
+     "fact": "匪徒在索科托州拉巴地方政府区Yartsakuwa社区发动袭击，造成至少三人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "No fewer than three people have been killed by bandits, who also abducted an unspecified number of residents and rustled livestock during an attack on the Yartsakuwa community in the Rabah Local Government Area of Sokoto State."
+    },
+    {
+     "fact": "袭击中数量不详的居民被绑架，牲畜被抢走",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "three people were killed, while some residents were abducted, and livestock were rustled"
+    },
+    {
+     "fact": "袭击发生在周日凌晨，由索科托州警察指挥部通报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The attack occurred in the early hours of Sunday, according to the Sokoto State Police Command."
+    },
+    {
+     "fact": "警方发言人艾哈迈德·鲁法伊确认三人死亡、部分人员被绑架",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "“Yes, three killed and also some persons kidnapped and animals rustled,” Rufai said."
+    }
+   ],
+   "uncertainties": [
+    "被绑架居民的具体人数尚未明确",
+    "目前仅有单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_6eb0501bbbdcacb8",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

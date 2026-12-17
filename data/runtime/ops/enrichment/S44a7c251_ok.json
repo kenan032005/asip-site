@@ -1,0 +1,115 @@
+{
+ "label": "S44a7c251",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "4f3f8cd849dbbceb3eec5dd2b4e4c821c6a1dc13b274b0d5da1f1491eee11344",
+ "tokens": {
+  "input_tokens": 2106,
+  "output_tokens": 521,
+  "total_tokens": 2627
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚驻南非高级专员法尼-卡约德因直播被排除而拒绝SABC采访邀请",
+   "summary_zh": "南非广播公司（SABC）表示，尼日利亚驻南非高级专员费米·法尼-卡约德在抗议其讲话被排除在拉马福萨总统主持的外交仪式直播之外后，拒绝了采访邀请。SABC称对其决定表示遗憾，但仍愿与他和尼日利亚高级专员公署保持沟通。法尼-卡约德此前投诉称，其在比勒陀利亚总统宾馆举行的递交国书仪式上的介绍和讲话未出现在直播中。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "比勒陀利亚",
+    "site": "塞法科·马克加托总统宾馆",
+    "raw_text": "Sefako Makgatho Presidential Guest House in Pretoria"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚驻南非高级专员法尼-卡约德拒绝了SABC的采访邀请",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Nigeria’s High Commissioner to the country, Femi Fani-Kayode, declined an interview invitation following his protest over the exclusion of his speech from a livestream"
+    },
+    {
+     "fact": "法尼-卡约德投诉其介绍和讲话被排除在递交国书仪式直播之外",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Fani-Kayode’s complaint that his introduction and speech were omitted from the broadcaster’s livestream of the presentation of letters of credence ceremony"
+    },
+    {
+     "fact": "该仪式在比勒陀利亚的塞法科·马克加托总统宾馆举行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "held at the Sefako Makgatho Presidential Guest House in Pretoria on Friday"
+    },
+    {
+     "fact": "SABC表示遗憾但仍愿与尼日利亚高级专员公署沟通",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "We regret that the High Commissioner declined an interview with SABC News... We respect his decision and remain open to engaging with him and the Nigerian High Commission"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（Punch），尚缺乏交叉验证",
+    "法尼-卡约德拒绝采访的具体原因据称与其对直播不满有关，尚未获独立确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 55
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚驻南非高级专员法尼-卡约德因直播被排除而拒绝SABC采访邀请",
+   "summary_zh": "南非广播公司（SABC）表示，尼日利亚驻南非高级专员费米·法尼-卡约德在抗议其讲话被排除在拉马福萨总统主持的外交仪式直播之外后，拒绝了采访邀请。SABC称对其决定表示遗憾，但仍愿与他和尼日利亚高级专员公署保持沟通。法尼-卡约德此前投诉称，其在比勒陀利亚总统宾馆举行的递交国书仪式上的介绍和讲话未出现在直播中。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "比勒陀利亚",
+    "site": "塞法科·马克加托总统宾馆",
+    "raw_text": "Sefako Makgatho Presidential Guest House in Pretoria"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚驻南非高级专员法尼-卡约德拒绝了SABC的采访邀请",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Nigeria’s High Commissioner to the country, Femi Fani-Kayode, declined an interview invitation following his protest over the exclusion of his speech from a livestream"
+    },
+    {
+     "fact": "法尼-卡约德投诉其介绍和讲话被排除在递交国书仪式直播之外",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Fani-Kayode’s complaint that his introduction and speech were omitted from the broadcaster’s livestream of the presentation of letters of credence ceremony"
+    },
+    {
+     "fact": "该仪式在比勒陀利亚的塞法科·马克加托总统宾馆举行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "held at the Sefako Makgatho Presidential Guest House in Pretoria on Friday"
+    },
+    {
+     "fact": "SABC表示遗憾但仍愿与尼日利亚高级专员公署沟通",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "We regret that the High Commissioner declined an interview with SABC News... We respect his decision and remain open to engaging with him and the Nigerian High Commission"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（Punch），尚缺乏交叉验证",
+    "法尼-卡约德拒绝采访的具体原因据称与其对直播不满有关，尚未获独立确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 55
+  }
+ },
+ "event_id": "EVT_1eb3bd9444a7c251",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
