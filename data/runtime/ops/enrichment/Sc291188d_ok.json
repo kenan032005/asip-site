@@ -1,0 +1,138 @@
+{
+ "label": "Sc291188d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "f55274e35bb2166f4f985550bee6f806c42b3e018db0876dc1eece697ee004f6",
+ "tokens": {
+  "input_tokens": 2953,
+  "output_tokens": 798,
+  "total_tokens": 3751
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"消息目前为单一来源，仅由尼日尔官方通讯社ANP报道，尚缺乏独立交叉验证\", \"报道中行动日期存在不一致：部分段落称2025年11月，另一些段落称2026年11月\", \"被击毙人员被描述为“雇佣兵”，该定性来自官方通报，未获独立证实\"]",
+    "after": "[\"消息目前为单一来源，仅由尼日尔官方通讯社ANP报道，尚缺乏独立交叉验证\", \"报道中行动日期存在不一致：部分段落称2025年11月，另一些段落称2026年11月\", \"被击毙人员被描述为“雇佣兵”，该定性来自官方通报，未获独立证实\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：11月1日至12日期间5名雇佣兵被击毙并缴获多批战争物资",
+   "summary_zh": "尼日尔综合行动协调中心称，国防与安全部队在11月1日至12日的行动中击毙5名雇佣兵，并缴获多批战争物资。行动涉及萨米拉、伊纳泰斯附近、托博托尔及卡布莱瓦等地，包括拆除一处武器藏匿点并缴获12具RPG-7火箭筒等装备。此外，两名前博科圣地武装人员向安全部队投降并交出武器。该消息目前为单一来源，由尼日尔官方通讯社报道。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": null,
+    "city": "尼亚美",
+    "site": null,
+    "raw_text": "Niamey; secteur de Samira; zone d'opération Almahaou près d'Inatès; axe Tobottol, entrée du marché hebdomadaire de Télémcès; secteur de Kablewa; Bosso; Zinder"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔国防与安全部队在11月1日至12日期间击毙5名雇佣兵并缴获多批战争物资",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les Forces de défense et de sécurité ont, selon le bilan du 1er au 12 novembre 2025, neutralité 5 mercenaires, avec plusieurs matériaux de guerre saisis"
+    },
+    {
+     "fact": "在萨米拉地区的一次巡逻中击毙3名担任哨兵的雇佣兵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "trois mercenaires guetteurs postés sur une colline, neutralisés dans le secteur de Samira, lors d'une patrouille de présence menée par l'opération Niya le 3 novembre dernier"
+    },
+    {
+     "fact": "在卡布莱瓦地区拆除一处武器藏匿点，缴获12具RPG-7火箭筒、6枚火箭弹和16个装药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "nos forces ont démantelé une cache d'armes ennemie... a permis de saisir 12 lance-roquettes RPG-7, 6 roquettes de la même arme et 16 charges"
+    },
+    {
+     "fact": "两名前博科圣地武装人员在博索向安全部队投降，交出AK-47步枪、弹匣及约50发7.62×39毫米弹药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "deux anciens combattants de Boko Haram ont fui leur île pour se rendre aux FDS. Ils ont remis un fusil AK-47, un chargeur et une cinquantaine de munitions de 7, 62 X 39mm"
+    },
+    {
+     "fact": "行动期间还逮捕了包括雇佣兵在内的多名嫌疑人，并缴获爆炸物、走私燃料等物品",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "plusieurs suspects, dont des mercenaires, ont été arrêtés et d'importantes saisies ont été opérées, notamment d'explosifs, de carburant de contrebande et d'autres substances nocives"
+    }
+   ],
+   "uncertainties": [
+    "消息目前为单一来源，仅由尼日尔官方通讯社ANP报道，尚缺乏独立交叉验证",
+    "报道中行动日期存在不一致：部分段落称2025年11月，另一些段落称2026年11月",
+    "被击毙人员被描述为“雇佣兵”，该定性来自官方通报，未获独立证实"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：11月1日至12日期间5名雇佣兵被击毙并缴获多批战争物资",
+   "summary_zh": "尼日尔综合行动协调中心称，国防与安全部队在11月1日至12日的行动中击毙5名雇佣兵，并缴获多批战争物资。行动涉及萨米拉、伊纳泰斯附近、托博托尔及卡布莱瓦等地，包括拆除一处武器藏匿点并缴获12具RPG-7火箭筒等装备。此外，两名前博科圣地武装人员向安全部队投降并交出武器。该消息目前为单一来源，由尼日尔官方通讯社报道。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": null,
+    "city": "尼亚美",
+    "site": null,
+    "raw_text": "Niamey; secteur de Samira; zone d'opération Almahaou près d'Inatès; axe Tobottol, entrée du marché hebdomadaire de Télémcès; secteur de Kablewa; Bosso; Zinder"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔国防与安全部队在11月1日至12日期间击毙5名雇佣兵并缴获多批战争物资",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les Forces de défense et de sécurité ont, selon le bilan du 1er au 12 novembre 2025, neutralité 5 mercenaires, avec plusieurs matériaux de guerre saisis"
+    },
+    {
+     "fact": "在萨米拉地区的一次巡逻中击毙3名担任哨兵的雇佣兵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "trois mercenaires guetteurs postés sur une colline, neutralisés dans le secteur de Samira, lors d'une patrouille de présence menée par l'opération Niya le 3 novembre dernier"
+    },
+    {
+     "fact": "在卡布莱瓦地区拆除一处武器藏匿点，缴获12具RPG-7火箭筒、6枚火箭弹和16个装药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "nos forces ont démantelé une cache d'armes ennemie... a permis de saisir 12 lance-roquettes RPG-7, 6 roquettes de la même arme et 16 charges"
+    },
+    {
+     "fact": "两名前博科圣地武装人员在博索向安全部队投降，交出AK-47步枪、弹匣及约50发7.62×39毫米弹药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "deux anciens combattants de Boko Haram ont fui leur île pour se rendre aux FDS. Ils ont remis un fusil AK-47, un chargeur et une cinquantaine de munitions de 7, 62 X 39mm"
+    },
+    {
+     "fact": "行动期间还逮捕了包括雇佣兵在内的多名嫌疑人，并缴获爆炸物、走私燃料等物品",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "plusieurs suspects, dont des mercenaires, ont été arrêtés et d'importantes saisies ont été opérées, notamment d'explosifs, de carburant de contrebande et d'autres substances nocives"
+    }
+   ],
+   "uncertainties": [
+    "消息目前为单一来源，仅由尼日尔官方通讯社ANP报道，尚缺乏独立交叉验证",
+    "报道中行动日期存在不一致：部分段落称2025年11月，另一些段落称2026年11月",
+    "被击毙人员被描述为“雇佣兵”，该定性来自官方通报，未获独立证实",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_5d894632c291188d",
+ "disease_event_id": null,
+ "country_code": "NE"
+}
