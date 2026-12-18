@@ -1,0 +1,115 @@
+{
+ "label": "S289f1e4b",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "d6f404cec582bcb12f5eb798fd4da9ba18c9be8adabdbdc77e252aff7c356d0a",
+ "tokens": {
+  "input_tokens": 2087,
+  "output_tokens": 600,
+  "total_tokens": 2687
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "迪克森呼吁阿卜杜勒萨拉米委员会与INEC召集各党派应对政治暴力",
+   "summary_zh": "尼日利亚民主党大会全国领袖、参议员塞里亚克·迪克森呼吁国家和平委员会、独立国家选举委员会及安全机构召集各党派峰会，以应对2027年大选前不断上升的政治暴力。他警告称，针对该党成员、候选人和支持者的袭击增加，若不采取紧急措施，可能损害选举的可信度与和平进行。迪克森在周日发布的声明中提出这一呼吁，并敦促跨党派咨询委员会与由前国家元首阿卜杜勒萨拉米·阿布巴卡尔将军主持的和平委员会同INEC及安全机构合作。该报道为单一来源，相关暴力上升的说法尚未获得独立交叉验证。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "参议员塞里亚克·迪克森呼吁国家和平委员会、INEC及安全机构召集各党派峰会应对政治暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Senator Seriake Dickson, has called on the National Peace Committee, the Independent National Electoral Commission and security agencies to convene an all-party summit to address rising political violence ahead of the 2027 general elections."
+    },
+    {
+     "fact": "迪克森警告针对NDC成员、候选人和支持者的袭击增加可能损害2027年选举可信度",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dickson warned that the increasing attacks on NDC members, candidates and supporters could undermine the credibility and peaceful conduct of the elections if urgent steps were not taken to contain the situation."
+    },
+    {
+     "fact": "该呼吁在周日发布的声明中提出，并敦促跨党派咨询委员会与和平委员会同INEC及安全机构合作",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He made the call in a statement released on Sunday, urging the Inter-Party Advisory Council and the peace committee chaired by former Head of State, General Abdulsalami Abubakar, to work with INEC and security agencies"
+    },
+    {
+     "fact": "迪克森称政治暴力在民主社会中没有立足之地，党派分歧不应演变为袭击和恐吓",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "political violence had no place in a democratic society, stressing that disagreements among political parties must not degenerate into attacks and intimidation."
+    }
+   ],
+   "uncertainties": [
+    "政治暴力上升及针对NDC成员袭击增加的说法来自迪克森单方声明，尚未获得独立来源交叉验证",
+    "目前仅有一个来源（Punch）报道，属单一来源"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "迪克森呼吁阿卜杜勒萨拉米委员会与INEC召集各党派应对政治暴力",
+   "summary_zh": "尼日利亚民主党大会全国领袖、参议员塞里亚克·迪克森呼吁国家和平委员会、独立国家选举委员会及安全机构召集各党派峰会，以应对2027年大选前不断上升的政治暴力。他警告称，针对该党成员、候选人和支持者的袭击增加，若不采取紧急措施，可能损害选举的可信度与和平进行。迪克森在周日发布的声明中提出这一呼吁，并敦促跨党派咨询委员会与由前国家元首阿卜杜勒萨拉米·阿布巴卡尔将军主持的和平委员会同INEC及安全机构合作。该报道为单一来源，相关暴力上升的说法尚未获得独立交叉验证。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "参议员塞里亚克·迪克森呼吁国家和平委员会、INEC及安全机构召集各党派峰会应对政治暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Senator Seriake Dickson, has called on the National Peace Committee, the Independent National Electoral Commission and security agencies to convene an all-party summit to address rising political violence ahead of the 2027 general elections."
+    },
+    {
+     "fact": "迪克森警告针对NDC成员、候选人和支持者的袭击增加可能损害2027年选举可信度",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dickson warned that the increasing attacks on NDC members, candidates and supporters could undermine the credibility and peaceful conduct of the elections if urgent steps were not taken to contain the situation."
+    },
+    {
+     "fact": "该呼吁在周日发布的声明中提出，并敦促跨党派咨询委员会与和平委员会同INEC及安全机构合作",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He made the call in a statement released on Sunday, urging the Inter-Party Advisory Council and the peace committee chaired by former Head of State, General Abdulsalami Abubakar, to work with INEC and security agencies"
+    },
+    {
+     "fact": "迪克森称政治暴力在民主社会中没有立足之地，党派分歧不应演变为袭击和恐吓",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "political violence had no place in a democratic society, stressing that disagreements among political parties must not degenerate into attacks and intimidation."
+    }
+   ],
+   "uncertainties": [
+    "政治暴力上升及针对NDC成员袭击增加的说法来自迪克森单方声明，尚未获得独立来源交叉验证",
+    "目前仅有一个来源（Punch）报道，属单一来源"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_8af47be7289f1e4b",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
