@@ -1,0 +1,135 @@
+{
+ "label": "S41c82fb2",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "54ebb5917aa60facbc9d0e21b66fb77b36eb868d9f3f56828a24f91dcce5c6b8",
+ "tokens": {
+  "input_tokens": 2804,
+  "output_tokens": 532,
+  "total_tokens": 3336
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "哈里王子访问利沃夫，将“不屈运动会”置于访问核心",
+   "summary_zh": "据贝宁网络电视台报道，哈里王子于11月15日结束对乌克兰西部城市利沃夫的突访，此行聚焦战争伤员、医疗团队和适应性体育。他出席了乌克兰参加2027年伯明翰“不屈运动会”的选拔赛，并参加首届Superhumans国际战争创伤会议。报道称，出于安全原因，此次访问直到他离开后才公开。",
+   "event_type": "other_security",
+   "country_iso3": "UKR",
+   "location": {
+    "country_iso3": "UKR",
+    "admin1": null,
+    "city": "利沃夫",
+    "site": "Superhumans中心",
+    "raw_text": "Lviv, dans l’ouest de l’Ukraine"
+   },
+   "key_facts": [
+    {
+     "fact": "哈里王子于11月15日结束对乌克兰利沃夫的突访",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le prince Harry a achevé dimanche 15 novembre une visite surprise à Lviv, dans l’ouest de l’Ukraine"
+    },
+    {
+     "fact": "访问聚焦战争伤员、医疗团队和适应性体育",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "consacrée aux blessés de guerre, aux équipes médicales et au sport adapté"
+    },
+    {
+     "fact": "出于安全原因，访问直到他离开后才公开",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "n’a été rendu public qu’après son départ pour des raisons de sécurité"
+    },
+    {
+     "fact": "约500名退伍军人和军人报名参加选拔赛",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Environ 500 vétérans et militaires se sont inscrits aux épreuves"
+    },
+    {
+     "fact": "哈里王子参加了首届Superhumans国际战争创伤会议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le duc de Sussex a aussi participé à la première conférence internationale de Superhumans consacrée aux traumatismes de guerre"
+    },
+    {
+     "fact": "这是哈里王子自2022年俄乌冲突爆发以来第四次访问乌克兰",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la quatrième visite du prince Harry en Ukraine depuis le début de l’invasion russe en 2022"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证",
+    "访问细节及参与人数等数据未获独立来源确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "哈里王子访问利沃夫，将“不屈运动会”置于访问核心",
+   "summary_zh": "据贝宁网络电视台报道，哈里王子于11月15日结束对乌克兰西部城市利沃夫的突访，此行聚焦战争伤员、医疗团队和适应性体育。他出席了乌克兰参加2027年伯明翰“不屈运动会”的选拔赛，并参加首届Superhumans国际战争创伤会议。报道称，出于安全原因，此次访问直到他离开后才公开。",
+   "event_type": "other_security",
+   "country_iso3": "UKR",
+   "location": {
+    "country_iso3": "UKR",
+    "admin1": null,
+    "city": "利沃夫",
+    "site": "Superhumans中心",
+    "raw_text": "Lviv, dans l’ouest de l’Ukraine"
+   },
+   "key_facts": [
+    {
+     "fact": "哈里王子于11月15日结束对乌克兰利沃夫的突访",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le prince Harry a achevé dimanche 15 novembre une visite surprise à Lviv, dans l’ouest de l’Ukraine"
+    },
+    {
+     "fact": "访问聚焦战争伤员、医疗团队和适应性体育",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "consacrée aux blessés de guerre, aux équipes médicales et au sport adapté"
+    },
+    {
+     "fact": "出于安全原因，访问直到他离开后才公开",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "n’a été rendu public qu’après son départ pour des raisons de sécurité"
+    },
+    {
+     "fact": "约500名退伍军人和军人报名参加选拔赛",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Environ 500 vétérans et militaires se sont inscrits aux épreuves"
+    },
+    {
+     "fact": "哈里王子参加了首届Superhumans国际战争创伤会议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le duc de Sussex a aussi participé à la première conférence internationale de Superhumans consacrée aux traumatismes de guerre"
+    },
+    {
+     "fact": "这是哈里王子自2022年俄乌冲突爆发以来第四次访问乌克兰",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la quatrième visite du prince Harry en Ukraine depuis le début de l’invasion russe en 2022"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证",
+    "访问细节及参与人数等数据未获独立来源确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_8217b43d41c82fb2",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
