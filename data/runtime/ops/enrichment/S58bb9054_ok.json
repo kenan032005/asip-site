@@ -1,0 +1,135 @@
+{
+ "label": "S58bb9054",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "494d373ddd4841dc1fbc255796e319a0fb7afcadb91d0a0918cf7b8efde4fce4",
+ "tokens": {
+  "input_tokens": 2820,
+  "output_tokens": 634,
+  "total_tokens": 3454
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情：近70%的五岁以下感染儿童死亡",
+   "summary_zh": "据贝宁网络电视台报道，刚果（金）埃博拉疫情宣布六个月后，每周仍新增400至500例病例，已波及八个省份。Africa CDC及其伙伴发布的联合公报称，近七成五岁以下感染儿童死亡，儿童占确诊病例四分之一以上、死亡病例三分之一。疫情应对受到暴力干扰，已报告80多起针对卫生服务机构的袭击。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "République démocratique du Congo; Ituri, Nord-Kivu, Haut-Uélé, Tshopo, Ubangi"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）埃博拉疫情宣布六个月后，每周仍新增400至500例病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Six mois après sa déclaration, l’épidémie provoque encore 400 à 500 nouveaux cas par semaine et touche huit provinces congolaises."
+    },
+    {
+     "fact": "近七成五岁以下感染儿童死亡",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Ebola en RDC : près de 70 % des enfants infectés de moins de cinq ans sont morts"
+    },
+    {
+     "fact": "截至11月12日，刚果（金）累计报告11197例确诊病例和5471例死亡病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au 12 novembre, le Centre européen de prévention et de contrôle des maladies recensait 11 197 cas confirmés et 5 471 décès en RDC"
+    },
+    {
+     "fact": "疫情已波及刚果（金）八个省份，伊图里和北基伍集中了大部分感染病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’Ituri et le Nord-Kivu concentrent l’essentiel des infections... Au total, huit provinces ont été touchées depuis mai"
+    },
+    {
+     "fact": "疫情宣布以来已报告80多起针对卫生服务机构的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis la déclaration de l’épidémie, plus de 80 attaques contre les services de santé ont été signalées."
+    },
+    {
+     "fact": "肯尼亚报告9例确诊病例（其中2例死亡），尼日利亚报告1例病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Centre européen de prévention et de contrôle des maladies a enregistré neuf cas confirmés au Kenya, dont deux décès, et un cas au Nigeria."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证",
+    "部分病例和死亡数据来自欧洲疾病预防控制中心截至11月11日的数据，可能随后更新"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）埃博拉疫情：近70%的五岁以下感染儿童死亡",
+   "summary_zh": "据贝宁网络电视台报道，刚果（金）埃博拉疫情宣布六个月后，每周仍新增400至500例病例，已波及八个省份。Africa CDC及其伙伴发布的联合公报称，近七成五岁以下感染儿童死亡，儿童占确诊病例四分之一以上、死亡病例三分之一。疫情应对受到暴力干扰，已报告80多起针对卫生服务机构的袭击。",
+   "event_type": "other_security",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "République démocratique du Congo; Ituri, Nord-Kivu, Haut-Uélé, Tshopo, Ubangi"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）埃博拉疫情宣布六个月后，每周仍新增400至500例病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Six mois après sa déclaration, l’épidémie provoque encore 400 à 500 nouveaux cas par semaine et touche huit provinces congolaises."
+    },
+    {
+     "fact": "近七成五岁以下感染儿童死亡",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Ebola en RDC : près de 70 % des enfants infectés de moins de cinq ans sont morts"
+    },
+    {
+     "fact": "截至11月12日，刚果（金）累计报告11197例确诊病例和5471例死亡病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au 12 novembre, le Centre européen de prévention et de contrôle des maladies recensait 11 197 cas confirmés et 5 471 décès en RDC"
+    },
+    {
+     "fact": "疫情已波及刚果（金）八个省份，伊图里和北基伍集中了大部分感染病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’Ituri et le Nord-Kivu concentrent l’essentiel des infections... Au total, huit provinces ont été touchées depuis mai"
+    },
+    {
+     "fact": "疫情宣布以来已报告80多起针对卫生服务机构的袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis la déclaration de l’épidémie, plus de 80 attaques contre les services de santé ont été signalées."
+    },
+    {
+     "fact": "肯尼亚报告9例确诊病例（其中2例死亡），尼日利亚报告1例病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Centre européen de prévention et de contrôle des maladies a enregistré neuf cas confirmés au Kenya, dont deux décès, et un cas au Nigeria."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证",
+    "部分病例和死亡数据来自欧洲疾病预防控制中心截至11月11日的数据，可能随后更新"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_49fc5af758bb9054",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}

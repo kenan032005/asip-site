@@ -1,0 +1,139 @@
+{
+ "label": "Sf0d892a4",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "098ce6c00de26d57ed45bb39db3c26e9750131dd16ac1f2d405b3c7012f156f7",
+ "tokens": {
+  "input_tokens": 2187,
+  "output_tokens": 568,
+  "total_tokens": 2755
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：蒙戈监狱发生越狱，多名在押人员逃脱",
+   "summary_zh": "据乍得国家视听媒体办公室（ONAMA）报道，盖拉省蒙戈监狱约16时发生越狱事件。据公共电视台称，多名逃脱的在押人员已被抓获并移交宪兵队，国防与安全部队已动员封锁监狱周边。司法部门也已到场跟进事态。初步信息称局势已受控制，但逃脱人数及越狱经过尚未明确。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "盖拉省",
+    "city": "蒙戈",
+    "site": "蒙戈监狱",
+    "raw_text": "maison d’arrêt de Mongo, dans la province du Guéra"
+   },
+   "key_facts": [
+    {
+     "fact": "盖拉省蒙戈监狱约16时发生越狱事件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Une évasion de détenus a été signalée à la maison d’arrêt de Mongo aux environs de 16h, dans la province du Guéra"
+    },
+    {
+     "fact": "据公共电视台称，多名逃脱在押人员被抓获并移交宪兵队",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon la télévision publique, plusieurs détenus en fuite ont été interpellés puis conduits à la gendarmerie"
+    },
+    {
+     "fact": "国防与安全部队被动员封锁监狱周边",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les forces de défense et de sécurité ont été mobilisées pour sécuriser le périmètre de l’établissement pénitentiaire"
+    },
+    {
+     "fact": "司法部门到场跟进事态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les autorités judiciaires se sont également rendues sur place pour suivre l’évolution de la situation"
+    },
+    {
+     "fact": "初步信息称局势已受控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les premières informations rapportées par l’ONAMA, la situation serait désormais sous contrôle"
+    },
+    {
+     "fact": "逃脱人数及越狱经过尚未明确",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le nombre exact de détenus évadés et les circonstances de cette évasion n’ont pas encore été précisés"
+    }
+   ],
+   "uncertainties": [
+    "逃脱在押人员的具体人数尚未明确",
+    "越狱的具体经过尚未明确",
+    "局势已受控制仅为初步信息，尚待核实",
+    "目前仅单一来源（ONAMA/公共电视台经Tchadinfos报道），缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：蒙戈监狱发生越狱，多名在押人员逃脱",
+   "summary_zh": "据乍得国家视听媒体办公室（ONAMA）报道，盖拉省蒙戈监狱约16时发生越狱事件。据公共电视台称，多名逃脱的在押人员已被抓获并移交宪兵队，国防与安全部队已动员封锁监狱周边。司法部门也已到场跟进事态。初步信息称局势已受控制，但逃脱人数及越狱经过尚未明确。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "盖拉省",
+    "city": "蒙戈",
+    "site": "蒙戈监狱",
+    "raw_text": "maison d’arrêt de Mongo, dans la province du Guéra"
+   },
+   "key_facts": [
+    {
+     "fact": "盖拉省蒙戈监狱约16时发生越狱事件",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Une évasion de détenus a été signalée à la maison d’arrêt de Mongo aux environs de 16h, dans la province du Guéra"
+    },
+    {
+     "fact": "据公共电视台称，多名逃脱在押人员被抓获并移交宪兵队",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon la télévision publique, plusieurs détenus en fuite ont été interpellés puis conduits à la gendarmerie"
+    },
+    {
+     "fact": "国防与安全部队被动员封锁监狱周边",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les forces de défense et de sécurité ont été mobilisées pour sécuriser le périmètre de l’établissement pénitentiaire"
+    },
+    {
+     "fact": "司法部门到场跟进事态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les autorités judiciaires se sont également rendues sur place pour suivre l’évolution de la situation"
+    },
+    {
+     "fact": "初步信息称局势已受控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les premières informations rapportées par l’ONAMA, la situation serait désormais sous contrôle"
+    },
+    {
+     "fact": "逃脱人数及越狱经过尚未明确",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le nombre exact de détenus évadés et les circonstances de cette évasion n’ont pas encore été précisés"
+    }
+   ],
+   "uncertainties": [
+    "逃脱在押人员的具体人数尚未明确",
+    "越狱的具体经过尚未明确",
+    "局势已受控制仅为初步信息，尚待核实",
+    "目前仅单一来源（ONAMA/公共电视台经Tchadinfos报道），缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_e96603b1f0d892a4",
+ "disease_event_id": null,
+ "country_code": "TD"
+}

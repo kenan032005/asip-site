@@ -1,0 +1,126 @@
+{
+ "label": "S4dfe4749",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "8aa5c44a40b9f5b5121839f2a32de21f8ab5d0c5fab699a692f90adad17eeb8a",
+ "tokens": {
+  "input_tokens": 2797,
+  "output_tokens": 566,
+  "total_tokens": 3363
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"军方对武器与博科圣地供应网络关联的怀疑尚未证实\", \"目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证\"]",
+    "after": "[\"军方对武器与博科圣地供应网络关联的怀疑尚未证实\", \"目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：迪法发现12具火箭筒，军方怀疑与博科圣地有关",
+   "summary_zh": "尼日尔国民警卫队于11月12日在迪法大区恩吉格米省博尼格拉特附近发现12具RPG-7火箭筒及弹药，并于11月15日在迪法展示。军方官员称，现场情报使怀疑指向一个向博科圣地供应武器的网络。该消息目前为单一来源报道。",
+   "event_type": "terrorism",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "迪法大区",
+    "city": "迪法",
+    "site": "博尼格拉特附近（恩吉格米省）",
+    "raw_text": "région de Diffa, près de Bonigrat, dans le département de N'Guigmi"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔国民警卫队在迪法大区博尼格拉特附近发现12具RPG-7火箭筒及弹药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La Garde nationale du Niger a présenté dimanche 15 novembre, dans la région de Diffa, douze lance-roquettes RPG-7 et des munitions découverts trois jours plus tôt près de Bonigrat, dans le département de N'Guigmi."
+    },
+    {
+     "fact": "军方官员怀疑该批武器属于向博科圣地供应武器的网络",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les responsables militaires soupçonnent une opération de ravitaillement destinée à Boko Haram, groupe armé actif dans le bassin du lac Tchad."
+    },
+    {
+     "fact": "查获行动于11月12日由卡布莱瓦中队在“Nalewa Dole”行动中实施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La saisie a été réalisée le 12 novembre par les éléments de l'escadron de Kablewa, engagés dans l'opération « Nalewa Dole »."
+    },
+    {
+     "fact": "武器于11月15日在迪法向迪法大区省长及安全部队负责人展示",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'arsenal a été présenté le 15 novembre devant le gouverneur de Diffa, le général Mahamadou Ibrahim Bagadoma, et des responsables des forces de défense et de sécurité."
+    }
+   ],
+   "uncertainties": [
+    "军方对武器与博科圣地供应网络关联的怀疑尚未证实",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：迪法发现12具火箭筒，军方怀疑与博科圣地有关",
+   "summary_zh": "尼日尔国民警卫队于11月12日在迪法大区恩吉格米省博尼格拉特附近发现12具RPG-7火箭筒及弹药，并于11月15日在迪法展示。军方官员称，现场情报使怀疑指向一个向博科圣地供应武器的网络。该消息目前为单一来源报道。",
+   "event_type": "terrorism",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "迪法大区",
+    "city": "迪法",
+    "site": "博尼格拉特附近（恩吉格米省）",
+    "raw_text": "région de Diffa, près de Bonigrat, dans le département de N'Guigmi"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔国民警卫队在迪法大区博尼格拉特附近发现12具RPG-7火箭筒及弹药",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La Garde nationale du Niger a présenté dimanche 15 novembre, dans la région de Diffa, douze lance-roquettes RPG-7 et des munitions découverts trois jours plus tôt près de Bonigrat, dans le département de N'Guigmi."
+    },
+    {
+     "fact": "军方官员怀疑该批武器属于向博科圣地供应武器的网络",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les responsables militaires soupçonnent une opération de ravitaillement destinée à Boko Haram, groupe armé actif dans le bassin du lac Tchad."
+    },
+    {
+     "fact": "查获行动于11月12日由卡布莱瓦中队在“Nalewa Dole”行动中实施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La saisie a été réalisée le 12 novembre par les éléments de l'escadron de Kablewa, engagés dans l'opération « Nalewa Dole »."
+    },
+    {
+     "fact": "武器于11月15日在迪法向迪法大区省长及安全部队负责人展示",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L'arsenal a été présenté le 15 novembre devant le gouverneur de Diffa, le général Mahamadou Ibrahim Bagadoma, et des responsables des forces de défense et de sécurité."
+    }
+   ],
+   "uncertainties": [
+    "军方对武器与博科圣地供应网络关联的怀疑尚未证实",
+    "目前仅有一个来源（Benin Web TV）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_808248824dfe4749",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
