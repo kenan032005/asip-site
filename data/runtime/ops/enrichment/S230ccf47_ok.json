@@ -1,0 +1,115 @@
+{
+ "label": "S230ccf47",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "b798c380e4b7f58757377ecf7769bfb82a1130a510cfbf568d2f2d5ac34f64a1",
+ "tokens": {
+  "input_tokens": 3019,
+  "output_tokens": 481,
+  "total_tokens": 3500
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）木制鲸船船主罢工，抗议禁令并要求与金沙萨协商",
+   "summary_zh": "刚果（金）木制鲸船船主协会宣布自11月16日起全面停航，抗议政府自11月15日起禁止木制机动船航行的规定。船主称该禁令未经协商，要求延长两年过渡期并与政府达成协商决定。报道称罢工将切断首都金沙萨与西部及东北部供应中心的联系。",
+   "event_type": "transport_disruption",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": null,
+    "city": "金沙萨",
+    "site": "刚果河各港口",
+    "raw_text": "fleuve Congo, Kinshasa"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）木制鲸船船主自11月16日起宣布全面停航罢工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les armateurs de baleinières en bois décrètent une grève générale de la navigation à partir de ce 16 novembre"
+    },
+    {
+     "fact": "政府自11月15日起禁止木制机动船航行，以应对致命沉船事故",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les embarcations motorisées en bois ne sont plus autorisées depuis le 15 novembre 2026 en RDC pour lutter contre les naufrages meurtriers"
+    },
+    {
+     "fact": "船主协会称禁令未经协商，要求延长两年过渡期",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "dénonce une mesure prise sans concertation... réclamant « que le ministre (des Transports) puisse prolonger un moratoire de deux ans »"
+    },
+    {
+     "fact": "罢工将切断金沙萨与西部及东北部供应中心的联系",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "c'est une grève qui coupe la capitale Kinshasa de ses centres d’approvisionnement de l’ouest du pays et du nord-est"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（RFI），尚缺乏交叉验证",
+    "船主关于死亡事故与“刁难”有关的说法为当事方主张，未获独立证实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "刚果（金）木制鲸船船主罢工，抗议禁令并要求与金沙萨协商",
+   "summary_zh": "刚果（金）木制鲸船船主协会宣布自11月16日起全面停航，抗议政府自11月15日起禁止木制机动船航行的规定。船主称该禁令未经协商，要求延长两年过渡期并与政府达成协商决定。报道称罢工将切断首都金沙萨与西部及东北部供应中心的联系。",
+   "event_type": "transport_disruption",
+   "country_iso3": "COD",
+   "location": {
+    "country_iso3": "COD",
+    "admin1": null,
+    "city": "金沙萨",
+    "site": "刚果河各港口",
+    "raw_text": "fleuve Congo, Kinshasa"
+   },
+   "key_facts": [
+    {
+     "fact": "刚果（金）木制鲸船船主自11月16日起宣布全面停航罢工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les armateurs de baleinières en bois décrètent une grève générale de la navigation à partir de ce 16 novembre"
+    },
+    {
+     "fact": "政府自11月15日起禁止木制机动船航行，以应对致命沉船事故",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les embarcations motorisées en bois ne sont plus autorisées depuis le 15 novembre 2026 en RDC pour lutter contre les naufrages meurtriers"
+    },
+    {
+     "fact": "船主协会称禁令未经协商，要求延长两年过渡期",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "dénonce une mesure prise sans concertation... réclamant « que le ministre (des Transports) puisse prolonger un moratoire de deux ans »"
+    },
+    {
+     "fact": "罢工将切断金沙萨与西部及东北部供应中心的联系",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "c'est une grève qui coupe la capitale Kinshasa de ses centres d’approvisionnement de l’ouest du pays et du nord-est"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（RFI），尚缺乏交叉验证",
+    "船主关于死亡事故与“刁难”有关的说法为当事方主张，未获独立证实"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_ef107307230ccf47",
+ "disease_event_id": null,
+ "country_code": "CD"
+}
