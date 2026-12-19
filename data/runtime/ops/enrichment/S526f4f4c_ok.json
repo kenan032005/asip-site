@@ -1,0 +1,117 @@
+{
+ "label": "S526f4f4c",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "1d151588bb27aa5da54a238a5bfee6fad86db5f50c82b48d96b3835014073a7d",
+ "tokens": {
+  "input_tokens": 2244,
+  "output_tokens": 524,
+  "total_tokens": 2768
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：莫马德解除克莱门蒂娜·邦巴的雷纳莫党总书记职务",
+   "summary_zh": "莫桑比克反对党雷纳莫党主席奥苏福·莫马德于11月12日签发决定，解除克莱门蒂娜·邦巴的总书记职务。该决定未说明解职理由，也未指明接任者。雷纳莫党发言人马尔西亚尔·马科梅确认了这一决定，并称这是党内领导层正常更新的举措。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克雷纳莫党主席莫马德解除克莱门蒂娜·邦巴的总书记职务",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Mozambique: Momade removes Clementina Bomba as Renamo secretary-general"
+    },
+    {
+     "fact": "解职决定由党主席莫马德于11月12日签发，未说明理由也未指明接任者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The member of parliament was dismissed from the post by a decision issued by party president Ossufo Momade, dated 12 November. The decision gives no reasons for her removal and does not indicate who will take over the position."
+    },
+    {
+     "fact": "雷纳莫党发言人马尔西亚尔·马科梅确认解职，并称属党内领导层正常更新",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The dismissal was confirmed by Renamo spokesperson Marcial Macome, who, speaking without recording the interview, described the decision as a normal exercise in renewing the party’s leadership."
+    },
+    {
+     "fact": "邦巴自2022年12月起担任总书记，是雷纳莫党首位女性总书记",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Clementina Bomba had held the position of secretary-general since December 2022... Clementina Bomba made history within Renamo as the first woman to hold the position of secretary-general"
+    }
+   ],
+   "uncertainties": [
+    "解职原因未获说明，决定中未给出理由",
+    "发言人否认解职与党内分歧有关，但党内存在分歧的背景仍被提及",
+    "目前仅有一个来源（Club of Mozambique）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：莫马德解除克莱门蒂娜·邦巴的雷纳莫党总书记职务",
+   "summary_zh": "莫桑比克反对党雷纳莫党主席奥苏福·莫马德于11月12日签发决定，解除克莱门蒂娜·邦巴的总书记职务。该决定未说明解职理由，也未指明接任者。雷纳莫党发言人马尔西亚尔·马科梅确认了这一决定，并称这是党内领导层正常更新的举措。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克雷纳莫党主席莫马德解除克莱门蒂娜·邦巴的总书记职务",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Mozambique: Momade removes Clementina Bomba as Renamo secretary-general"
+    },
+    {
+     "fact": "解职决定由党主席莫马德于11月12日签发，未说明理由也未指明接任者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The member of parliament was dismissed from the post by a decision issued by party president Ossufo Momade, dated 12 November. The decision gives no reasons for her removal and does not indicate who will take over the position."
+    },
+    {
+     "fact": "雷纳莫党发言人马尔西亚尔·马科梅确认解职，并称属党内领导层正常更新",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The dismissal was confirmed by Renamo spokesperson Marcial Macome, who, speaking without recording the interview, described the decision as a normal exercise in renewing the party’s leadership."
+    },
+    {
+     "fact": "邦巴自2022年12月起担任总书记，是雷纳莫党首位女性总书记",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Clementina Bomba had held the position of secretary-general since December 2022... Clementina Bomba made history within Renamo as the first woman to hold the position of secretary-general"
+    }
+   ],
+   "uncertainties": [
+    "解职原因未获说明，决定中未给出理由",
+    "发言人否认解职与党内分歧有关，但党内存在分歧的背景仍被提及",
+    "目前仅有一个来源（Club of Mozambique）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_d8bc0bcc526f4f4c",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
