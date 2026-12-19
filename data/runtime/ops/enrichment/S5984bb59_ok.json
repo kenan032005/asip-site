@@ -1,0 +1,125 @@
+{
+ "label": "S5984bb59",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "b218ec065309610dcff31bd37b788c098bce490ed91bcf140b4374ccfe43c2a5",
+ "tokens": {
+  "input_tokens": 2902,
+  "output_tokens": 639,
+  "total_tokens": 3541
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克总统查波要求军方在反恐中取得具体成果并警告主权威胁",
+   "summary_zh": "莫桑比克总统丹尼尔·查波在ISEDEF结业典礼上要求完成高级指挥等课程的军官将所学转化为具体成果，重点用于德尔加杜角省的反恐行动。查波称目前没有恐怖分子占领的城镇，但承认该省部分村庄仍遭零星袭击，并警告恐怖主义仍威胁国家安全。他还呼吁军方拒绝腐败与谄媚，并主张建立国防工业研究中心、发展无人机与网络防御能力。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马托拉",
+    "site": "国防研究高等学院（ISEDEF）",
+    "raw_text": "Matola, Instituto Superior de Estudos de Defesa Tenente-General Armando Emílio Guebuza (ISEDEF)"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克总统查波要求完成高级指挥等课程的军官在德尔加杜角省反恐中取得具体成果",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "desafiou os militares que concluíram os cursos de Altos Comandos... a transformar os conhecimentos adquiridos em resultados concretos, sobretudo no combate ao terrorismo em Cabo Delgado"
+    },
+    {
+     "fact": "查波称目前没有恐怖分子占领的城镇，但承认部分村庄仍遭零星袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "actualmente, não há vilas ocupadas pelos terroristas... reconheceu a persistência de ataques esporádicos contra algumas aldeias da província"
+    },
+    {
+     "fact": "查波表示恐怖主义仍构成国家安全威胁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "apesar dos progressos registados em Cabo Delgado, o terrorismo continua a representar uma ameaça à segurança nacional"
+    },
+    {
+     "fact": "查波承认卢旺达和坦桑尼亚伙伴的参与，并称部队常在资源不足情况下作战",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reconheceu o esforço dos militares, da Força Local e dos parceiros do Ruanda e da Tanzânia... combatem diariamente, muitas vezes sem meios e recursos suficientes"
+    },
+    {
+     "fact": "查波主张建立国防工业研究中心，发展无人机、反无人机、精确武器和网络防御系统",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "defendeu a criação de um centro de investigação e inovação tecnológica... produção de drones, sistemas antidrones, armas de precisão e sistemas de ciberdefesa"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "查波关于德尔加杜角省安全形势改善及无城镇被占领的说法为官方表述，未获独立证实"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克总统查波要求军方在反恐中取得具体成果并警告主权威胁",
+   "summary_zh": "莫桑比克总统丹尼尔·查波在ISEDEF结业典礼上要求完成高级指挥等课程的军官将所学转化为具体成果，重点用于德尔加杜角省的反恐行动。查波称目前没有恐怖分子占领的城镇，但承认该省部分村庄仍遭零星袭击，并警告恐怖主义仍威胁国家安全。他还呼吁军方拒绝腐败与谄媚，并主张建立国防工业研究中心、发展无人机与网络防御能力。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马托拉",
+    "site": "国防研究高等学院（ISEDEF）",
+    "raw_text": "Matola, Instituto Superior de Estudos de Defesa Tenente-General Armando Emílio Guebuza (ISEDEF)"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克总统查波要求完成高级指挥等课程的军官在德尔加杜角省反恐中取得具体成果",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "desafiou os militares que concluíram os cursos de Altos Comandos... a transformar os conhecimentos adquiridos em resultados concretos, sobretudo no combate ao terrorismo em Cabo Delgado"
+    },
+    {
+     "fact": "查波称目前没有恐怖分子占领的城镇，但承认部分村庄仍遭零星袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "actualmente, não há vilas ocupadas pelos terroristas... reconheceu a persistência de ataques esporádicos contra algumas aldeias da província"
+    },
+    {
+     "fact": "查波表示恐怖主义仍构成国家安全威胁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "apesar dos progressos registados em Cabo Delgado, o terrorismo continua a representar uma ameaça à segurança nacional"
+    },
+    {
+     "fact": "查波承认卢旺达和坦桑尼亚伙伴的参与，并称部队常在资源不足情况下作战",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reconheceu o esforço dos militares, da Força Local e dos parceiros do Ruanda e da Tanzânia... combatem diariamente, muitas vezes sem meios e recursos suficientes"
+    },
+    {
+     "fact": "查波主张建立国防工业研究中心，发展无人机、反无人机、精确武器和网络防御系统",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "defendeu a criação de um centro de investigação e inovação tecnológica... produção de drones, sistemas antidrones, armas de precisão e sistemas de ciberdefesa"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "查波关于德尔加杜角省安全形势改善及无城镇被占领的说法为官方表述，未获独立证实"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_a5b46e2f5984bb59",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}

@@ -1,0 +1,121 @@
+{
+ "label": "S9c365131",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "adf04bf1a15db5752d718cef30459b72fdfba74011b49be50c5d554863230007",
+ "tokens": {
+  "input_tokens": 2807,
+  "output_tokens": 582,
+  "total_tokens": 3389
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[]",
+    "after": "[\"据Le Sahel报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔矿业部长视察阿加德兹地区塔贝洛特多处手工采金点",
+   "summary_zh": "尼日尔矿业部长、上校少校阿巴尔奇·乌斯曼于2026年11月13日至14日在阿加德兹地区塔贝洛特市镇和奇罗泽林省视察多处手工采金点，目的是核查采矿活动是否合规及环境与安全标准落实情况。视察中发现部分工人缺乏个人防护装备、使用化学品以及含矿渣泥浆排放等问题，部长要求经营者遵守法规并警告无证开采将受处罚。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "阿加德兹地区",
+    "city": "塔贝洛特",
+    "site": "多处手工采金点（Gidan Daka、Tajajarat、Koura、Affassess、Assony）",
+    "raw_text": "région d’Agadez, commune de Tabelot, département de Tchirozérine, sites d’orpaillage"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔矿业部长阿巴尔奇·乌斯曼于2026年11月13日至14日视察阿加德兹地区塔贝洛特市镇和奇罗泽林省多处手工采金点",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le ministre des Mines, le commissaire Colonel-major Abarchi Ousmane, a effectué des visites, du 13 au 14 novembre 2026, dans la commune de Tabelot et dans le département de Tchirozérine"
+    },
+    {
+     "fact": "视察旨在核查采矿活动合规性及环境与安全标准落实情况",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cette démarche vise à s’assurer de la régularité des activités minières, du respect de la réglementation en vigueur, ainsi que les normes environnementales et sécuritaires"
+    },
+    {
+     "fact": "视察中发现部分工人缺乏个人防护装备、使用化学品及含矿渣泥浆排放等问题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’absence d’équipements de protection individuelle pour certains ouvriers, l’utilisation de produits chimiques ainsi que le déversement de boues contenant des résidus miniers"
+    },
+    {
+     "fact": "部长警告无证开采将面临现行法规规定的处罚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "il a mis en garde contre toute exploitation sans autorisation, qui expose ses auteurs aux sanctions prévues par les textes en vigueur"
+    }
+   ],
+   "uncertainties": [],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔矿业部长视察阿加德兹地区塔贝洛特多处手工采金点",
+   "summary_zh": "尼日尔矿业部长、上校少校阿巴尔奇·乌斯曼于2026年11月13日至14日在阿加德兹地区塔贝洛特市镇和奇罗泽林省视察多处手工采金点，目的是核查采矿活动是否合规及环境与安全标准落实情况。视察中发现部分工人缺乏个人防护装备、使用化学品以及含矿渣泥浆排放等问题，部长要求经营者遵守法规并警告无证开采将受处罚。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "阿加德兹地区",
+    "city": "塔贝洛特",
+    "site": "多处手工采金点（Gidan Daka、Tajajarat、Koura、Affassess、Assony）",
+    "raw_text": "région d’Agadez, commune de Tabelot, département de Tchirozérine, sites d’orpaillage"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔矿业部长阿巴尔奇·乌斯曼于2026年11月13日至14日视察阿加德兹地区塔贝洛特市镇和奇罗泽林省多处手工采金点",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le ministre des Mines, le commissaire Colonel-major Abarchi Ousmane, a effectué des visites, du 13 au 14 novembre 2026, dans la commune de Tabelot et dans le département de Tchirozérine"
+    },
+    {
+     "fact": "视察旨在核查采矿活动合规性及环境与安全标准落实情况",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cette démarche vise à s’assurer de la régularité des activités minières, du respect de la réglementation en vigueur, ainsi que les normes environnementales et sécuritaires"
+    },
+    {
+     "fact": "视察中发现部分工人缺乏个人防护装备、使用化学品及含矿渣泥浆排放等问题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l’absence d’équipements de protection individuelle pour certains ouvriers, l’utilisation de produits chimiques ainsi que le déversement de boues contenant des résidus miniers"
+    },
+    {
+     "fact": "部长警告无证开采将面临现行法规规定的处罚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "il a mis en garde contre toute exploitation sans autorisation, qui expose ses auteurs aux sanctions prévues par les textes en vigueur"
+    }
+   ],
+   "uncertainties": [
+    "据Le Sahel报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_13e450d89c365131",
+ "disease_event_id": null,
+ "country_code": "NE"
+}
