@@ -1,0 +1,132 @@
+{
+ "label": "Sceeca59d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "1c32b10e8f84f41ab3d1780737c4c349064767797b8539e9c426431d8cbe9d28",
+ "tokens": {
+  "input_tokens": 2172,
+  "output_tokens": 627,
+  "total_tokens": 2799
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"伤亡数字为初步统计（bilan provisoire），尚未最终确认\", \"司机失去控制仅为初步信息（aurait perdu le contrôle），事故确切原因尚待确定\", \"遇难者身份尚未公布\", \"目前仅单一来源（Alwihda Info）报道，缺乏交叉验证\", \"尚无官方通报确认事故原因\"]",
+    "after": "[\"伤亡数字为初步统计（bilan provisoire），尚未最终确认\", \"司机失去控制仅为初步信息（aurait perdu le contrôle），事故确切原因尚待确定\", \"遇难者身份尚未公布\", \"目前仅单一来源（Alwihda Info）报道，缺乏交叉验证\", \"尚无官方通报确认事故原因\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳发生事故：一辆车冲入民宅",
+   "summary_zh": "据Alwihda Info报道，2026年11月15日（周日）在乍得首都恩贾梅纳第10区Kallatchou街区，一辆车冲出道路后撞入一处民宅。初步统计显示事故造成1人死亡、2人重伤，伤者已被紧急送往医院。报道称司机可能失去对车辆的控制，事故确切原因及遇难者身份尚未确定，目前尚无官方通报。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "恩贾梅纳",
+    "city": "恩贾梅纳",
+    "site": "第10区Kallatchou街区一处民宅",
+    "raw_text": "au quartier Kallatchou, dans la commune du 10e arrondissement de N’Djaména, avant de terminer sa course dans une concession"
+   },
+   "key_facts": [
+    {
+     "fact": "2026年11月15日（周日）恩贾梅纳第10区Kallatchou街区一辆车冲出道路后撞入一处民宅",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ce dimanche 15 novembre 2026, un véhicule a fait une sortie de route au quartier Kallatchou, dans la commune du 10e arrondissement de N’Djaména, avant de terminer sa course dans une concession."
+    },
+    {
+     "fact": "初步统计事故造成1人死亡、2人重伤，伤者被紧急送医",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le bilan provisoire fait état d’un mort et de deux blessés graves, transportés en urgence à l’hôpital."
+    },
+    {
+     "fact": "报道称司机可能失去对车辆的控制，撞击造成严重财产损失",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les premières informations, le conducteur aurait perdu le contrôle de son véhicule avant de quitter la chaussée et de percuter violemment une habitation. Le choc a causé d’importants dégâts matériels."
+    },
+    {
+     "fact": "事故确切原因及遇难者身份尚未确定，尚无官方通报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les circonstances exactes de l’accident restent à déterminer, aucune communication officielle n’ayant encore précisé les causes de la embardée ni l’identité des victimes."
+    }
+   ],
+   "uncertainties": [
+    "伤亡数字为初步统计（bilan provisoire），尚未最终确认",
+    "司机失去控制仅为初步信息（aurait perdu le contrôle），事故确切原因尚待确定",
+    "遇难者身份尚未公布",
+    "目前仅单一来源（Alwihda Info）报道，缺乏交叉验证",
+    "尚无官方通报确认事故原因"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "恩贾梅纳发生事故：一辆车冲入民宅",
+   "summary_zh": "据Alwihda Info报道，2026年11月15日（周日）在乍得首都恩贾梅纳第10区Kallatchou街区，一辆车冲出道路后撞入一处民宅。初步统计显示事故造成1人死亡、2人重伤，伤者已被紧急送往医院。报道称司机可能失去对车辆的控制，事故确切原因及遇难者身份尚未确定，目前尚无官方通报。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "恩贾梅纳",
+    "city": "恩贾梅纳",
+    "site": "第10区Kallatchou街区一处民宅",
+    "raw_text": "au quartier Kallatchou, dans la commune du 10e arrondissement de N’Djaména, avant de terminer sa course dans une concession"
+   },
+   "key_facts": [
+    {
+     "fact": "2026年11月15日（周日）恩贾梅纳第10区Kallatchou街区一辆车冲出道路后撞入一处民宅",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ce dimanche 15 novembre 2026, un véhicule a fait une sortie de route au quartier Kallatchou, dans la commune du 10e arrondissement de N’Djaména, avant de terminer sa course dans une concession."
+    },
+    {
+     "fact": "初步统计事故造成1人死亡、2人重伤，伤者被紧急送医",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le bilan provisoire fait état d’un mort et de deux blessés graves, transportés en urgence à l’hôpital."
+    },
+    {
+     "fact": "报道称司机可能失去对车辆的控制，撞击造成严重财产损失",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les premières informations, le conducteur aurait perdu le contrôle de son véhicule avant de quitter la chaussée et de percuter violemment une habitation. Le choc a causé d’importants dégâts matériels."
+    },
+    {
+     "fact": "事故确切原因及遇难者身份尚未确定，尚无官方通报",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les circonstances exactes de l’accident restent à déterminer, aucune communication officielle n’ayant encore précisé les causes de la embardée ni l’identité des victimes."
+    }
+   ],
+   "uncertainties": [
+    "伤亡数字为初步统计（bilan provisoire），尚未最终确认",
+    "司机失去控制仅为初步信息（aurait perdu le contrôle），事故确切原因尚待确定",
+    "遇难者身份尚未公布",
+    "目前仅单一来源（Alwihda Info）报道，缺乏交叉验证",
+    "尚无官方通报确认事故原因",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_8923b904ceeca59d",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
