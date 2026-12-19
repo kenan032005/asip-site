@@ -1,0 +1,146 @@
+{
+ "label": "S7fd22857",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "80fcc2033f1f1e5bde014acf7185b4e8256c66cf08d352356dded54c06da9908",
+ "tokens": {
+  "input_tokens": 2471,
+  "output_tokens": 644,
+  "total_tokens": 3115
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"报道主要依据单一来源（Radio Tamazuj）及教师、学生个人叙述，入学人数等细节尚缺乏交叉验证\", \"学校具体教学物资短缺程度和教室不足情况未获独立确认\"]",
+    "after": "[\"报道主要依据单一来源（Radio Tamazuj）及教师、学生个人叙述，入学人数等细节尚缺乏交叉验证\", \"学校具体教学物资短缺程度和教室不足情况未获独立确认\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "流离失所中成长：马拉卡勒一名女学生的求学之路",
+   "summary_zh": "南苏丹上尼罗州马拉卡勒的约翰·加朗博士女子小学学生尼扬博尔·阿比埃尔·基尔在流离失所与家庭经济困难中坚持求学，独自打工支付学费和考试费用。学校教师称已有约85至87名流离失所儿童入学，部分学生因缺校服和费用而辍学打工。报道还提到学校教学物资短缺、教室不足及靠近河流的安全隐患。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "上尼罗州",
+    "city": "马拉卡勒",
+    "site": "约翰·加朗博士女子小学",
+    "raw_text": "Dr. John Garang Girls Primary School in Malakal, Upper Nile State"
+   },
+   "key_facts": [
+    {
+     "fact": "马拉卡勒的约翰·加朗博士女子小学有约85至87名流离失所儿童入学",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Between 85 and 87 displaced pupils had joined the school, from Primary One to Primary Five, she said."
+    },
+    {
+     "fact": "学生尼扬博尔·阿比埃尔·基尔需打工支付自己的学费和考试费用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When the time comes for school fees or examinations, I go and work, then I bring my own money to pay so that I can sit for the examinations"
+    },
+    {
+     "fact": "部分学生因无力购买校服而辍学并到茶馆等地打工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When the school administration talks about uniforms, some children go home and do not come back. Instead, they go to work in tea places or engage in other activities"
+    },
+    {
+     "fact": "学校缺乏教学物资和教室，部分幼儿班学生被迫在户外上课",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The school also faces shortages of teaching materials and inadequate classroom facilities. Achol said the lack of a proper nursery classroom forced younger children to study outdoors"
+    },
+    {
+     "fact": "学校靠近河流，部分学生课间到河边洗澡存在安全风险",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "She also raised concerns about the school’s location near the river, saying some pupils go to the riverside during breaks, where they sometimes bathe, exposing themselves to safety risks."
+    },
+    {
+     "fact": "南苏丹2013年12月爆发的内战迫使数千平民逃离马拉卡勒",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan’s civil war, which erupted in December 2013, devastated Malakal and forced thousands of civilians to flee their homes."
+    }
+   ],
+   "uncertainties": [
+    "报道主要依据单一来源（Radio Tamazuj）及教师、学生个人叙述，入学人数等细节尚缺乏交叉验证",
+    "学校具体教学物资短缺程度和教室不足情况未获独立确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "流离失所中成长：马拉卡勒一名女学生的求学之路",
+   "summary_zh": "南苏丹上尼罗州马拉卡勒的约翰·加朗博士女子小学学生尼扬博尔·阿比埃尔·基尔在流离失所与家庭经济困难中坚持求学，独自打工支付学费和考试费用。学校教师称已有约85至87名流离失所儿童入学，部分学生因缺校服和费用而辍学打工。报道还提到学校教学物资短缺、教室不足及靠近河流的安全隐患。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "上尼罗州",
+    "city": "马拉卡勒",
+    "site": "约翰·加朗博士女子小学",
+    "raw_text": "Dr. John Garang Girls Primary School in Malakal, Upper Nile State"
+   },
+   "key_facts": [
+    {
+     "fact": "马拉卡勒的约翰·加朗博士女子小学有约85至87名流离失所儿童入学",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Between 85 and 87 displaced pupils had joined the school, from Primary One to Primary Five, she said."
+    },
+    {
+     "fact": "学生尼扬博尔·阿比埃尔·基尔需打工支付自己的学费和考试费用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When the time comes for school fees or examinations, I go and work, then I bring my own money to pay so that I can sit for the examinations"
+    },
+    {
+     "fact": "部分学生因无力购买校服而辍学并到茶馆等地打工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "When the school administration talks about uniforms, some children go home and do not come back. Instead, they go to work in tea places or engage in other activities"
+    },
+    {
+     "fact": "学校缺乏教学物资和教室，部分幼儿班学生被迫在户外上课",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The school also faces shortages of teaching materials and inadequate classroom facilities. Achol said the lack of a proper nursery classroom forced younger children to study outdoors"
+    },
+    {
+     "fact": "学校靠近河流，部分学生课间到河边洗澡存在安全风险",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "She also raised concerns about the school’s location near the river, saying some pupils go to the riverside during breaks, where they sometimes bathe, exposing themselves to safety risks."
+    },
+    {
+     "fact": "南苏丹2013年12月爆发的内战迫使数千平民逃离马拉卡勒",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan’s civil war, which erupted in December 2013, devastated Malakal and forced thousands of civilians to flee their homes."
+    }
+   ],
+   "uncertainties": [
+    "报道主要依据单一来源（Radio Tamazuj）及教师、学生个人叙述，入学人数等细节尚缺乏交叉验证",
+    "学校具体教学物资短缺程度和教室不足情况未获独立确认",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_fe6b51787fd22857",
+ "disease_event_id": null,
+ "country_code": "SS"
+}

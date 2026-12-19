@@ -1,0 +1,136 @@
+{
+ "label": "S4388ded5",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "0a3329062abfa89472ee36084b4833c4a17e5871fbd0013c39d1005fce430700",
+ "tokens": {
+  "input_tokens": 2290,
+  "output_tokens": 518,
+  "total_tokens": 2808
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"文章为评论/观点性内容，其中关于武装反对派存在及安全形势的描述未提供独立核实来源\", \"学生抗议的具体规模与诉求细节未在文中说明\"]",
+    "after": "[\"文章为评论/观点性内容，其中关于武装反对派存在及安全形势的描述未提供独立核实来源\", \"学生抗议的具体规模与诉求细节未在文中说明\", \"据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "评论：大阿科博须摆脱长期武装冲突，儿童应受教育而非卷入叛乱",
+   "summary_zh": "一篇评论文章指出，阿科博学生近期因考试试卷送达问题举行抗议，反映出当地长期政治与军事对抗对教育、医疗和人道服务的持续破坏。文章呼吁社区领袖、SPLA-IO领导层及武装青年推动对话与和解，保护学校与考试中心，并让人道援助畅通。文章还提议由大卢和大加瓦尔等地利益相关方发起社区主导的和平与发展倡议。",
+   "event_type": "armed_conflict",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博",
+    "site": null,
+    "raw_text": "Akobo and the wider northern counties of Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "阿科博学生近期因考试试卷送达问题举行抗议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The recent protests by students in Akobo over the delivery of examination papers raise a fundamental question"
+    },
+    {
+     "fact": "文章称长期政治与军事对抗持续破坏阿科博及琼莱州北部各县的教育、医疗和人道服务",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the underlying conditions that have repeatedly disrupted education, healthcare, humanitarian operations, government administration, and other essential services across Akobo and the wider northern counties of Jonglei State"
+    },
+    {
+     "fact": "文章称当地存在武装反对派人员，安全形势严峻",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "despite the prevailing security challenges and the presence of armed opposition elements in the area"
+    },
+    {
+     "fact": "文章呼吁SPLA-IO领导层优先保护平民、保护教育并允许人道准入",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "I therefore call upon SPLA-IO commanders and political leaders to: 1. Prioritize civilian protection"
+    },
+    {
+     "fact": "文章提及白军及其他武装青年应避免无休止动员和破坏性对抗",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The White Army and other armed youth have an important responsibility to protect their communities, but that responsibility should not become a justification for endless mobilization"
+    }
+   ],
+   "uncertainties": [
+    "文章为评论/观点性内容，其中关于武装反对派存在及安全形势的描述未提供独立核实来源",
+    "学生抗议的具体规模与诉求细节未在文中说明"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "评论：大阿科博须摆脱长期武装冲突，儿童应受教育而非卷入叛乱",
+   "summary_zh": "一篇评论文章指出，阿科博学生近期因考试试卷送达问题举行抗议，反映出当地长期政治与军事对抗对教育、医疗和人道服务的持续破坏。文章呼吁社区领袖、SPLA-IO领导层及武装青年推动对话与和解，保护学校与考试中心，并让人道援助畅通。文章还提议由大卢和大加瓦尔等地利益相关方发起社区主导的和平与发展倡议。",
+   "event_type": "armed_conflict",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博",
+    "site": null,
+    "raw_text": "Akobo and the wider northern counties of Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "阿科博学生近期因考试试卷送达问题举行抗议",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The recent protests by students in Akobo over the delivery of examination papers raise a fundamental question"
+    },
+    {
+     "fact": "文章称长期政治与军事对抗持续破坏阿科博及琼莱州北部各县的教育、医疗和人道服务",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the underlying conditions that have repeatedly disrupted education, healthcare, humanitarian operations, government administration, and other essential services across Akobo and the wider northern counties of Jonglei State"
+    },
+    {
+     "fact": "文章称当地存在武装反对派人员，安全形势严峻",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "despite the prevailing security challenges and the presence of armed opposition elements in the area"
+    },
+    {
+     "fact": "文章呼吁SPLA-IO领导层优先保护平民、保护教育并允许人道准入",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "I therefore call upon SPLA-IO commanders and political leaders to: 1. Prioritize civilian protection"
+    },
+    {
+     "fact": "文章提及白军及其他武装青年应避免无休止动员和破坏性对抗",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The White Army and other armed youth have an important responsibility to protect their communities, but that responsibility should not become a justification for endless mobilization"
+    }
+   ],
+   "uncertainties": [
+    "文章为评论/观点性内容，其中关于武装反对派存在及安全形势的描述未提供独立核实来源",
+    "学生抗议的具体规模与诉求细节未在文中说明",
+    "据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_8fc491b64388ded5",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
