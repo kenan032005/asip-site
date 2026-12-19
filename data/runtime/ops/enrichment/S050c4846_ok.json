@@ -1,0 +1,127 @@
+{
+ "label": "S050c4846",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "39aecfc3f5823261b4ad36599a3e2ddfd394ee9066b4f4cfa753d882f2e2fc3f",
+ "tokens": {
+  "input_tokens": 2162,
+  "output_tokens": 552,
+  "total_tokens": 2714
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克楠普拉一棵猴面包树倒塌致两人死亡、六人受伤",
+   "summary_zh": "莫桑比克楠普拉市Namutequeliua街区一棵大型猴面包树在风雨中倒塌，压中一处住宅，造成同一家庭的两人死亡、六人受伤。伤者仍在住院，但据家属称情况稳定。两名遇难者已于周一安葬。报道称，该报曾试图向省公共救援部门求证，但对方未予置评。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "楠普拉省",
+    "city": "楠普拉市",
+    "site": "Namutequeliua街区",
+    "raw_text": "bairro de Namutequeliua, na cidade de Nampula"
+   },
+   "key_facts": [
+    {
+     "fact": "楠普拉市Namutequeliua街区一棵猴面包树倒塌，造成两人死亡、六人受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Duas pessoas morreram e outras seis ficaram feridas na sequência da queda de um embondeiro, no princípio da tarde deste domingo, no bairro de Namutequeliua, na cidade de Nampula."
+    },
+    {
+     "fact": "所有受害者均属于同一家庭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Todas as vítimas pertencem à mesma família."
+    },
+    {
+     "fact": "事故发生在约12时，大树因风雨倒塌并压中一处住宅",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O incidente ocorreu por volta das 12 horas, quando a árvore, de grandes dimensões, cedeu à força do vento e da chuva, caindo sobre uma residência e provocando a tragédia."
+    },
+    {
+     "fact": "据家属称，六名伤者仍在住院，但临床情况稳定",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "De acordo com informações prestadas pela família, os seis feridos encontram-se ainda hospitalizados, mas apresentam um quadro clínico estável."
+    },
+    {
+     "fact": "两名遇难者遗体已于周一安葬",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Os corpos das duas vítimas mortais foram a enterrar esta segunda-feira."
+    }
+   ],
+   "uncertainties": [
+    "伤者情况系家属提供，尚未获官方确认",
+    "省公共救援部门未就此事作出回应",
+    "目前仅有一个来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克楠普拉一棵猴面包树倒塌致两人死亡、六人受伤",
+   "summary_zh": "莫桑比克楠普拉市Namutequeliua街区一棵大型猴面包树在风雨中倒塌，压中一处住宅，造成同一家庭的两人死亡、六人受伤。伤者仍在住院，但据家属称情况稳定。两名遇难者已于周一安葬。报道称，该报曾试图向省公共救援部门求证，但对方未予置评。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "楠普拉省",
+    "city": "楠普拉市",
+    "site": "Namutequeliua街区",
+    "raw_text": "bairro de Namutequeliua, na cidade de Nampula"
+   },
+   "key_facts": [
+    {
+     "fact": "楠普拉市Namutequeliua街区一棵猴面包树倒塌，造成两人死亡、六人受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Duas pessoas morreram e outras seis ficaram feridas na sequência da queda de um embondeiro, no princípio da tarde deste domingo, no bairro de Namutequeliua, na cidade de Nampula."
+    },
+    {
+     "fact": "所有受害者均属于同一家庭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Todas as vítimas pertencem à mesma família."
+    },
+    {
+     "fact": "事故发生在约12时，大树因风雨倒塌并压中一处住宅",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O incidente ocorreu por volta das 12 horas, quando a árvore, de grandes dimensões, cedeu à força do vento e da chuva, caindo sobre uma residência e provocando a tragédia."
+    },
+    {
+     "fact": "据家属称，六名伤者仍在住院，但临床情况稳定",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "De acordo com informações prestadas pela família, os seis feridos encontram-se ainda hospitalizados, mas apresentam um quadro clínico estável."
+    },
+    {
+     "fact": "两名遇难者遗体已于周一安葬",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Os corpos das duas vítimas mortais foram a enterrar esta segunda-feira."
+    }
+   ],
+   "uncertainties": [
+    "伤者情况系家属提供，尚未获官方确认",
+    "省公共救援部门未就此事作出回应",
+    "目前仅有一个来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_b4807ae2050c4846",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}

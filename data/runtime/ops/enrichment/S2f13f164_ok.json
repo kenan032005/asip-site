@@ -1,0 +1,148 @@
+{
+ "label": "S2f13f164",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "ccde6f45fb8fe76153095bf38ee2c077cad6008e385a540f856a21e47fb42b28",
+ "tokens": {
+  "input_tokens": 2442,
+  "output_tokens": 607,
+  "total_tokens": 3049
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"检方对蒙德拉内的恐怖主义等指控尚待法院审理，尚未证实\", \"检方所称抗议导致死亡、财产损失和公共不安全等后果属于指控内容，有待法庭核实\", \"7200人被捕、411人死亡的数据来自此前Decide平台统计，非本次审判确认\"]",
+    "after": "[\"检方对蒙德拉内的恐怖主义等指控尚待法院审理，尚未证实\", \"检方所称抗议导致死亡、财产损失和公共不安全等后果属于指控内容，有待法庭核实\", \"7200人被捕、411人死亡的数据来自此前Decide平台统计，非本次审判确认\", \"据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克检方在针对蒙德拉内的案件中出示视频、截获通话与银行数据",
+   "summary_zh": "莫桑比克总检察长办公室在针对韦南西奥·蒙德拉内的案件中出示视频、截获电话通话和银行数据，蒙德拉内面临包括恐怖主义在内的指控，审判于周二开始。检方指控他应对导致莫桑比克陷入“混乱”负责，并援引其社交媒体上呼吁抗议、罢工和封锁的言论。检方称其行为导致人员死亡、财产损失和公共不安全，但相关指控尚待法院审理。",
+   "event_type": "terrorism",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院刑事庭",
+    "raw_text": "Criminal Section of the Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克总检察长办公室在针对韦南西奥·蒙德拉内的案件中出示视频、截获电话通话和银行数据",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Mozambican Public Prosecutor’s Office (PGR) is presenting videos, intercepted phone calls and bank data in its case against Venâncio Mondlane"
+    },
+    {
+     "fact": "蒙德拉内面临包括恐怖主义在内的指控，审判于周二开始",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "who faces charges including terrorism in a trial starting on Tuesday"
+    },
+    {
+     "fact": "检方指控蒙德拉内应对导致莫桑比克陷入“混乱”负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The prosecution holds him responsible for plunging Mozambique into “chaos”"
+    },
+    {
+     "fact": "检方称蒙德拉内可能面临超过20年监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mondlane faces prison sentences of more than 20 years"
+    },
+    {
+     "fact": "审判将在马普托最高法院刑事庭进行，由五名最高法院法官组成合议庭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "will begin on Tuesday, 17 November, in the Criminal Section of the Supreme Court in Maputo... The panel will comprise five Supreme Court judges"
+    },
+    {
+     "fact": "据此前数据，五个月抗议期间共有7200人被捕、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A total of 7,200 people were arrested during the five months of protests, which resulted in 411 deaths, according to previous figures from the Decide platform"
+    }
+   ],
+   "uncertainties": [
+    "检方对蒙德拉内的恐怖主义等指控尚待法院审理，尚未证实",
+    "检方所称抗议导致死亡、财产损失和公共不安全等后果属于指控内容，有待法庭核实",
+    "7200人被捕、411人死亡的数据来自此前Decide平台统计，非本次审判确认"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克检方在针对蒙德拉内的案件中出示视频、截获通话与银行数据",
+   "summary_zh": "莫桑比克总检察长办公室在针对韦南西奥·蒙德拉内的案件中出示视频、截获电话通话和银行数据，蒙德拉内面临包括恐怖主义在内的指控，审判于周二开始。检方指控他应对导致莫桑比克陷入“混乱”负责，并援引其社交媒体上呼吁抗议、罢工和封锁的言论。检方称其行为导致人员死亡、财产损失和公共不安全，但相关指控尚待法院审理。",
+   "event_type": "terrorism",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院刑事庭",
+    "raw_text": "Criminal Section of the Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克总检察长办公室在针对韦南西奥·蒙德拉内的案件中出示视频、截获电话通话和银行数据",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Mozambican Public Prosecutor’s Office (PGR) is presenting videos, intercepted phone calls and bank data in its case against Venâncio Mondlane"
+    },
+    {
+     "fact": "蒙德拉内面临包括恐怖主义在内的指控，审判于周二开始",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "who faces charges including terrorism in a trial starting on Tuesday"
+    },
+    {
+     "fact": "检方指控蒙德拉内应对导致莫桑比克陷入“混乱”负责",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The prosecution holds him responsible for plunging Mozambique into “chaos”"
+    },
+    {
+     "fact": "检方称蒙德拉内可能面临超过20年监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mondlane faces prison sentences of more than 20 years"
+    },
+    {
+     "fact": "审判将在马普托最高法院刑事庭进行，由五名最高法院法官组成合议庭",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "will begin on Tuesday, 17 November, in the Criminal Section of the Supreme Court in Maputo... The panel will comprise five Supreme Court judges"
+    },
+    {
+     "fact": "据此前数据，五个月抗议期间共有7200人被捕、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A total of 7,200 people were arrested during the five months of protests, which resulted in 411 deaths, according to previous figures from the Decide platform"
+    }
+   ],
+   "uncertainties": [
+    "检方对蒙德拉内的恐怖主义等指控尚待法院审理，尚未证实",
+    "检方所称抗议导致死亡、财产损失和公共不安全等后果属于指控内容，有待法庭核实",
+    "7200人被捕、411人死亡的数据来自此前Decide平台统计，非本次审判确认",
+    "据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_7bc7ad7c2f13f164",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}

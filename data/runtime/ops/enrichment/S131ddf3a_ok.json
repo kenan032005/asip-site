@@ -1,0 +1,125 @@
+{
+ "label": "S131ddf3a",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "80f085d182eff2e5b7c8799632302fc201d2809fd434dba350fa9a04e1287167",
+ "tokens": {
+  "input_tokens": 2639,
+  "output_tokens": 586,
+  "total_tokens": 3225
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "热拉尔·德帕迪约放弃上诉，其判决成为终审",
+   "summary_zh": "法国演员热拉尔·德帕迪约于11月16日向巴黎上诉法院表示放弃上诉，此前因2025年5月被判处的18个月缓刑性侵罪判决由此成为终审判决。该案涉及2021年电影拍摄期间对两名女性的性侵指控。德帕迪约在声明中承认判决并表示道歉。另一起涉及演员夏洛特·阿努的强奸及性侵指控案件仍在审理中，德帕迪约对此提出异议并已上诉。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "巴黎",
+    "site": "巴黎上诉法院",
+    "raw_text": "cour d’appel de Paris"
+   },
+   "key_facts": [
+    {
+     "fact": "热拉尔·德帕迪约放弃对性侵罪判决的上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Gérard Depardieu a renoncé lundi 16 novembre à faire appel de sa condamnation pour agressions sexuelles."
+    },
+    {
+     "fact": "18个月缓刑判决成为终审判决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cette décision rend définitive la peine de 18 mois de prison avec sursis prononcée en mai 2025."
+    },
+    {
+     "fact": "德帕迪约被认定在2021年电影拍摄期间对两名女性实施性侵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’acteur avait été reconnu coupable d’agressions sexuelles sur deux femmes pendant le tournage du film Les Volets verts en 2021."
+    },
+    {
+     "fact": "德帕迪约承认判决并向两名原告道歉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« La justice s’est prononcée. J’ai été reconnu coupable. Je l’entends et j’assume cette condamnation », écrit-il, en présentant également ses excuses aux deux plaignantes."
+    },
+    {
+     "fact": "涉及夏洛特·阿努指控的另一案件仍在进行，德帕迪约已提出上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Gérard Depardieu, qui conteste ces faits, a fait appel de son renvoi devant une cour criminelle départementale pour viols et agressions sexuelles."
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "涉及夏洛特·阿努的强奸及性侵指控案件尚未审结，德帕迪约对此提出异议"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "热拉尔·德帕迪约放弃上诉，其判决成为终审",
+   "summary_zh": "法国演员热拉尔·德帕迪约于11月16日向巴黎上诉法院表示放弃上诉，此前因2025年5月被判处的18个月缓刑性侵罪判决由此成为终审判决。该案涉及2021年电影拍摄期间对两名女性的性侵指控。德帕迪约在声明中承认判决并表示道歉。另一起涉及演员夏洛特·阿努的强奸及性侵指控案件仍在审理中，德帕迪约对此提出异议并已上诉。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "巴黎",
+    "site": "巴黎上诉法院",
+    "raw_text": "cour d’appel de Paris"
+   },
+   "key_facts": [
+    {
+     "fact": "热拉尔·德帕迪约放弃对性侵罪判决的上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Gérard Depardieu a renoncé lundi 16 novembre à faire appel de sa condamnation pour agressions sexuelles."
+    },
+    {
+     "fact": "18个月缓刑判决成为终审判决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Cette décision rend définitive la peine de 18 mois de prison avec sursis prononcée en mai 2025."
+    },
+    {
+     "fact": "德帕迪约被认定在2021年电影拍摄期间对两名女性实施性侵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’acteur avait été reconnu coupable d’agressions sexuelles sur deux femmes pendant le tournage du film Les Volets verts en 2021."
+    },
+    {
+     "fact": "德帕迪约承认判决并向两名原告道歉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« La justice s’est prononcée. J’ai été reconnu coupable. Je l’entends et j’assume cette condamnation », écrit-il, en présentant également ses excuses aux deux plaignantes."
+    },
+    {
+     "fact": "涉及夏洛特·阿努指控的另一案件仍在进行，德帕迪约已提出上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Gérard Depardieu, qui conteste ces faits, a fait appel de son renvoi devant une cour criminelle départementale pour viols et agressions sexuelles."
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "涉及夏洛特·阿努的强奸及性侵指控案件尚未审结，德帕迪约对此提出异议"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_b6df81d2131ddf3a",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}

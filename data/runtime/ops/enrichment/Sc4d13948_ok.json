@@ -1,0 +1,138 @@
+{
+ "label": "Sc4d13948",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "04310e7ecabadfcc9ed5f53ab9ff01c594065411f693876e83c99367463a6fac",
+ "tokens": {
+  "input_tokens": 2910,
+  "output_tokens": 583,
+  "total_tokens": 3493
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"当局接见工会领导人的消息仅来自工会单方面声明，未获官方确认\", \"目前尚无具体解决方案，罢工可能继续或升级\", \"报道为单一来源（RFI），尚缺乏交叉验证\"]",
+    "after": "[\"当局接见工会领导人的消息仅来自工会单方面声明，未获官方确认\", \"目前尚无具体解决方案，罢工可能继续或升级\", \"报道为单一来源（RFI），尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "马里：高校教师罢工进入第四周，当局开始作出反应",
+   "summary_zh": "马里高校教师与研究人员于11月16日进入罢工第四周，全国高等教育机构几乎全部瘫痪。全国高等教育与科学研究工会（Snesup）要求落实2017年总统令规定的科研津贴。据工会称，当局近日已接见工会领导人，但尚无具体方案；高等教育部门未予置评。报道指出，当局此前对这场非政治性诉求的罢工较为容忍，但随着罢工持续，开始出现反应。",
+   "event_type": "civil_unrest",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "马里高校教师与研究人员于11月16日进入罢工第四周",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les enseignants-chercheurs maliens entament ce 16 novembre leur quatrième semaine de grève."
+    },
+    {
+     "fact": "Snesup要求计算并发放2017年总统令规定的科研津贴",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Syndicat national de l'enseignement supérieur et de la recherche scientifique (Snesup) exige que la prime de recherche, prévue par un décret présidentiel datant de 2017, il y a presque dix ans, soit enfin calculée et versée."
+    },
+    {
+     "fact": "据工会称，当局近日已接见Snesup领导人，但未提出具体方案",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« Les plus hautes autorités » du Mali ont enfin reçu les dirigeants du Snesup au cours des derniers jours. C'est ce qu'a indiqué le syndicat des enseignants-chercheurs dimanche 15 novembre dans un communiqué"
+    },
+    {
+     "fact": "自10月26日起，马里几乎所有大学和高等教育机构因罢工而瘫痪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis le 26 octobre, la quasi-totalité des universités et des établissements d'enseignement supérieur du Mali sont paralysés par la grève."
+    },
+    {
+     "fact": "高等教育部门未对RFI的询问作出评论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Sollicité par RFI, le ministère de l'Enseignement supérieur n'a pas commenté."
+    }
+   ],
+   "uncertainties": [
+    "当局接见工会领导人的消息仅来自工会单方面声明，未获官方确认",
+    "目前尚无具体解决方案，罢工可能继续或升级",
+    "报道为单一来源（RFI），尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "马里：高校教师罢工进入第四周，当局开始作出反应",
+   "summary_zh": "马里高校教师与研究人员于11月16日进入罢工第四周，全国高等教育机构几乎全部瘫痪。全国高等教育与科学研究工会（Snesup）要求落实2017年总统令规定的科研津贴。据工会称，当局近日已接见工会领导人，但尚无具体方案；高等教育部门未予置评。报道指出，当局此前对这场非政治性诉求的罢工较为容忍，但随着罢工持续，开始出现反应。",
+   "event_type": "civil_unrest",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "马里高校教师与研究人员于11月16日进入罢工第四周",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les enseignants-chercheurs maliens entament ce 16 novembre leur quatrième semaine de grève."
+    },
+    {
+     "fact": "Snesup要求计算并发放2017年总统令规定的科研津贴",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Syndicat national de l'enseignement supérieur et de la recherche scientifique (Snesup) exige que la prime de recherche, prévue par un décret présidentiel datant de 2017, il y a presque dix ans, soit enfin calculée et versée."
+    },
+    {
+     "fact": "据工会称，当局近日已接见Snesup领导人，但未提出具体方案",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "« Les plus hautes autorités » du Mali ont enfin reçu les dirigeants du Snesup au cours des derniers jours. C'est ce qu'a indiqué le syndicat des enseignants-chercheurs dimanche 15 novembre dans un communiqué"
+    },
+    {
+     "fact": "自10月26日起，马里几乎所有大学和高等教育机构因罢工而瘫痪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Depuis le 26 octobre, la quasi-totalité des universités et des établissements d'enseignement supérieur du Mali sont paralysés par la grève."
+    },
+    {
+     "fact": "高等教育部门未对RFI的询问作出评论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Sollicité par RFI, le ministère de l'Enseignement supérieur n'a pas commenté."
+    }
+   ],
+   "uncertainties": [
+    "当局接见工会领导人的消息仅来自工会单方面声明，未获官方确认",
+    "目前尚无具体解决方案，罢工可能继续或升级",
+    "报道为单一来源（RFI），尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_e68a8f03c4d13948",
+ "disease_event_id": null,
+ "country_code": "ML"
+}
