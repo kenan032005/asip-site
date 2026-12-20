@@ -1,15 +1,15 @@
 {
  "schema": "homepage-intelligence-fact-pack-v1",
- "generated_at": "2026-12-20T07:27:47+08:00",
+ "generated_at": "2026-12-20T10:45:01+08:00",
  "windows": {
   "primary_hours": 24,
   "context_days": 7
  },
  "counts": {
-  "signals_24h": 20,
-  "signals_7d": 204,
-  "verified_events_24h": 21,
-  "verified_events_7d": 209,
+  "signals_24h": 17,
+  "signals_7d": 205,
+  "verified_events_24h": 27,
+  "verified_events_7d": 219,
   "multi_source_verified_events_7d": 4,
   "countries_with_activity_24h": 8,
   "total_countries_monitored": 22
@@ -52,7 +52,7 @@
   },
   {
    "value": "乍得",
-   "count": 30
+   "count": 31
   },
   {
    "value": "南苏丹",
@@ -98,11 +98,15 @@
  "category_distribution_24h": [
   {
    "value": "其他安全",
-   "count": 13
+   "count": 9
   },
   {
    "value": "武装冲突",
    "count": 2
+  },
+  {
+   "value": "罢工行动",
+   "count": 1
   },
   {
    "value": "政治危机",
@@ -128,15 +132,15 @@
  "source_tier_distribution_7d": [
   {
    "value": "C",
-   "count": 327
+   "count": 336
   },
   {
    "value": "A",
-   "count": 84
+   "count": 85
   },
   {
    "value": "B",
-   "count": 2
+   "count": 3
   }
  ],
  "top_verified_events": [
@@ -232,6 +236,21 @@
   }
  ],
  "top_signals": [
+  {
+   "fact_id": "news:184a4145ccfe1c55",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "乍得",
+   "title": "Salamat : 28 enseignants sans salaire en décembre 2026, la section du SET lance un préavis de grève de trois jours",
+   "category": "strike",
+   "source": "Tchadinfos",
+   "source_tier": "C",
+   "source_role": "local_signal",
+   "time": "2026-12-20 00:40",
+   "importance": "low",
+   "why_it_matters": ""
+  },
   {
    "fact_id": "news:6f96544cfc2b97ad",
    "level": "news_signal",
@@ -576,21 +595,6 @@
    "time": "2026-12-19 04:22",
    "importance": "low",
    "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:7fd9610fcbaab312",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "贝宁",
-   "title": "Cotonou : 90 jours pour récupérer les véhicules qui seront enlevés à partir du 21 décembre",
-   "category": "other_security",
-   "source": "Benin Web TV",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-19 04:11",
-   "importance": "low",
-   "why_it_matters": ""
   }
  ],
  "health": [
@@ -671,8 +675,23 @@
   "status": "deterministic",
   "based_on": "过去24小时/7日公开信息（确定性汇总）"
  },
- "fact_count": 413,
+ "fact_count": 424,
  "facts": {
+  "news:184a4145ccfe1c55": {
+   "fact_id": "news:184a4145ccfe1c55",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "乍得",
+   "title": "Salamat : 28 enseignants sans salaire en décembre 2026, la section du SET lance un préavis de grève de trois jours",
+   "category": "strike",
+   "source": "Tchadinfos",
+   "source_tier": "C",
+   "source_role": "local_signal",
+   "time": "2026-12-20 00:40",
+   "importance": "low",
+   "why_it_matters": ""
+  },
   "news:6f96544cfc2b97ad": {
    "fact_id": "news:6f96544cfc2b97ad",
    "level": "news_signal",
@@ -6865,6 +6884,156 @@
    "source_tier": "C",
    "source_role": "local_signal",
    "time": "2026-12-19 16:40",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_e4992cf89506e29f": {
+   "fact_id": "EVT_e4992cf89506e29f",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "贝宁",
+   "title": "Panne technique sur la plateforme eTBenin: les opérations financières des structures publiques perturbées",
+   "category": "other_security",
+   "source": "Fraternite (官方日报)",
+   "source_tier": "C",
+   "source_role": "official",
+   "time": "2026-12-19 22:43",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_47d72bce1f4efee6": {
+   "fact_id": "EVT_47d72bce1f4efee6",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "贝宁",
+   "title": "Gaza : l’UNICEF alerte sur le manque d’aide face au froid",
+   "category": "other_security",
+   "source": "Benin Web TV",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-19 21:08",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_b5b6a6851b7737ce": {
+   "fact_id": "EVT_b5b6a6851b7737ce",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "贝宁",
+   "title": "Gogounou : trois victimes de braquages se présentent aux enquêteurs après deux arrestations",
+   "category": "other_security",
+   "source": "Benin Web TV",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-19 18:49",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_5cc103f3e9b5ee2f": {
+   "fact_id": "EVT_5cc103f3e9b5ee2f",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "科特迪瓦",
+   "title": "Côte d'Ivoire: à Daoukro, le PDCI-RDA fait bloc derrière Tidjane Thiam après l'annulation de son élection",
+   "category": "election_security",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-19 21:03",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_ec9a459725284abd": {
+   "fact_id": "EVT_ec9a459725284abd",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Lagos gas explosion destroys 42 cars",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-20 02:04",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_61b1fbe617028dd1": {
+   "fact_id": "EVT_61b1fbe617028dd1",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Bandits cut off my son’s hand before killing 17 villagers — Plateau farmer",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-20 02:02",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_a12ca5e9dd5d23f1": {
+   "fact_id": "EVT_a12ca5e9dd5d23f1",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Measles kills 119, infects 8,000 Nigerians in 10 months – Report",
+   "category": "public_health",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-20 02:01",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_accd4f26e65995bd": {
+   "fact_id": "EVT_accd4f26e65995bd",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Ogun vows fresh crackdown on land grabbers",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-19 23:42",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_de10350cdcd11e42": {
+   "fact_id": "EVT_de10350cdcd11e42",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Baba Sadiq praises Asiedu Nketiah’s leadership, calls for effective NDC leadership ahead of 2028",
+   "category": "other_security",
+   "source": "MyJoyOnline",
+   "source_tier": "B",
+   "source_role": "regional",
+   "time": "2026-12-19 21:29",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_693e4d145297c0f2": {
+   "fact_id": "EVT_693e4d145297c0f2",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "乍得",
+   "title": "Tchad : au Salamat, les enseignants du SET menacent d'une grève de trois jours",
+   "category": "strike",
+   "source": "Alwihda Info",
+   "source_tier": "C",
+   "source_role": "local_signal",
+   "time": "2026-12-19 19:54",
    "importance": "high",
    "severity": "medium"
   }
