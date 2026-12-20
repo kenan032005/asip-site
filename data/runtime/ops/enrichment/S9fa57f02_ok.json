@@ -1,0 +1,156 @@
+{
+ "label": "S9fa57f02",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "956faa74a94d65e4d73495fd839746c539ec7a9228037abf01c30ecbe520f977",
+ "tokens": {
+  "input_tokens": 2429,
+  "output_tokens": 670,
+  "total_tokens": 3099
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实\", \"反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确\"]",
+    "after": "[\"阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实\", \"反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确\", \"据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   },
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实\", \"反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确\", \"据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "after": "[\"阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实\", \"反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确\", \"据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹小学毕业考试开考，反对派控制地区学生被排除在外",
+   "summary_zh": "南苏丹于周一启动2026年小学教育证书考试，全国共87,892名考生在518个考点参加考试。据Radio Tamazuj报道，反对派控制的阿科博和帕尼贾尔县考生因试卷未送达而未能参加考试，此前考生曾和平抗议要求纳入考试。考试期间还暴露出部分公立学校师资不足、缺乏供餐计划和围栏不完整等问题。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "Central Equatoria",
+    "city": "Juba",
+    "site": "Juba One Boys Primary School",
+    "raw_text": "Juba One Boys Primary School in Juba; Akobo and Panyijiar counties"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹周一启动2026年小学教育证书考试，预计87,892名考生参加",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan on Monday commenced its 2026 Certificate of Primary Education examinations, with 87,892 candidates expected to sit the national tests"
+    },
+    {
+     "fact": "考试在518个考点进行，考生来自全国2,007所小学",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The examinations, which run from November 16 to 20, are being administered across 518 examination centres, drawing candidates from 2,007 primary schools nationwide"
+    },
+    {
+     "fact": "反对派控制地区阿科博和帕尼贾尔县考生未参加考试，因试卷未送达",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Pupils eligible to sit the Primary Eight examinations in opposition-held areas of South Sudan, particularly Akobo and Panyijiar counties, did not take the tests on Monday"
+    },
+    {
+     "fact": "阿科博县约90名考生有资格参加小学毕业考试，20名学生预计参加高中毕业考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He said about 90 candidates were eligible to sit the Primary Eight examinations, while 20 students were expected to take the Senior Four examinations"
+    },
+    {
+     "fact": "部分公立学校面临师资不足、缺乏供餐计划和围栏不完整等问题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the institution, established in 1948, was struggling with inadequate teaching staff, a lack of a school feeding programme, insufficient drinking water and an incomplete perimeter fence"
+    },
+    {
+     "fact": "考试时间因2026学年日历调整而缩短一个月，以便在12月22日大选前完成考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The examinations are being conducted following an adjustment to the 2026 academic calendar, which was shortened by one month to allow schools to complete national examinations ahead of the general elections scheduled for December 22"
+    }
+   ],
+   "uncertainties": [
+    "阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实",
+    "反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "南苏丹小学毕业考试开考，反对派控制地区学生被排除在外",
+   "summary_zh": "南苏丹于周一启动2026年小学教育证书考试，全国共87,892名考生在518个考点参加考试。据Radio Tamazuj报道，反对派控制的阿科博和帕尼贾尔县考生因试卷未送达而未能参加考试，此前考生曾和平抗议要求纳入考试。考试期间还暴露出部分公立学校师资不足、缺乏供餐计划和围栏不完整等问题。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "Central Equatoria",
+    "city": "Juba",
+    "site": "Juba One Boys Primary School",
+    "raw_text": "Juba One Boys Primary School in Juba; Akobo and Panyijiar counties"
+   },
+   "key_facts": [
+    {
+     "fact": "南苏丹周一启动2026年小学教育证书考试，预计87,892名考生参加",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan on Monday commenced its 2026 Certificate of Primary Education examinations, with 87,892 candidates expected to sit the national tests"
+    },
+    {
+     "fact": "考试在518个考点进行，考生来自全国2,007所小学",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The examinations, which run from November 16 to 20, are being administered across 518 examination centres, drawing candidates from 2,007 primary schools nationwide"
+    },
+    {
+     "fact": "反对派控制地区阿科博和帕尼贾尔县考生未参加考试，因试卷未送达",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Pupils eligible to sit the Primary Eight examinations in opposition-held areas of South Sudan, particularly Akobo and Panyijiar counties, did not take the tests on Monday"
+    },
+    {
+     "fact": "阿科博县约90名考生有资格参加小学毕业考试，20名学生预计参加高中毕业考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He said about 90 candidates were eligible to sit the Primary Eight examinations, while 20 students were expected to take the Senior Four examinations"
+    },
+    {
+     "fact": "部分公立学校面临师资不足、缺乏供餐计划和围栏不完整等问题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the institution, established in 1948, was struggling with inadequate teaching staff, a lack of a school feeding programme, insufficient drinking water and an incomplete perimeter fence"
+    },
+    {
+     "fact": "考试时间因2026学年日历调整而缩短一个月，以便在12月22日大选前完成考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The examinations are being conducted following an adjustment to the 2026 academic calendar, which was shortened by one month to allow schools to complete national examinations ahead of the general elections scheduled for December 22"
+    }
+   ],
+   "uncertainties": [
+    "阿科博县考生未能参加考试的原因仅由SPLA-IO任命的县专员向Radio Tamazuj单方面说明，尚未获得独立核实",
+    "反对派控制地区考生被排除在考试之外的具体范围和原因尚不明确",
+    "据Radio Tamazuj报道，目前仅获单一来源支持，尚缺乏交叉验证。",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_3a5300cf9fa57f02",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
