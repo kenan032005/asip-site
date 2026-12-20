@@ -1,0 +1,125 @@
+{
+ "label": "S93d5184f",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "6a1457a739607f21a051450a926e60ca3edd52112d95e5ead8c1355f7da84ffa",
+ "tokens": {
+  "input_tokens": 2300,
+  "output_tokens": 511,
+  "total_tokens": 2811
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "天主教主教警告南苏丹选举筹备不足，并谴责苏丹战争",
+   "summary_zh": "来自苏丹和南苏丹的天主教主教在托里特举行第52届年度全体会议后发表公报，警告在机构薄弱、不安全、政治互信缺失及和平协议落实不完整的情况下，不应在缺乏必要准备时强行举行南苏丹大选。主教们还谴责苏丹武装部队与快速支援部队之间的持续战争，并对据称的严重侵权行为表示关切。南苏丹计划于2026年12月22日举行首次大选。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "Eastern Equatoria State",
+    "city": "Torit",
+    "site": null,
+    "raw_text": "Torit, Eastern Equatoria State"
+   },
+   "key_facts": [
+    {
+     "fact": "天主教主教警告南苏丹在准备不足的情况下不应强行举行大选",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Catholic bishops from Sudan and South Sudan have cautioned against holding South Sudan’s general elections without adequate preparations"
+    },
+    {
+     "fact": "主教们指出机构、技术、财政和安全准备不足，过渡任务未完成，政治互信缺失",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "inadequate institutional, technical, financial and security preparedness, incomplete transitional tasks, political mistrust, insecurity and displacement"
+    },
+    {
+     "fact": "主教们谴责苏丹武装部队与快速支援部队之间的持续战争",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the bishops condemned the continuing war between the Sudanese Armed Forces and the paramilitary Rapid Support Forces"
+    },
+    {
+     "fact": "南苏丹计划于2026年12月22日举行首次大选",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan is scheduled to hold its first general elections on December 22, 2026"
+    },
+    {
+     "fact": "主教们对据称的杀戮、性暴力、流离失所等严重侵权行为表示痛惜",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They also deplored killings, sexual violence, displacement and other alleged grave violations"
+    }
+   ],
+   "uncertainties": [
+    "主教们提及的杀戮、性暴力等严重侵权行为为“据称”（alleged），尚未经独立核实",
+    "选举能否按计划于2026年12月22日举行存在不确定性"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "天主教主教警告南苏丹选举筹备不足，并谴责苏丹战争",
+   "summary_zh": "来自苏丹和南苏丹的天主教主教在托里特举行第52届年度全体会议后发表公报，警告在机构薄弱、不安全、政治互信缺失及和平协议落实不完整的情况下，不应在缺乏必要准备时强行举行南苏丹大选。主教们还谴责苏丹武装部队与快速支援部队之间的持续战争，并对据称的严重侵权行为表示关切。南苏丹计划于2026年12月22日举行首次大选。",
+   "event_type": "other_security",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "Eastern Equatoria State",
+    "city": "Torit",
+    "site": null,
+    "raw_text": "Torit, Eastern Equatoria State"
+   },
+   "key_facts": [
+    {
+     "fact": "天主教主教警告南苏丹在准备不足的情况下不应强行举行大选",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Catholic bishops from Sudan and South Sudan have cautioned against holding South Sudan’s general elections without adequate preparations"
+    },
+    {
+     "fact": "主教们指出机构、技术、财政和安全准备不足，过渡任务未完成，政治互信缺失",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "inadequate institutional, technical, financial and security preparedness, incomplete transitional tasks, political mistrust, insecurity and displacement"
+    },
+    {
+     "fact": "主教们谴责苏丹武装部队与快速支援部队之间的持续战争",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the bishops condemned the continuing war between the Sudanese Armed Forces and the paramilitary Rapid Support Forces"
+    },
+    {
+     "fact": "南苏丹计划于2026年12月22日举行首次大选",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "South Sudan is scheduled to hold its first general elections on December 22, 2026"
+    },
+    {
+     "fact": "主教们对据称的杀戮、性暴力、流离失所等严重侵权行为表示痛惜",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They also deplored killings, sexual violence, displacement and other alleged grave violations"
+    }
+   ],
+   "uncertainties": [
+    "主教们提及的杀戮、性暴力等严重侵权行为为“据称”（alleged），尚未经独立核实",
+    "选举能否按计划于2026年12月22日举行存在不确定性"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_8b8bd23193d5184f",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
