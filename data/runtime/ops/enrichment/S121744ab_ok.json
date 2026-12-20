@@ -1,0 +1,127 @@
+{
+ "label": "S121744ab",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "52b029095e568781abb4e0d8d63d75a9354edebe916df279df638533717d3bab",
+ "tokens": {
+  "input_tokens": 2668,
+  "output_tokens": 635,
+  "total_tokens": 3303
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔多索省迪翁迪乌地区发生恐怖袭击，省长慰问遇难者家属",
+   "summary_zh": "据尼日尔官方通讯社报道，多索省省长于11月14日率国防与安全部队负责人前往迪翁迪乌省，慰问近期多起恐怖袭击中的遇难者家属。袭击发生在迪翁迪乌农村公社的Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄，造成人员死亡并引发民众恐慌。省长称调查显示袭击者均为本地人，并呼吁民众劝导参与武装团体的青年放下武器。安全部队已加强当地部署，以保障流离失所者返回家园。",
+   "event_type": "terrorism",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "多索省",
+    "city": "迪翁迪乌",
+    "site": "迪翁迪乌农村公社的Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄",
+    "raw_text": "département de Dioundiou, commune rurale de Dioundiou, villages de Firoré, Hammamara, Angoual Rey Rey et Dolli"
+   },
+   "key_facts": [
+    {
+     "fact": "多索省省长于11月14日前往迪翁迪乌省慰问遇难者家属",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Gouverneur de la région de Dosso ... a effectué, le samedi 14 novembre, une mission dans le département de Dioundiou à la suite des récentes attaques terroristes"
+    },
+    {
+     "fact": "袭击发生在Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les attaques sont notamment survenues en début de semaine dans les villages de Firoré, Hammamara, Angoual Rey Rey et Dolli"
+    },
+    {
+     "fact": "袭击造成人员死亡并引发民众恐慌",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Elles ont malheureusement occasionné des pertes en vies humaines et semé la psychose au sein des populations"
+    },
+    {
+     "fact": "省长称调查显示袭击者均为本地人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Toutes ces attaques ont été perpétrées par des enfants du terroir"
+    },
+    {
+     "fact": "安全部队已加强当地部署以保障流离失所者返回",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les Forces de défense et de sécurité ont procédé à une occupation renforcée du terrain afin de sécuriser les localités touchées"
+    }
+   ],
+   "uncertainties": [
+    "袭击者身份为省长单方面说法，尚未获独立证实",
+    "伤亡人数未在报道中具体说明",
+    "目前仅有一个来源（尼日尔官方通讯社ANP），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔多索省迪翁迪乌地区发生恐怖袭击，省长慰问遇难者家属",
+   "summary_zh": "据尼日尔官方通讯社报道，多索省省长于11月14日率国防与安全部队负责人前往迪翁迪乌省，慰问近期多起恐怖袭击中的遇难者家属。袭击发生在迪翁迪乌农村公社的Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄，造成人员死亡并引发民众恐慌。省长称调查显示袭击者均为本地人，并呼吁民众劝导参与武装团体的青年放下武器。安全部队已加强当地部署，以保障流离失所者返回家园。",
+   "event_type": "terrorism",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "多索省",
+    "city": "迪翁迪乌",
+    "site": "迪翁迪乌农村公社的Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄",
+    "raw_text": "département de Dioundiou, commune rurale de Dioundiou, villages de Firoré, Hammamara, Angoual Rey Rey et Dolli"
+   },
+   "key_facts": [
+    {
+     "fact": "多索省省长于11月14日前往迪翁迪乌省慰问遇难者家属",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le Gouverneur de la région de Dosso ... a effectué, le samedi 14 novembre, une mission dans le département de Dioundiou à la suite des récentes attaques terroristes"
+    },
+    {
+     "fact": "袭击发生在Firoré、Hammamara、Angoual Rey Rey和Dolli等村庄",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les attaques sont notamment survenues en début de semaine dans les villages de Firoré, Hammamara, Angoual Rey Rey et Dolli"
+    },
+    {
+     "fact": "袭击造成人员死亡并引发民众恐慌",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Elles ont malheureusement occasionné des pertes en vies humaines et semé la psychose au sein des populations"
+    },
+    {
+     "fact": "省长称调查显示袭击者均为本地人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Toutes ces attaques ont été perpétrées par des enfants du terroir"
+    },
+    {
+     "fact": "安全部队已加强当地部署以保障流离失所者返回",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les Forces de défense et de sécurité ont procédé à une occupation renforcée du terrain afin de sécuriser les localités touchées"
+    }
+   ],
+   "uncertainties": [
+    "袭击者身份为省长单方面说法，尚未获独立证实",
+    "伤亡人数未在报道中具体说明",
+    "目前仅有一个来源（尼日尔官方通讯社ANP），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_4f9af210121744ab",
+ "disease_event_id": null,
+ "country_code": "NE"
+}
