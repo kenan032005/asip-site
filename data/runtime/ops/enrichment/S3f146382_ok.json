@@ -1,0 +1,129 @@
+{
+ "label": "S3f146382",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "709c5ff4aa1c9adce288a9145a87e958ef412490b1bf4807b5ea8638a41df9bf",
+ "tokens": {
+  "input_tokens": 2765,
+  "output_tokens": 638,
+  "total_tokens": 3403
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚阿布贾大学土地缩减引发抗议，FCTA称部长系执行前任批准",
+   "summary_zh": "尼日利亚阿布贾大学（UniAbuja）教职工工会、学生及校友组成的联合行动委员会周一举行抗议，反对该校土地从11,824.04公顷缩减至4,685公顷，并指称此举构成土地掠夺。联邦首都区管理局（FCTA）回应称抗议诉求不当，称部长Wike只是执行前任部长Muhammad Bello依据2016年联合委员会报告作出的批准。FCTA方面还指称校方管理层曾擅自向个人和企业组织分配、出售部分土地。该报道为单一来源，相关指控尚未获独立证实。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "阿布贾",
+    "site": "阿布贾大学（UniAbuja）",
+    "raw_text": "Abuja / University of Abuja (UniAbuja)"
+   },
+   "key_facts": [
+    {
+     "fact": "阿布贾大学联合行动委员会成员周一举行抗议，反对学校土地缩减",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "members of the Joint Action Committee (JAC) of the university, comprising staff unions, students and alumni, staged a protest on Monday against the reduction of the institution’s land"
+    },
+    {
+     "fact": "抗议者指称土地缩减构成土地掠夺，并威胁学校未来扩建与学术总体规划",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The protesters alleged that the reduction amounted to land grabbing and threatened the future expansion and academic master plan of the institution"
+    },
+    {
+     "fact": "FCTA称部长Wike只是执行前任部长Muhammad Bello依据2016年联合委员会报告作出的批准",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the FCT Minister, Mr Nyesom Wike, only implemented an approval granted by his predecessor, Malam Muhammad Bello, based on a joint committee’s recommendation"
+    },
+    {
+     "fact": "学校土地由11,824.04公顷缩减至4,685公顷",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over the reduction of the institution’s land from 11,824.04 hectares to 4,685 hectares"
+    },
+    {
+     "fact": "FCTA指称校方管理层曾擅自向个人和企业组织分配、出售部分土地",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the university management had been allocating and selling parts of the land to individuals and corporate organisations, including 100 hectares allocated to the Economic and Financial Crimes Commission (EFCC) without recourse to the FCTA"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（尼日利亚通讯社NAN），缺乏独立交叉验证",
+    "抗议者关于土地掠夺的指控尚未获证实",
+    "FCTA关于校方管理层擅自分配、出售土地的指称尚未获证实",
+    "事件时间在不同来源间存在差异（time_difference）"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚阿布贾大学土地缩减引发抗议，FCTA称部长系执行前任批准",
+   "summary_zh": "尼日利亚阿布贾大学（UniAbuja）教职工工会、学生及校友组成的联合行动委员会周一举行抗议，反对该校土地从11,824.04公顷缩减至4,685公顷，并指称此举构成土地掠夺。联邦首都区管理局（FCTA）回应称抗议诉求不当，称部长Wike只是执行前任部长Muhammad Bello依据2016年联合委员会报告作出的批准。FCTA方面还指称校方管理层曾擅自向个人和企业组织分配、出售部分土地。该报道为单一来源，相关指控尚未获独立证实。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "联邦首都区",
+    "city": "阿布贾",
+    "site": "阿布贾大学（UniAbuja）",
+    "raw_text": "Abuja / University of Abuja (UniAbuja)"
+   },
+   "key_facts": [
+    {
+     "fact": "阿布贾大学联合行动委员会成员周一举行抗议，反对学校土地缩减",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "members of the Joint Action Committee (JAC) of the university, comprising staff unions, students and alumni, staged a protest on Monday against the reduction of the institution’s land"
+    },
+    {
+     "fact": "抗议者指称土地缩减构成土地掠夺，并威胁学校未来扩建与学术总体规划",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The protesters alleged that the reduction amounted to land grabbing and threatened the future expansion and academic master plan of the institution"
+    },
+    {
+     "fact": "FCTA称部长Wike只是执行前任部长Muhammad Bello依据2016年联合委员会报告作出的批准",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the FCT Minister, Mr Nyesom Wike, only implemented an approval granted by his predecessor, Malam Muhammad Bello, based on a joint committee’s recommendation"
+    },
+    {
+     "fact": "学校土地由11,824.04公顷缩减至4,685公顷",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over the reduction of the institution’s land from 11,824.04 hectares to 4,685 hectares"
+    },
+    {
+     "fact": "FCTA指称校方管理层曾擅自向个人和企业组织分配、出售部分土地",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the university management had been allocating and selling parts of the land to individuals and corporate organisations, including 100 hectares allocated to the Economic and Financial Crimes Commission (EFCC) without recourse to the FCTA"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（尼日利亚通讯社NAN），缺乏独立交叉验证",
+    "抗议者关于土地掠夺的指控尚未获证实",
+    "FCTA关于校方管理层擅自分配、出售土地的指称尚未获证实",
+    "事件时间在不同来源间存在差异（time_difference）"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_30840ee13f146382",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
