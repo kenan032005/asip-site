@@ -1,5 +1,14 @@
 # ASIP Operations Summary
 
+## asip-production-orchestrator 50709560844
+- status: completed | started: 2026-12-21T01:53:29Z | completed: 2026-12-21T02:40:40Z
+- sources: attempted=891 succeeded=169 failed=640
+- candidates_new: 7 | ai: attempted=0 ok=0 fail=0 held=0
+- safety: checked=0 corrected=0 held=0
+- reports: full=0 fallback=0 low_data=0 hold=0
+- build=not_executed deploy=not_executed
+- tokens: {}
+
 ## asip-production-orchestrator 50685853396
 - status: completed | started: 2026-12-20T22:10:49Z | completed: 2026-12-20T22:56:48Z
 - sources: attempted=891 succeeded=161 failed=685
@@ -80,12 +89,3 @@
 - reports: full=0 fallback=0 low_data=0 hold=0
 - build=not_executed deploy=not_executed
 - tokens: {"social_enrichment": {"calls": 4, "input_tokens": 10153, "output_tokens": 2328, "total_tokens": 12481}}
-
-## asip-production-orchestrator 50529797391
-- status: completed | started: 2026-12-19T19:35:47Z | completed: 2026-12-19T20:21:56Z
-- sources: attempted=891 succeeded=147 failed=711
-- candidates_new: 1 | ai: attempted=0 ok=0 fail=0 held=0
-- safety: checked=0 corrected=0 held=0
-- reports: full=0 fallback=0 low_data=0 hold=0
-- build=not_executed deploy=not_executed
-- tokens: {}
