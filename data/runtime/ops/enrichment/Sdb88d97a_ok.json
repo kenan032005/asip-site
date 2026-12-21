@@ -1,0 +1,127 @@
+{
+ "label": "Sdb88d97a",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "23efb52e912feb2fe8bced22d2b2cbed1e69a92ad9d758b384a29120e735437b",
+ "tokens": {
+  "input_tokens": 2582,
+  "output_tokens": 571,
+  "total_tokens": 3153
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克研究人员质疑蒙德拉内审判存在选择性起诉",
+   "summary_zh": "莫桑比克研究人员若昂·费若和埃德松·科尔特斯认为，针对韦南西奥·蒙德拉内的审判与2024年选举后抗议有关，反映出机构政治化。他们担心该审判可能导致这名政治人物被排除在未来的选举之外。报道称，蒙德拉内面临公开纵容犯罪、煽动集体不服从、公开煽动犯罪、煽动恐怖主义等指控。上述内容目前为单一来源报道。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克研究人员认为蒙德拉内审判反映机构政治化",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mozambican researchers João Feijó and Edson Cortez believe that the trial of Venâncio Mondlane, in connection with the 2024 post-election protests, reflects the politicisation of institutions."
+    },
+    {
+     "fact": "研究人员担心审判可能使蒙德拉内被排除在未来选举之外",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They fear that it could result in the politician being excluded from future elections."
+    },
+    {
+     "fact": "蒙德拉内面临公开纵容犯罪、煽动集体不服从、公开煽动犯罪、煽动恐怖主义等指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Venâncio Mondlane, whose trial is scheduled to begin on Tuesday, faces charges of publicly condoning crime, inciting collective disobedience, publicly instigating the commission of a crime, instigating terrorism and inciting terrorism."
+    },
+    {
+     "fact": "2024年选举后抗议持续五个月，冲突造成400多人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The charges relate to the five months of post-election demonstrations, which left more than 400 people dead in clashes with the police and saw businesses and public institutions destroyed and looted."
+    },
+    {
+     "fact": "研究人员称审判未纳入其他涉事方，可能加剧对机构的不信任",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "For João Feijó, the failure to include other participants in the proceedings contributes to growing distrust in institutions and diverts attention from the structural causes underlying the social unrest."
+    }
+   ],
+   "uncertainties": [
+    "研究人员关于选择性起诉和审判政治动机的判断属于其个人观点，尚未获独立证实",
+    "蒙德拉内是否会被定罪或拘留尚未确定",
+    "报道目前仅有一个来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克研究人员质疑蒙德拉内审判存在选择性起诉",
+   "summary_zh": "莫桑比克研究人员若昂·费若和埃德松·科尔特斯认为，针对韦南西奥·蒙德拉内的审判与2024年选举后抗议有关，反映出机构政治化。他们担心该审判可能导致这名政治人物被排除在未来的选举之外。报道称，蒙德拉内面临公开纵容犯罪、煽动集体不服从、公开煽动犯罪、煽动恐怖主义等指控。上述内容目前为单一来源报道。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克研究人员认为蒙德拉内审判反映机构政治化",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mozambican researchers João Feijó and Edson Cortez believe that the trial of Venâncio Mondlane, in connection with the 2024 post-election protests, reflects the politicisation of institutions."
+    },
+    {
+     "fact": "研究人员担心审判可能使蒙德拉内被排除在未来选举之外",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "They fear that it could result in the politician being excluded from future elections."
+    },
+    {
+     "fact": "蒙德拉内面临公开纵容犯罪、煽动集体不服从、公开煽动犯罪、煽动恐怖主义等指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Venâncio Mondlane, whose trial is scheduled to begin on Tuesday, faces charges of publicly condoning crime, inciting collective disobedience, publicly instigating the commission of a crime, instigating terrorism and inciting terrorism."
+    },
+    {
+     "fact": "2024年选举后抗议持续五个月，冲突造成400多人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The charges relate to the five months of post-election demonstrations, which left more than 400 people dead in clashes with the police and saw businesses and public institutions destroyed and looted."
+    },
+    {
+     "fact": "研究人员称审判未纳入其他涉事方，可能加剧对机构的不信任",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "For João Feijó, the failure to include other participants in the proceedings contributes to growing distrust in institutions and diverts attention from the structural causes underlying the social unrest."
+    }
+   ],
+   "uncertainties": [
+    "研究人员关于选择性起诉和审判政治动机的判断属于其个人观点，尚未获独立证实",
+    "蒙德拉内是否会被定罪或拘留尚未确定",
+    "报道目前仅有一个来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_799cae4edb88d97a",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
