@@ -1,0 +1,127 @@
+{
+ "label": "S65b528e7",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "f0c068cf8990ad94bee106ea1371b7ccb6c556ba7d2f8f48e0668c2206ea0ec5",
+ "tokens": {
+  "input_tokens": 2212,
+  "output_tokens": 632,
+  "total_tokens": 2844
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：第一区外围街区开展安全巡查行动",
+   "summary_zh": "恩贾梅纳第一区区长与公共安全总局局长在多个治安恶化街区开展巡查，国家与游牧卫队、宪兵及市政警察参与。行动旨在识别敏感区域并制定打击袭击、保护居民的策略。区长呼吁街区代表加强与安全部队协作，为即将设立的安全岗亭做准备。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "恩贾梅纳",
+    "city": "恩贾梅纳",
+    "site": "第一区外围街区（Masil Abkoma、Birbété、Adda Sakiné、Ambatewa）",
+    "raw_text": "quartiers périphériques du 1er arrondissement de N’Djamena : Masil Abkoma, Birbété, Adda Sakiné et Ambatewa"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳第一区区长与公共安全总局局长在多个外围街区开展巡查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le maire du 1er arrondissement de N’Djamena, Djamal Yaya Moussa, accompagné du Directeur général de la Sécurité publique, Hachim Haroun Deby, a effectué une descente d’inspection dans plusieurs quartiers périphériques"
+    },
+    {
+     "fact": "巡查针对治安恶化街区，旨在识别敏感区域并制定打击袭击的策略",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "confrontés à une recrudescence de l’insécurité ... L’objectif était d’identifier les zones sensibles et de définir des stratégies pour lutter contre les agressions et protéger les populations"
+    },
+    {
+     "fact": "行动有国家与游牧卫队、宪兵和市政警察参与",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Conduite en présence des éléments de la Garde nationale et nomade du Tchad (GNNT), de la Gendarmerie et de la Police municipale"
+    },
+    {
+     "fact": "巡查覆盖Masil Abkoma、Birbété、Adda Sakiné和Ambatewa四个街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette mission a sillonné Masil Abkoma, Birbété, Adda Sakiné et Ambatewa"
+    },
+    {
+     "fact": "区长呼吁街区代表加强协作，为即将设立的安全岗亭做准备",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "appelant les délégués de quartier à renforcer leur collaboration avec elles et à prendre les dispositions nécessaires pour faciliter l’installation prochaine de postes de sécurité"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "安全岗亭的具体设立时间尚未明确",
+    "正文为部分提取，可能存在信息不完整"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：第一区外围街区开展安全巡查行动",
+   "summary_zh": "恩贾梅纳第一区区长与公共安全总局局长在多个治安恶化街区开展巡查，国家与游牧卫队、宪兵及市政警察参与。行动旨在识别敏感区域并制定打击袭击、保护居民的策略。区长呼吁街区代表加强与安全部队协作，为即将设立的安全岗亭做准备。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "恩贾梅纳",
+    "city": "恩贾梅纳",
+    "site": "第一区外围街区（Masil Abkoma、Birbété、Adda Sakiné、Ambatewa）",
+    "raw_text": "quartiers périphériques du 1er arrondissement de N’Djamena : Masil Abkoma, Birbété, Adda Sakiné et Ambatewa"
+   },
+   "key_facts": [
+    {
+     "fact": "恩贾梅纳第一区区长与公共安全总局局长在多个外围街区开展巡查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le maire du 1er arrondissement de N’Djamena, Djamal Yaya Moussa, accompagné du Directeur général de la Sécurité publique, Hachim Haroun Deby, a effectué une descente d’inspection dans plusieurs quartiers périphériques"
+    },
+    {
+     "fact": "巡查针对治安恶化街区，旨在识别敏感区域并制定打击袭击的策略",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "confrontés à une recrudescence de l’insécurité ... L’objectif était d’identifier les zones sensibles et de définir des stratégies pour lutter contre les agressions et protéger les populations"
+    },
+    {
+     "fact": "行动有国家与游牧卫队、宪兵和市政警察参与",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Conduite en présence des éléments de la Garde nationale et nomade du Tchad (GNNT), de la Gendarmerie et de la Police municipale"
+    },
+    {
+     "fact": "巡查覆盖Masil Abkoma、Birbété、Adda Sakiné和Ambatewa四个街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cette mission a sillonné Masil Abkoma, Birbété, Adda Sakiné et Ambatewa"
+    },
+    {
+     "fact": "区长呼吁街区代表加强协作，为即将设立的安全岗亭做准备",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "appelant les délégués de quartier à renforcer leur collaboration avec elles et à prendre les dispositions nécessaires pour faciliter l’installation prochaine de postes de sécurité"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源，尚缺乏交叉验证",
+    "安全岗亭的具体设立时间尚未明确",
+    "正文为部分提取，可能存在信息不完整"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_8f4918ff65b528e7",
+ "disease_event_id": null,
+ "country_code": "TD"
+}

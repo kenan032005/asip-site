@@ -1,0 +1,129 @@
+{
+ "label": "S8c017d91",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "8f37c2ed45d8940d99b304d0df39126bebcf8d8917271e97774b036b82864d86",
+ "tokens": {
+  "input_tokens": 2624,
+  "output_tokens": 597,
+  "total_tokens": 3221
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：马哈马特·努尔·伊贝杜呼吁在提贝斯提开展对话与解除武装",
+   "summary_zh": "乍得人权捍卫者马哈马特·努尔·艾哈迈德·伊贝杜就提贝斯提省米斯基地区自卫委员会与国家之间的冲突发表看法，呼吁开展对话并逐步解除武装。他指称部分自卫委员会成员曾对同胞实施严重侵害，并怀疑最初军事行动与金矿、钻石资源控制有关。当地居民担忧矿产财富仅惠及少数人。",
+   "event_type": "armed_conflict",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "提贝斯提省",
+    "city": "米斯基",
+    "site": null,
+    "raw_text": "la province du Tibesti, plus précisément dans la localité de Miski"
+   },
+   "key_facts": [
+    {
+     "fact": "人权捍卫者伊贝杜呼吁在提贝斯提开展对话并逐步解除武装",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Mahamat Nour Ibedou appelle au dialogue et au désarmement au Tibesti"
+    },
+    {
+     "fact": "冲突发生在提贝斯提省米斯基地区，涉及自卫委员会与国家",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le conflit opposant les comités d'autodéfense à l'État dans la province du Tibesti, plus précisément dans la localité de Miski"
+    },
+    {
+     "fact": "伊贝杜指称部分自卫委员会成员对同胞实施严重侵害，包括类似酷刑的暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des travailleurs se rendant dans la zone seraient régulièrement la cible d'attaques, de violences et de sévices s'apparentant à de la torture"
+    },
+    {
+     "fact": "伊贝杜怀疑最初军事行动涉及国家资源被用于个人目的",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "soupçonnant l'utilisation des ressources étatiques à des fins personnelles"
+    },
+    {
+     "fact": "据伊贝杜称，金矿和钻石的发现改变了冲突性质，目标转向控制矿藏",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La découverte d'or et de diamant dans la région aurait, selon lui, transformé la nature du conflit, déplaçant l'objectif du rétablissement de l'ordre vers un contrôle des gisements miniers"
+    }
+   ],
+   "uncertainties": [
+    "关于自卫委员会成员实施侵害的指控尚未获独立证实",
+    "关于军事行动动机及资源被用于个人目的的怀疑尚未证实",
+    "金矿和钻石发现改变冲突性质的说法为受访者个人判断",
+    "目前仅有一个来源（Alwihda Info），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得：马哈马特·努尔·伊贝杜呼吁在提贝斯提开展对话与解除武装",
+   "summary_zh": "乍得人权捍卫者马哈马特·努尔·艾哈迈德·伊贝杜就提贝斯提省米斯基地区自卫委员会与国家之间的冲突发表看法，呼吁开展对话并逐步解除武装。他指称部分自卫委员会成员曾对同胞实施严重侵害，并怀疑最初军事行动与金矿、钻石资源控制有关。当地居民担忧矿产财富仅惠及少数人。",
+   "event_type": "armed_conflict",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": "提贝斯提省",
+    "city": "米斯基",
+    "site": null,
+    "raw_text": "la province du Tibesti, plus précisément dans la localité de Miski"
+   },
+   "key_facts": [
+    {
+     "fact": "人权捍卫者伊贝杜呼吁在提贝斯提开展对话并逐步解除武装",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Mahamat Nour Ibedou appelle au dialogue et au désarmement au Tibesti"
+    },
+    {
+     "fact": "冲突发生在提贝斯提省米斯基地区，涉及自卫委员会与国家",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le conflit opposant les comités d'autodéfense à l'État dans la province du Tibesti, plus précisément dans la localité de Miski"
+    },
+    {
+     "fact": "伊贝杜指称部分自卫委员会成员对同胞实施严重侵害，包括类似酷刑的暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des travailleurs se rendant dans la zone seraient régulièrement la cible d'attaques, de violences et de sévices s'apparentant à de la torture"
+    },
+    {
+     "fact": "伊贝杜怀疑最初军事行动涉及国家资源被用于个人目的",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "soupçonnant l'utilisation des ressources étatiques à des fins personnelles"
+    },
+    {
+     "fact": "据伊贝杜称，金矿和钻石的发现改变了冲突性质，目标转向控制矿藏",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La découverte d'or et de diamant dans la région aurait, selon lui, transformé la nature du conflit, déplaçant l'objectif du rétablissement de l'ordre vers un contrôle des gisements miniers"
+    }
+   ],
+   "uncertainties": [
+    "关于自卫委员会成员实施侵害的指控尚未获独立证实",
+    "关于军事行动动机及资源被用于个人目的的怀疑尚未证实",
+    "金矿和钻石发现改变冲突性质的说法为受访者个人判断",
+    "目前仅有一个来源（Alwihda Info），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_e77bd3028c017d91",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
