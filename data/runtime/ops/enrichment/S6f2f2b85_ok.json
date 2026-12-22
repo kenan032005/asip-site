@@ -1,0 +1,115 @@
+{
+ "label": "S6f2f2b85",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": null,
+ "cache_hit": false,
+ "ai_input_hash": "28ed2632e8a041c97e4ea9566918b778446374c65b34edae18e0f258362b4bdd",
+ "tokens": {
+  "input_tokens": 2084,
+  "output_tokens": 523,
+  "total_tokens": 2607
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚奥贡州理工学院学生就ASUP罢工向州长发出48小时最后通牒",
+   "summary_zh": "尼日利亚奥贡州理工学院学生协会（NAPS奥贡州联络委员会）再次向奥贡州政府发出48小时通知，要求州长Dapo Abiodun亲自介入持续进行的理工学院学术人员工会（ASUP）罢工。该协会称学业长期中断已令学生难以承受，呼吁和平解决争端并尽快复课。通知自11月16日中午12时起算，至11月18日中午12时到期。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "奥贡州",
+    "city": "阿贝奥库塔",
+    "site": "Moshood Abiola Polytechnic",
+    "raw_text": "Moshood Abiola Polytechnic, Abeokuta, Ogun State"
+   },
+   "key_facts": [
+    {
+     "fact": "奥贡州理工学院学生协会再次向州政府发出48小时通知，要求介入ASUP罢工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Association of Polytechnic Students, Ogun State Liaison Council, has renewed its 48-hour notice to the Ogun State Government, demanding urgent intervention in the ongoing industrial action by the Academic Staff Union of Polytechnics"
+    },
+    {
+     "fact": "学生协会呼吁州长Dapo Abiodun亲自介入争端并推动和平解决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "called on Governor Dapo Abiodun to personally intervene in the dispute and ensure a peaceful resolution that would facilitate the immediate resumption of academic activities"
+    },
+    {
+     "fact": "该呼吁于周一在阿贝奥库塔Moshood Abiola Polytechnic的新闻发布会上提出",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "made the appeal on Monday during a press conference at Moshood Abiola Polytechnic, Abeokuta"
+    },
+    {
+     "fact": "48小时通知自11月16日中午12时起至11月18日中午12时到期",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the association had renewed its 48-hour notice, which would commence at 12 noon on Monday, November 16, and expire at 12 noon on Wednesday, November 18, 2026"
+    }
+   ],
+   "uncertainties": [
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证",
+    "通知到期后学生协会是否采取进一步行动尚未明确"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚奥贡州理工学院学生就ASUP罢工向州长发出48小时最后通牒",
+   "summary_zh": "尼日利亚奥贡州理工学院学生协会（NAPS奥贡州联络委员会）再次向奥贡州政府发出48小时通知，要求州长Dapo Abiodun亲自介入持续进行的理工学院学术人员工会（ASUP）罢工。该协会称学业长期中断已令学生难以承受，呼吁和平解决争端并尽快复课。通知自11月16日中午12时起算，至11月18日中午12时到期。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "奥贡州",
+    "city": "阿贝奥库塔",
+    "site": "Moshood Abiola Polytechnic",
+    "raw_text": "Moshood Abiola Polytechnic, Abeokuta, Ogun State"
+   },
+   "key_facts": [
+    {
+     "fact": "奥贡州理工学院学生协会再次向州政府发出48小时通知，要求介入ASUP罢工",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The National Association of Polytechnic Students, Ogun State Liaison Council, has renewed its 48-hour notice to the Ogun State Government, demanding urgent intervention in the ongoing industrial action by the Academic Staff Union of Polytechnics"
+    },
+    {
+     "fact": "学生协会呼吁州长Dapo Abiodun亲自介入争端并推动和平解决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "called on Governor Dapo Abiodun to personally intervene in the dispute and ensure a peaceful resolution that would facilitate the immediate resumption of academic activities"
+    },
+    {
+     "fact": "该呼吁于周一在阿贝奥库塔Moshood Abiola Polytechnic的新闻发布会上提出",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "made the appeal on Monday during a press conference at Moshood Abiola Polytechnic, Abeokuta"
+    },
+    {
+     "fact": "48小时通知自11月16日中午12时起至11月18日中午12时到期",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the association had renewed its 48-hour notice, which would commence at 12 noon on Monday, November 16, and expire at 12 noon on Wednesday, November 18, 2026"
+    }
+   ],
+   "uncertainties": [
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证",
+    "通知到期后学生协会是否采取进一步行动尚未明确"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_c81b96dd6f2f2b85",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
