@@ -1,0 +1,128 @@
+{
+ "label": "Sbbfb6e08",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "fb9af9ba2503d02bae159e60eaa1b1c199dd955ad9e876b324d04275292b8d7f",
+ "tokens": {
+  "input_tokens": 2314,
+  "output_tokens": 598,
+  "total_tokens": 2912
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"示威及考试受阻情况主要依据Radio Tamazuj单一来源报道，尚缺乏交叉验证\", \"文章为评论性内容，责任归属为作者观点而非已证实结论\", \"考试能否如期举行及学生最终是否获准参加考试尚未确认\"]",
+    "after": "[\"示威及考试受阻情况主要依据Radio Tamazuj单一来源报道，尚缺乏交叉验证\", \"文章为评论性内容，责任归属为作者观点而非已证实结论\", \"考试能否如期举行及学生最终是否获准参加考试尚未确认\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "评论：阿科博学生被排除在考试之外，谁应承担责任？",
+   "summary_zh": "据Radio Tamazuj报道，南苏丹琼莱州阿科博县小学生于2026年11月14日举行和平示威，抗议其参加小学毕业考试（CPE）的不确定性。阿科博教育当局警告称，由于通行与协调安排尚未敲定，数百名考生可能错过考试。报道还称，团结州帕尼贾尔县学生也因考试准入问题举行抗议，涉及599名注册考生。文章为评论性内容，认为国家政府、琼莱州政府与SPLM-IO当局应共同承担责任。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博县",
+    "site": null,
+    "raw_text": "Akobo County in Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "阿科博县小学生于2026年11月14日举行和平示威，抗议参加小学毕业考试的不确定性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The peaceful demonstration staged by primary school students in Akobo County in Jonglei State on 14 November 2026 over uncertainty surrounding their participation in the Certificate of Primary Education examinations has sparked public debate."
+    },
+    {
+     "fact": "阿科博教育当局警告称，由于通行与协调安排尚未敲定，数百名考生可能错过考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Akobo Education Authority warned that hundreds of candidates could miss the examinations because the necessary access and coordination arrangements had not been finalized."
+    },
+    {
+     "fact": "据Radio Tamazuj报道，团结州帕尼贾尔县学生也因考试准入问题举行抗议，该县有599名注册考生",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Radio Tamazuj reported on 15 November 2026 that students in Panyijiar County, Unity State, had also protested over uncertainty surrounding access to national examinations. The report cited 599 registered candidates in the county: 393 Primary Eight pupils and 206 Senior Four students."
+    },
+    {
+     "fact": "文章认为国家政府、琼莱州政府与SPLM-IO当局应共同承担责任",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In my view, responsibility should be shared by all the relevant authorities, although the precise causes of the failure must be established through a transparent examination of the decisions and communications made by each party."
+    }
+   ],
+   "uncertainties": [
+    "示威及考试受阻情况主要依据Radio Tamazuj单一来源报道，尚缺乏交叉验证",
+    "文章为评论性内容，责任归属为作者观点而非已证实结论",
+    "考试能否如期举行及学生最终是否获准参加考试尚未确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "评论：阿科博学生被排除在考试之外，谁应承担责任？",
+   "summary_zh": "据Radio Tamazuj报道，南苏丹琼莱州阿科博县小学生于2026年11月14日举行和平示威，抗议其参加小学毕业考试（CPE）的不确定性。阿科博教育当局警告称，由于通行与协调安排尚未敲定，数百名考生可能错过考试。报道还称，团结州帕尼贾尔县学生也因考试准入问题举行抗议，涉及599名注册考生。文章为评论性内容，认为国家政府、琼莱州政府与SPLM-IO当局应共同承担责任。",
+   "event_type": "civil_unrest",
+   "country_iso3": "SSD",
+   "location": {
+    "country_iso3": "SSD",
+    "admin1": "琼莱州",
+    "city": "阿科博县",
+    "site": null,
+    "raw_text": "Akobo County in Jonglei State"
+   },
+   "key_facts": [
+    {
+     "fact": "阿科博县小学生于2026年11月14日举行和平示威，抗议参加小学毕业考试的不确定性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The peaceful demonstration staged by primary school students in Akobo County in Jonglei State on 14 November 2026 over uncertainty surrounding their participation in the Certificate of Primary Education examinations has sparked public debate."
+    },
+    {
+     "fact": "阿科博教育当局警告称，由于通行与协调安排尚未敲定，数百名考生可能错过考试",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Akobo Education Authority warned that hundreds of candidates could miss the examinations because the necessary access and coordination arrangements had not been finalized."
+    },
+    {
+     "fact": "据Radio Tamazuj报道，团结州帕尼贾尔县学生也因考试准入问题举行抗议，该县有599名注册考生",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Radio Tamazuj reported on 15 November 2026 that students in Panyijiar County, Unity State, had also protested over uncertainty surrounding access to national examinations. The report cited 599 registered candidates in the county: 393 Primary Eight pupils and 206 Senior Four students."
+    },
+    {
+     "fact": "文章认为国家政府、琼莱州政府与SPLM-IO当局应共同承担责任",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "In my view, responsibility should be shared by all the relevant authorities, although the precise causes of the failure must be established through a transparent examination of the decisions and communications made by each party."
+    }
+   ],
+   "uncertainties": [
+    "示威及考试受阻情况主要依据Radio Tamazuj单一来源报道，尚缺乏交叉验证",
+    "文章为评论性内容，责任归属为作者观点而非已证实结论",
+    "考试能否如期举行及学生最终是否获准参加考试尚未确认",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_9a07593abbfb6e08",
+ "disease_event_id": null,
+ "country_code": "SS"
+}
