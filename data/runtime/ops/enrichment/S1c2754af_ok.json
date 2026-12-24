@@ -1,0 +1,138 @@
+{
+ "label": "S1c2754af",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "952d83c373d9a17b8612ef8f476e78ced99d5bac36037cfee722c9c0bc042d62",
+ "tokens": {
+  "input_tokens": 2556,
+  "output_tokens": 592,
+  "total_tokens": 3148
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"检方指控内容为指控方主张，尚未经法院裁决\", \"抗议死亡与拘留数字来自Decide平台此前公布数据，未经独立核实\", \"审判结果及量刑尚不确定\"]",
+    "after": "[\"检方指控内容为指控方主张，尚未经法院裁决\", \"抗议死亡与拘留数字来自Decide平台此前公布数据，未经独立核实\", \"审判结果及量刑尚不确定\", \"据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克警方在蒙德拉内审判开始前呼吁保持冷静",
+   "summary_zh": "莫桑比克警方周一呼吁公众在最高法院审理韦南西奥·蒙德拉内案期间保持冷静，尊重公共秩序和抗议权的法律界限。蒙德拉内被控包括恐怖主义在内的五项罪名，与2024年10月大选后的示威活动有关。检方指控其利用社交媒体煽动暴力和社会动荡。审判定于11月17日在马普托最高法院刑事庭开始，可能判处20年以上监禁。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院刑事庭",
+    "raw_text": "Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克警方呼吁公众在蒙德拉内审判期间保持冷静并尊重公共秩序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Mozambican police on Monday called on the public to follow the trial of Venâncio Mondlane, which begins Tuesday at the Supreme Court in Maputo, and to remain “calm”, urging respect for public order and the legal limits on the right to protest."
+    },
+    {
+     "fact": "蒙德拉内被控包括恐怖主义在内的五项罪名，与2024年10月大选后的示威有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mondlane is the defendant, charged with five offences, including terrorism, in connection with the demonstrations that followed the October 2024 general elections."
+    },
+    {
+     "fact": "检方指控蒙德拉内利用社交媒体传播激进思想并煽动暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "According to the prosecution, the politician used social media “to facilitate the dissemination of his radical ideas, which he called a revolution”."
+    },
+    {
+     "fact": "审判定于11月17日在马普托最高法院刑事庭开始，可能判处20年以上监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The trial, which could result in a prison sentence of more than 20 years, is due to begin on 17 November at the Criminal Section of the Supreme Court, in Maputo"
+    },
+    {
+     "fact": "据此前公布数据，五个月抗议期间共有7200人被拘留、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A total of 7,200 people were detained during the five months of protests, which left 411 people dead, according to previously published figures from the Decide platform."
+    }
+   ],
+   "uncertainties": [
+    "检方指控内容为指控方主张，尚未经法院裁决",
+    "抗议死亡与拘留数字来自Decide平台此前公布数据，未经独立核实",
+    "审判结果及量刑尚不确定"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克警方在蒙德拉内审判开始前呼吁保持冷静",
+   "summary_zh": "莫桑比克警方周一呼吁公众在最高法院审理韦南西奥·蒙德拉内案期间保持冷静，尊重公共秩序和抗议权的法律界限。蒙德拉内被控包括恐怖主义在内的五项罪名，与2024年10月大选后的示威活动有关。检方指控其利用社交媒体煽动暴力和社会动荡。审判定于11月17日在马普托最高法院刑事庭开始，可能判处20年以上监禁。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院刑事庭",
+    "raw_text": "Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "莫桑比克警方呼吁公众在蒙德拉内审判期间保持冷静并尊重公共秩序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Mozambican police on Monday called on the public to follow the trial of Venâncio Mondlane, which begins Tuesday at the Supreme Court in Maputo, and to remain “calm”, urging respect for public order and the legal limits on the right to protest."
+    },
+    {
+     "fact": "蒙德拉内被控包括恐怖主义在内的五项罪名，与2024年10月大选后的示威有关",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Mondlane is the defendant, charged with five offences, including terrorism, in connection with the demonstrations that followed the October 2024 general elections."
+    },
+    {
+     "fact": "检方指控蒙德拉内利用社交媒体传播激进思想并煽动暴力",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "According to the prosecution, the politician used social media “to facilitate the dissemination of his radical ideas, which he called a revolution”."
+    },
+    {
+     "fact": "审判定于11月17日在马普托最高法院刑事庭开始，可能判处20年以上监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The trial, which could result in a prison sentence of more than 20 years, is due to begin on 17 November at the Criminal Section of the Supreme Court, in Maputo"
+    },
+    {
+     "fact": "据此前公布数据，五个月抗议期间共有7200人被拘留、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A total of 7,200 people were detained during the five months of protests, which left 411 people dead, according to previously published figures from the Decide platform."
+    }
+   ],
+   "uncertainties": [
+    "检方指控内容为指控方主张，尚未经法院裁决",
+    "抗议死亡与拘留数字来自Decide平台此前公布数据，未经独立核实",
+    "审判结果及量刑尚不确定",
+    "据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_240f8d011c2754af",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
