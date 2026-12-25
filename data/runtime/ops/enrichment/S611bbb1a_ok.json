@@ -1,0 +1,117 @@
+{
+ "label": "S611bbb1a",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "60583ab7722db619f901f857b2a9755ca28bc58e04f9720bc9a9f2a0286ee388",
+ "tokens": {
+  "input_tokens": 2119,
+  "output_tokens": 462,
+  "total_tokens": 2581
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚国家石油公司调查拉各斯加油站火灾",
+   "summary_zh": "尼日利亚国家石油公司（NNPC Limited）已就拉各斯州阿利莫绍地方政府区埃科罗-阿贾萨路一处关联加油站发生的火灾展开调查。该公司称火灾已于11月16日（周一）被应急人员控制，未报告人员死亡或受伤。火灾波及加油站旁圣劳伦斯高等学校的七间教室、两辆车辆和三台加油泵。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "拉各斯州",
+    "city": "拉各斯",
+    "site": "埃科罗-阿贾萨路一处关联加油站",
+    "raw_text": "Ekoro-Ajasa Road in the Alimosho Local Government Area of Lagos State"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚国家石油公司已就拉各斯一处关联加油站火灾展开调查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Nigerian National Petroleum Company Limited has commenced an investigation into a fire outbreak at an affiliated filling station along Ekoro-Ajasa Road in the Alimosho Local Government Area of Lagos State."
+    },
+    {
+     "fact": "火灾发生于2026年11月16日周一，已被应急人员控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the fire, which occurred on Monday, November 16, 2026, had been brought under control by emergency responders"
+    },
+    {
+     "fact": "未报告人员死亡或受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "no deaths or injuries had been reported"
+    },
+    {
+     "fact": "火灾波及加油站旁学校的七间教室、两辆车辆和三台加油泵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The incident affected seven classrooms at St Lawrence Greater Height School, located beside the filling station, as well as two vehicles and three fuel dispensing pumps."
+    }
+   ],
+   "uncertainties": [
+    "事件目前为单一来源报道，尚缺乏交叉验证",
+    "火灾原因尚未公布",
+    "不同来源在时间上存在差异（conflict_flags: time_difference）"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚国家石油公司调查拉各斯加油站火灾",
+   "summary_zh": "尼日利亚国家石油公司（NNPC Limited）已就拉各斯州阿利莫绍地方政府区埃科罗-阿贾萨路一处关联加油站发生的火灾展开调查。该公司称火灾已于11月16日（周一）被应急人员控制，未报告人员死亡或受伤。火灾波及加油站旁圣劳伦斯高等学校的七间教室、两辆车辆和三台加油泵。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "拉各斯州",
+    "city": "拉各斯",
+    "site": "埃科罗-阿贾萨路一处关联加油站",
+    "raw_text": "Ekoro-Ajasa Road in the Alimosho Local Government Area of Lagos State"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚国家石油公司已就拉各斯一处关联加油站火灾展开调查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Nigerian National Petroleum Company Limited has commenced an investigation into a fire outbreak at an affiliated filling station along Ekoro-Ajasa Road in the Alimosho Local Government Area of Lagos State."
+    },
+    {
+     "fact": "火灾发生于2026年11月16日周一，已被应急人员控制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the fire, which occurred on Monday, November 16, 2026, had been brought under control by emergency responders"
+    },
+    {
+     "fact": "未报告人员死亡或受伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "no deaths or injuries had been reported"
+    },
+    {
+     "fact": "火灾波及加油站旁学校的七间教室、两辆车辆和三台加油泵",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The incident affected seven classrooms at St Lawrence Greater Height School, located beside the filling station, as well as two vehicles and three fuel dispensing pumps."
+    }
+   ],
+   "uncertainties": [
+    "事件目前为单一来源报道，尚缺乏交叉验证",
+    "火灾原因尚未公布",
+    "不同来源在时间上存在差异（conflict_flags: time_difference）"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_c53e72f8611bbb1a",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
