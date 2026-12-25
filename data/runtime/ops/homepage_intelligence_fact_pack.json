@@ -1,17 +1,17 @@
 {
  "schema": "homepage-intelligence-fact-pack-v1",
- "generated_at": "2026-12-25T07:17:52+08:00",
+ "generated_at": "2026-12-25T11:38:08+08:00",
  "windows": {
   "primary_hours": 24,
   "context_days": 7
  },
  "counts": {
   "signals_24h": 21,
-  "signals_7d": 243,
-  "verified_events_24h": 28,
-  "verified_events_7d": 253,
+  "signals_7d": 249,
+  "verified_events_24h": 26,
+  "verified_events_7d": 257,
   "multi_source_verified_events_7d": 4,
-  "countries_with_activity_24h": 8,
+  "countries_with_activity_24h": 10,
   "total_countries_monitored": 22
  },
  "countries_24h": [
@@ -21,6 +21,8 @@
   "尼日利亚",
   "尼日尔",
   "布基纳法索",
+  "突尼斯",
+  "索马里",
   "莫桑比克",
   "贝宁"
  ],
@@ -35,6 +37,8 @@
   "尼日尔",
   "布基纳法索",
   "科特迪瓦",
+  "突尼斯",
+  "索马里",
   "肯尼亚",
   "苏丹",
   "莫桑比克",
@@ -47,7 +51,7 @@
  "country_distribution_7d": [
   {
    "value": "尼日利亚",
-   "count": 101
+   "count": 103
   },
   {
    "value": "乍得",
@@ -55,7 +59,7 @@
   },
   {
    "value": "贝宁",
-   "count": 30
+   "count": 31
   },
   {
    "value": "莫桑比克",
@@ -67,11 +71,11 @@
   },
   {
    "value": "尼日尔",
-   "count": 13
+   "count": 14
   },
   {
    "value": "刚果（金）",
-   "count": 7
+   "count": 8
   },
   {
    "value": "埃塞俄比亚",
@@ -97,33 +101,37 @@
  "category_distribution_24h": [
   {
    "value": "其他安全",
-   "count": 14
+   "count": 15
   },
   {
    "value": "民众骚乱",
-   "count": 3
-  },
-  {
-   "value": "严重犯罪",
    "count": 2
   },
   {
-   "value": "武装冲突",
+   "value": "自然灾害",
    "count": 1
   },
   {
-   "value": "抗议示威",
+   "value": "恐怖袭击",
+   "count": 1
+  },
+  {
+   "value": "election_security",
+   "count": 1
+  },
+  {
+   "value": "严重犯罪",
    "count": 1
   }
  ],
  "source_tier_distribution_7d": [
   {
    "value": "C",
-   "count": 427
+   "count": 435
   },
   {
    "value": "A",
-   "count": 65
+   "count": 67
   },
   {
    "value": "B",
@@ -223,6 +231,111 @@
   }
  ],
  "top_signals": [
+  {
+   "fact_id": "news:2e59ebc2ca53f23a",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Suspected herders kill two vigilantes in Benue",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 06:09",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:18fc91d76f24cf7d",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "刚果（金）",
+   "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
+   "category": "natural_disaster",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-25 05:48",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:0e795b83b0385090",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Female passenger died in Osun road crash, not shooting — Army",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 05:26",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:5ff8d175be58f2cb",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "贝宁",
+   "title": "Bénin : 24 mois de prison pour avoir annoncé la mort de Patrice Talon sur TikTok",
+   "category": "terrorist_attack",
+   "source": "La Nouvelle Tribune",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 04:20",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:8aa94a50c805e561",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "布基纳法索",
+   "title": "Burkina Faso: des dizaines de civils tués dans des villages du sud-est du pays",
+   "category": "other_security",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-25 04:14",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:e3f964bf98dfd01f",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "2027: No election ​‌⁠⁠​‍‍⁠⁠⁠​‍‍‌⁠‍​⁠‌​worth Nigerian lives, AANI warns politicians",
+   "category": "election_security",
+   "source": "News Agency of Nigeria",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 03:09",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  {
+   "fact_id": "news:53ec3fcda3c470d4",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日尔",
+   "title": "2e journée du Sabre national Kokowa Zinder 2026 : deux anciens champions, Abba Ibrahim et Noura Hassane éliminés",
+   "category": "other_security",
+   "source": "Le Sahel",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 02:27",
+   "importance": "low",
+   "why_it_matters": ""
+  },
   {
    "fact_id": "news:49e05d0a76d1cc91",
    "level": "news_signal",
@@ -477,111 +590,6 @@
    "time": "2026-12-24 09:48",
    "importance": "low",
    "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:d1a5dd7be47a8bc2",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "尼日利亚",
-   "title": "Campaign attacks: NDC plans January protest at police, INEC hqtrs",
-   "category": "protest",
-   "source": "Punch",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-24 09:46",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:c9613556000ab141",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "尼日利亚",
-   "title": "PDP claims rising political violence in Kwara",
-   "category": "civil_unrest",
-   "source": "Punch",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-24 08:29",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:4089eb9c970a2353",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "尼日利亚",
-   "title": "Police arrest dismissed soldier over robbery, car snatching in Lagos",
-   "category": "serious_crime",
-   "source": "Punch",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-24 08:04",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:6d483a56ee1f2303",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "刚果（金）",
-   "title": "RDC: le gouvernement et la CNDH réagissent aux accusations d'enlèvements, détentions arbitraires et tortures",
-   "category": "other_security",
-   "source": "RFI Afrique",
-   "source_tier": "A",
-   "source_role": "major_media",
-   "time": "2026-12-24 07:50",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:d0ddcc03afe258e0",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "贝宁",
-   "title": "Guerre en Ukraine : l’OTAN s'inquiète davantage de la guerre cognitive que des attaques militaires",
-   "category": "other_security",
-   "source": "La Nouvelle Tribune",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-24 06:27",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:6df06e786c9048bf",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "乍得",
-   "title": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
-   "category": "public_health",
-   "source": "France24 Afrique (Chad)",
-   "source_tier": "C",
-   "source_role": "major_media",
-   "time": "2026-12-24 05:44",
-   "importance": "low",
-   "why_it_matters": ""
-  },
-  {
-   "fact_id": "news:c3d29b8152a316ac",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "尼日尔",
-   "title": "47ème Sabre National Kokowa Zinder 2026 : 20 Lutteurs sortent vainqueurs des combats de ce Mercredi Soir",
-   "category": "armed_conflict",
-   "source": "ANP(尼日尔官方通讯社)",
-   "source_tier": "C",
-   "source_role": "local_signal",
-   "time": "2026-12-24 05:18",
-   "importance": "low",
-   "why_it_matters": ""
   }
  ],
  "health": [
@@ -662,8 +670,113 @@
   "status": "deterministic",
   "based_on": "过去24小时/7日公开信息（确定性汇总）"
  },
- "fact_count": 496,
+ "fact_count": 506,
  "facts": {
+  "news:2e59ebc2ca53f23a": {
+   "fact_id": "news:2e59ebc2ca53f23a",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Suspected herders kill two vigilantes in Benue",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 06:09",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:18fc91d76f24cf7d": {
+   "fact_id": "news:18fc91d76f24cf7d",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "刚果（金）",
+   "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
+   "category": "natural_disaster",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-25 05:48",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:0e795b83b0385090": {
+   "fact_id": "news:0e795b83b0385090",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Female passenger died in Osun road crash, not shooting — Army",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 05:26",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:5ff8d175be58f2cb": {
+   "fact_id": "news:5ff8d175be58f2cb",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "贝宁",
+   "title": "Bénin : 24 mois de prison pour avoir annoncé la mort de Patrice Talon sur TikTok",
+   "category": "terrorist_attack",
+   "source": "La Nouvelle Tribune",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 04:20",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:8aa94a50c805e561": {
+   "fact_id": "news:8aa94a50c805e561",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "布基纳法索",
+   "title": "Burkina Faso: des dizaines de civils tués dans des villages du sud-est du pays",
+   "category": "other_security",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-25 04:14",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:e3f964bf98dfd01f": {
+   "fact_id": "news:e3f964bf98dfd01f",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "2027: No election ​‌⁠⁠​‍‍⁠⁠⁠​‍‍‌⁠‍​⁠‌​worth Nigerian lives, AANI warns politicians",
+   "category": "election_security",
+   "source": "News Agency of Nigeria",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 03:09",
+   "importance": "low",
+   "why_it_matters": ""
+  },
+  "news:53ec3fcda3c470d4": {
+   "fact_id": "news:53ec3fcda3c470d4",
+   "level": "news_signal",
+   "evidence_tier": "news_signal",
+   "source_count": 1,
+   "country": "尼日尔",
+   "title": "2e journée du Sabre national Kokowa Zinder 2026 : deux anciens champions, Abba Ibrahim et Noura Hassane éliminés",
+   "category": "other_security",
+   "source": "Le Sahel",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 02:27",
+   "importance": "low",
+   "why_it_matters": ""
+  },
   "news:49e05d0a76d1cc91": {
    "fact_id": "news:49e05d0a76d1cc91",
    "level": "news_signal",
@@ -4294,21 +4407,6 @@
    "importance": "low",
    "why_it_matters": ""
   },
-  "news:2f20d14698bd7cfc": {
-   "fact_id": "news:2f20d14698bd7cfc",
-   "level": "news_signal",
-   "evidence_tier": "news_signal",
-   "source_count": 1,
-   "country": "尼日利亚",
-   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-   "category": "communal_conflict",
-   "source": "BBC News (Africa)",
-   "source_tier": "A",
-   "source_role": "major_media",
-   "time": "2026-12-18 08:17",
-   "importance": "low",
-   "why_it_matters": ""
-  },
   "EVT_1379c59263f34b8c": {
    "fact_id": "EVT_1379c59263f34b8c",
    "level": "verified_event",
@@ -7729,21 +7827,6 @@
    "importance": "high",
    "severity": "medium"
   },
-  "EVT_4e9b37c2084d3a06": {
-   "fact_id": "EVT_4e9b37c2084d3a06",
-   "level": "verified_event",
-   "evidence_tier": "single_source_published",
-   "source_count": 1,
-   "country": "尼日利亚",
-   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-   "category": "communal_conflict",
-   "source": "BBC News (Africa)",
-   "source_tier": "A",
-   "source_role": "major_media",
-   "time": "2026-12-18 00:17",
-   "importance": "high",
-   "severity": "medium"
-  },
   "EVT_f8bb19c607f1b2f1": {
    "fact_id": "EVT_f8bb19c607f1b2f1",
    "level": "verified_event",
@@ -8101,6 +8184,81 @@
    "source_tier": "C",
    "source_role": "major_media",
    "time": "2026-12-24 21:26",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_472813c610a8f153": {
+   "fact_id": "EVT_472813c610a8f153",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "Kukah faults leaders as 123m Nigerians live in extreme poverty",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 02:32",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_16fbfeccf3c1f2c9": {
+   "fact_id": "EVT_16fbfeccf3c1f2c9",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "FG distributes food to over 47,000 Plateau victims",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 00:21",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_fd565336a92f7bfa": {
+   "fact_id": "EVT_fd565336a92f7bfa",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "尼日利亚",
+   "title": "HYPPADEC gifts Kebbi traders N100m",
+   "category": "other_security",
+   "source": "Punch",
+   "source_tier": "C",
+   "source_role": "major_media",
+   "time": "2026-12-25 00:11",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_fe1bb8c9c82e7104": {
+   "fact_id": "EVT_fe1bb8c9c82e7104",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "索马里",
+   "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+   "category": "political_crisis",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-24 22:48",
+   "importance": "high",
+   "severity": "medium"
+  },
+  "EVT_78d384e056874b68": {
+   "fact_id": "EVT_78d384e056874b68",
+   "level": "verified_event",
+   "evidence_tier": "single_source_published",
+   "source_count": 1,
+   "country": "突尼斯",
+   "title": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi",
+   "category": "strike",
+   "source": "RFI Afrique",
+   "source_tier": "A",
+   "source_role": "major_media",
+   "time": "2026-12-24 23:00",
    "importance": "high",
    "severity": "medium"
   }

@@ -1,0 +1,115 @@
+{
+ "label": "Scd721c2f",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "7a465cf677d2ea1acdbc207a231076ff6dcea9f9a3cb626de195500f654a055d",
+ "tokens": {
+  "input_tokens": 2650,
+  "output_tokens": 505,
+  "total_tokens": 3155
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "马里：克莱芒·登贝莱被认定无罪却已入狱三年",
+   "summary_zh": "马里反腐败活动人士克莱芒·登贝莱因被指在社交媒体流传的录音中威胁过渡总统阿西米·戈伊塔而被捕，至今已入狱三年。技术鉴定已将其排除嫌疑，法官多次下令释放，但反网络犯罪部门检察官反对，最高法院也于8月驳回释放申请。联合国马里人权问题独立专家爱德华多·冈萨雷斯称其无辜，并指其遭受任意和不公正拘留。",
+   "event_type": "other_security",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": "巴马科",
+    "site": "巴马科中央监狱",
+    "raw_text": "La Maison centrale d'arrêt de Bamako, au Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "克莱芒·登贝莱因被指威胁过渡总统戈伊塔而被捕，已入狱三年",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Accusé d'avoir menacé de mort le président de Transition, le général Assimi Goïta, dans un enregistrement ayant circulé sur les réseaux sociaux"
+    },
+    {
+     "fact": "技术鉴定已将其排除嫌疑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le militant anticorruption a rapidement été mis en cause par une expertise technique"
+    },
+    {
+     "fact": "法官多次下令释放，但检察官反对，最高法院8月驳回释放申请",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un juge a même ordonné sa libération à plusieurs reprises, mais le procureur du très redouté pôle anticybercriminalité s'y est opposé, et la Cour suprême a elle-même rejeté la demande de libération en août"
+    },
+    {
+     "fact": "联合国独立专家称登贝莱无辜并遭受任意拘留",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Clément Dembélé est innocent et Clément Dembélé a des droits, consacrés par la Constitution malienne et par le droit international"
+    }
+   ],
+   "uncertainties": [
+    "目前仅单一来源（RFI Afrique）报道，尚缺乏交叉验证",
+    "关于登贝莱被指威胁总统的指控已被技术鉴定排除，但司法程序仍未终结"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "马里：克莱芒·登贝莱被认定无罪却已入狱三年",
+   "summary_zh": "马里反腐败活动人士克莱芒·登贝莱因被指在社交媒体流传的录音中威胁过渡总统阿西米·戈伊塔而被捕，至今已入狱三年。技术鉴定已将其排除嫌疑，法官多次下令释放，但反网络犯罪部门检察官反对，最高法院也于8月驳回释放申请。联合国马里人权问题独立专家爱德华多·冈萨雷斯称其无辜，并指其遭受任意和不公正拘留。",
+   "event_type": "other_security",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": "巴马科",
+    "site": "巴马科中央监狱",
+    "raw_text": "La Maison centrale d'arrêt de Bamako, au Mali"
+   },
+   "key_facts": [
+    {
+     "fact": "克莱芒·登贝莱因被指威胁过渡总统戈伊塔而被捕，已入狱三年",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Accusé d'avoir menacé de mort le président de Transition, le général Assimi Goïta, dans un enregistrement ayant circulé sur les réseaux sociaux"
+    },
+    {
+     "fact": "技术鉴定已将其排除嫌疑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le militant anticorruption a rapidement été mis en cause par une expertise technique"
+    },
+    {
+     "fact": "法官多次下令释放，但检察官反对，最高法院8月驳回释放申请",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Un juge a même ordonné sa libération à plusieurs reprises, mais le procureur du très redouté pôle anticybercriminalité s'y est opposé, et la Cour suprême a elle-même rejeté la demande de libération en août"
+    },
+    {
+     "fact": "联合国独立专家称登贝莱无辜并遭受任意拘留",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Clément Dembélé est innocent et Clément Dembélé a des droits, consacrés par la Constitution malienne et par le droit international"
+    }
+   ],
+   "uncertainties": [
+    "目前仅单一来源（RFI Afrique）报道，尚缺乏交叉验证",
+    "关于登贝莱被指威胁总统的指控已被技术鉴定排除，但司法程序仍未终结"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_13a104e7cd721c2f",
+ "disease_event_id": null,
+ "country_code": "ML"
+}

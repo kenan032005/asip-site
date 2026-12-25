@@ -1,0 +1,149 @@
+{
+ "label": "S95b307e4",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "7b1f74931c26455f19aef6505bb6dbb5606d8de12778258cb77f456840352a0f",
+ "tokens": {
+  "input_tokens": 2849,
+  "output_tokens": 887,
+  "total_tokens": 3736
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "以色列：警方审查投票日争议性逮捕事件",
+   "summary_zh": "据贝宁网络电视台报道，以色列警察总长丹尼尔·莱维已下令对10月27日立法选举投票日逮捕阿拉伯政党拉姆党活动人士一事进行内部审查。此前有报道称，总理内塔尼亚胡办公室幕僚长伊多·诺登在投票前向警方通报了疑似买票线索。总理办公室否认操纵，称仅转达了违法嫌疑信息；三名被捕者已获释且未被起诉。相关调查仍在进行，部分指控尚未证实。",
+   "event_type": "political_instability",
+   "country_iso3": "ISR",
+   "location": {
+    "country_iso3": "ISR",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Israël, sud d'Israël, Beersheba"
+   },
+   "key_facts": [
+    {
+     "fact": "以色列警察总长丹尼尔·莱维下令对10月27日立法选举投票日的逮捕行动进行内部审查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le commissaire général israélien Daniel Levy a ordonné lundi 16 novembre 2026 un examen interne des arrestations effectuées le jour des élections législatives du 27 octobre"
+    },
+    {
+     "fact": "审查涉及投票站开放前被逮捕的阿拉伯政党拉姆党活动人士",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La décision concerne des militants du parti arabe Ra’am interpellés avant l’ouverture des bureaux de vote."
+    },
+    {
+     "fact": "据电视调查节目报道，内塔尼亚胡幕僚长诺登在投票前向警方通报了涉及拉姆党活动人士的疑似买票线索",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon l’enquête de l’émission Uvda, diffusée dimanche par Channel 12, Ido Norden, chef de cabinet de Netanyahou, aurait alerté la police la veille du scrutin sur un possible achat de voix impliquant des militants de Ra’am."
+    },
+    {
+     "fact": "三名男子于10月27日黎明在以色列南部被捕，后均获释且未被起诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois hommes ont été arrêtés à l’aube du 27 octobre dans le sud d’Israël. ... Les trois hommes ont depuis été remis en liberté sans inculpation ni restriction."
+    },
+    {
+     "fact": "总理办公室否认操纵，承认诺登向警方传递信息但称仅报告违法嫌疑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le bureau du Premier ministre conteste toute manipulation. Il reconnaît que Norden a transmis une information à la police, mais affirme qu’il s’est borné à signaler des soupçons d’infraction, sans intervenir dans les opérations."
+    },
+    {
+     "fact": "据第12频道报道，总检察长和警方官员也在审查是否存在为促成逮捕而提供信息的假设",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon Channel 12, la procureure générale Gali Baharav-Miara et des responsables policiers examinent également l’hypothèse d’informations fournies dans le but de provoquer des arrestations."
+    },
+    {
+     "fact": "电视调查称辛贝特局长曾申请对五名阿拉伯议员进行监听，但被总检察长拒绝",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’enquête télévisée affirme par ailleurs que le directeur du Shin Bet, David Zini, aurait sollicité l’autorisation de placer cinq parlementaires arabes sur écoute, une demande repoussée par la procureure générale."
+    }
+   ],
+   "uncertainties": [
+    "关于诺登向警方通报买票线索的指控来自电视调查节目，尚未获独立证实",
+    "关于辛贝特局长申请监听阿拉伯议员的说法为电视调查节目声称，尚未证实",
+    "是否存在为促成逮捕而提供信息的假设仍在审查中，尚无结论",
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "以色列：警方审查投票日争议性逮捕事件",
+   "summary_zh": "据贝宁网络电视台报道，以色列警察总长丹尼尔·莱维已下令对10月27日立法选举投票日逮捕阿拉伯政党拉姆党活动人士一事进行内部审查。此前有报道称，总理内塔尼亚胡办公室幕僚长伊多·诺登在投票前向警方通报了疑似买票线索。总理办公室否认操纵，称仅转达了违法嫌疑信息；三名被捕者已获释且未被起诉。相关调查仍在进行，部分指控尚未证实。",
+   "event_type": "political_instability",
+   "country_iso3": "ISR",
+   "location": {
+    "country_iso3": "ISR",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Israël, sud d'Israël, Beersheba"
+   },
+   "key_facts": [
+    {
+     "fact": "以色列警察总长丹尼尔·莱维下令对10月27日立法选举投票日的逮捕行动进行内部审查",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le commissaire général israélien Daniel Levy a ordonné lundi 16 novembre 2026 un examen interne des arrestations effectuées le jour des élections législatives du 27 octobre"
+    },
+    {
+     "fact": "审查涉及投票站开放前被逮捕的阿拉伯政党拉姆党活动人士",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La décision concerne des militants du parti arabe Ra’am interpellés avant l’ouverture des bureaux de vote."
+    },
+    {
+     "fact": "据电视调查节目报道，内塔尼亚胡幕僚长诺登在投票前向警方通报了涉及拉姆党活动人士的疑似买票线索",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon l’enquête de l’émission Uvda, diffusée dimanche par Channel 12, Ido Norden, chef de cabinet de Netanyahou, aurait alerté la police la veille du scrutin sur un possible achat de voix impliquant des militants de Ra’am."
+    },
+    {
+     "fact": "三名男子于10月27日黎明在以色列南部被捕，后均获释且未被起诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Trois hommes ont été arrêtés à l’aube du 27 octobre dans le sud d’Israël. ... Les trois hommes ont depuis été remis en liberté sans inculpation ni restriction."
+    },
+    {
+     "fact": "总理办公室否认操纵，承认诺登向警方传递信息但称仅报告违法嫌疑",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le bureau du Premier ministre conteste toute manipulation. Il reconnaît que Norden a transmis une information à la police, mais affirme qu’il s’est borné à signaler des soupçons d’infraction, sans intervenir dans les opérations."
+    },
+    {
+     "fact": "据第12频道报道，总检察长和警方官员也在审查是否存在为促成逮捕而提供信息的假设",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon Channel 12, la procureure générale Gali Baharav-Miara et des responsables policiers examinent également l’hypothèse d’informations fournies dans le but de provoquer des arrestations."
+    },
+    {
+     "fact": "电视调查称辛贝特局长曾申请对五名阿拉伯议员进行监听，但被总检察长拒绝",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’enquête télévisée affirme par ailleurs que le directeur du Shin Bet, David Zini, aurait sollicité l’autorisation de placer cinq parlementaires arabes sur écoute, une demande repoussée par la procureure générale."
+    }
+   ],
+   "uncertainties": [
+    "关于诺登向警方通报买票线索的指控来自电视调查节目，尚未获独立证实",
+    "关于辛贝特局长申请监听阿拉伯议员的说法为电视调查节目声称，尚未证实",
+    "是否存在为促成逮捕而提供信息的假设仍在审查中，尚无结论",
+    "目前仅有一个来源（贝宁网络电视台）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_d8bd8ddf95b307e4",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}

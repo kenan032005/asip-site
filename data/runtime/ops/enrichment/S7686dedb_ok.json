@@ -1,0 +1,127 @@
+{
+ "label": "S7686dedb",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "748cf297063ac22af9fa8898557afb3d289306a91c7d6e7674e5e2eeb14e77b7",
+ "tokens": {
+  "input_tokens": 2871,
+  "output_tokens": 642,
+  "total_tokens": 3513
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "几内亚：西吉里非法采金案22名前地方行政官员被判两年监禁",
+   "summary_zh": "几内亚经济与金融犯罪惩处法院（Crief）就西吉里非法采矿导致生态灾难一案作出判决，22名前地方行政官员因被认定犯有环境破坏、各类毁坏及水污染共犯等罪，各被判两年监禁并处罚金。同案受审的202名淘金者被判处三年监禁，并承担100亿几内亚法郎的连带罚金。检方对判决表示满意，辩护律师称将咨询当事人后再决定是否上诉。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "GIN",
+   "location": {
+    "country_iso3": "GIN",
+    "admin1": "西吉里",
+    "city": null,
+    "site": null,
+    "raw_text": "Siguiri, nord-est du pays"
+   },
+   "key_facts": [
+    {
+     "fact": "22名前地方行政官员因环境破坏、各类毁坏及水污染共犯被判处两年监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "ils écopent chacun en revanche de deux ans de prison ferme et d'une amende de 10 millions de francs guinéens pour complicité de dégradation de l'environnement, destructions diverses et pollution des eaux"
+    },
+    {
+     "fact": "202名淘金者被判处三年监禁及100亿几内亚法郎连带罚金",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les 202 orpailleurs reconnus coupables d'exploitation illégale de substances minières et d'atteinte à l’environnement ont été condamnés à trois ans de prison assortis d'une amende solidaire de 10 milliards de francs guinéens"
+    },
+    {
+     "fact": "涉案非法采矿导致西吉里发生生态灾难",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l'affaire de l'exploitation minière clandestine de Siguiri qui a débouché sur un désastre écologique, dans le nord-est du pays"
+    },
+    {
+     "fact": "22名前行政官员被免除腐败、非法致富和洗钱指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "s'ils ont été relaxés des accusations de corruption, d'enrichissement illicite et de blanchiment de capitaux"
+    },
+    {
+     "fact": "检方对判决满意，辩护律师称将咨询当事人后再决定是否上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le parquet spécial s'en est déclaré satisfait, tandis que les avocats de la défense ont annoncé vouloir consulter leurs clients avant de décider d'un éventuel recours"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（RFI），尚缺乏交叉验证",
+    "辩护律师是否提出上诉尚未确定",
+    "判决中对外国籍涉案人员的10年禁止居留措施具体适用对象未明确"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "几内亚：西吉里非法采金案22名前地方行政官员被判两年监禁",
+   "summary_zh": "几内亚经济与金融犯罪惩处法院（Crief）就西吉里非法采矿导致生态灾难一案作出判决，22名前地方行政官员因被认定犯有环境破坏、各类毁坏及水污染共犯等罪，各被判两年监禁并处罚金。同案受审的202名淘金者被判处三年监禁，并承担100亿几内亚法郎的连带罚金。检方对判决表示满意，辩护律师称将咨询当事人后再决定是否上诉。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "GIN",
+   "location": {
+    "country_iso3": "GIN",
+    "admin1": "西吉里",
+    "city": null,
+    "site": null,
+    "raw_text": "Siguiri, nord-est du pays"
+   },
+   "key_facts": [
+    {
+     "fact": "22名前地方行政官员因环境破坏、各类毁坏及水污染共犯被判处两年监禁",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "ils écopent chacun en revanche de deux ans de prison ferme et d'une amende de 10 millions de francs guinéens pour complicité de dégradation de l'environnement, destructions diverses et pollution des eaux"
+    },
+    {
+     "fact": "202名淘金者被判处三年监禁及100亿几内亚法郎连带罚金",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Les 202 orpailleurs reconnus coupables d'exploitation illégale de substances minières et d'atteinte à l’environnement ont été condamnés à trois ans de prison assortis d'une amende solidaire de 10 milliards de francs guinéens"
+    },
+    {
+     "fact": "涉案非法采矿导致西吉里发生生态灾难",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "l'affaire de l'exploitation minière clandestine de Siguiri qui a débouché sur un désastre écologique, dans le nord-est du pays"
+    },
+    {
+     "fact": "22名前行政官员被免除腐败、非法致富和洗钱指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "s'ils ont été relaxés des accusations de corruption, d'enrichissement illicite et de blanchiment de capitaux"
+    },
+    {
+     "fact": "检方对判决满意，辩护律师称将咨询当事人后再决定是否上诉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le parquet spécial s'en est déclaré satisfait, tandis que les avocats de la défense ont annoncé vouloir consulter leurs clients avant de décider d'un éventuel recours"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（RFI），尚缺乏交叉验证",
+    "辩护律师是否提出上诉尚未确定",
+    "判决中对外国籍涉案人员的10年禁止居留措施具体适用对象未明确"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_6a6e1cfe7686dedb",
+ "disease_event_id": null,
+ "country_code": "GN"
+}
