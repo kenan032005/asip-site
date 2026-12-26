@@ -1,0 +1,115 @@
+{
+ "label": "S50dd06e0",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "e5af7269b0268601b840df7c0316413f54506807249c6c537e7285486cd3497a",
+ "tokens": {
+  "input_tokens": 2803,
+  "output_tokens": 489,
+  "total_tokens": 3292
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁政府就埃博拉威胁向民众发布防控指引",
+   "summary_zh": "面对次区域埃博拉病毒威胁，贝宁政府呼吁民众遵守预防措施。部长顾问马哈马杜·达乌达于2026年11月16日在阿波美卡拉维向社区卫生联络员和市议员介绍应采取的卫生与警惕行为。据会上介绍，截至该日期贝宁尚无确诊病例，政府此举旨在防止病毒输入。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "阿波美卡拉维",
+    "site": null,
+    "raw_text": "Abomey-Calavi"
+   },
+   "key_facts": [
+    {
+     "fact": "贝宁政府就埃博拉威胁呼吁民众遵守预防措施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Face à la menace du virus Ebola dans la sous-région, le gouvernement béninois appelle les populations à respecter les mesures de prévention."
+    },
+    {
+     "fact": "部长顾问马哈马杜·达乌达于2026年11月16日在阿波美卡拉维向社区卫生联络员和市议员进行宣传",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "C’est le message du ministre conseiller Mahamadou Daouda aux relais communautaires et aux conseillers municipaux d’Abomey-Calavi ce lundi 16 novembre 2026."
+    },
+    {
+     "fact": "据会上介绍，截至该日期贝宁尚无确诊病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les informations présentées pendant la séance, aucun cas d’Ebola n’était confirmé au Bénin à cette date."
+    },
+    {
+     "fact": "政府建议勤洗手、避免接触野生动物及未妥善处理的患者遗体，并快速报告疑似症状",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le lavage régulier des mains constitue l’une des principales recommandations... éviter tout contact avec les animaux sauvages... éviter la manipulation des corps des personnes décédées d’Ebola."
+    }
+   ],
+   "uncertainties": [
+    "贝宁境内尚无确诊病例的说法来自会上介绍，未获独立来源交叉验证",
+    "目前仅单一来源报道"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁政府就埃博拉威胁向民众发布防控指引",
+   "summary_zh": "面对次区域埃博拉病毒威胁，贝宁政府呼吁民众遵守预防措施。部长顾问马哈马杜·达乌达于2026年11月16日在阿波美卡拉维向社区卫生联络员和市议员介绍应采取的卫生与警惕行为。据会上介绍，截至该日期贝宁尚无确诊病例，政府此举旨在防止病毒输入。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "阿波美卡拉维",
+    "site": null,
+    "raw_text": "Abomey-Calavi"
+   },
+   "key_facts": [
+    {
+     "fact": "贝宁政府就埃博拉威胁呼吁民众遵守预防措施",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Face à la menace du virus Ebola dans la sous-région, le gouvernement béninois appelle les populations à respecter les mesures de prévention."
+    },
+    {
+     "fact": "部长顾问马哈马杜·达乌达于2026年11月16日在阿波美卡拉维向社区卫生联络员和市议员进行宣传",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "C’est le message du ministre conseiller Mahamadou Daouda aux relais communautaires et aux conseillers municipaux d’Abomey-Calavi ce lundi 16 novembre 2026."
+    },
+    {
+     "fact": "据会上介绍，截至该日期贝宁尚无确诊病例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Selon les informations présentées pendant la séance, aucun cas d’Ebola n’était confirmé au Bénin à cette date."
+    },
+    {
+     "fact": "政府建议勤洗手、避免接触野生动物及未妥善处理的患者遗体，并快速报告疑似症状",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le lavage régulier des mains constitue l’une des principales recommandations... éviter tout contact avec les animaux sauvages... éviter la manipulation des corps des personnes décédées d’Ebola."
+    }
+   ],
+   "uncertainties": [
+    "贝宁境内尚无确诊病例的说法来自会上介绍，未获独立来源交叉验证",
+    "目前仅单一来源报道"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_914a119e50dd06e0",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}

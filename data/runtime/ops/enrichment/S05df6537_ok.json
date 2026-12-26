@@ -1,0 +1,121 @@
+{
+ "label": "S05df6537",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "b9edf3d0d3ff95600f15a18217815b036316e683436d2f5fc0e41f3177d051b4",
+ "tokens": {
+  "input_tokens": 2810,
+  "output_tokens": 377,
+  "total_tokens": 3187
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[]",
+    "after": "[\"据Fraternite (官方日报)报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁：SUCOPPA项目制定218条信息以加强疟疾预防",
+   "summary_zh": "贝宁SUCOPPA项目于2026年11月11日至13日在博希孔举办共同构建研讨会，约80名参与者制定218条信息，旨在鼓励家庭良好行为并改善预防手段的使用。项目方表示，疟疾仍是卫生紧急状况，需将科学成果转化为可持续行为。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "博希孔",
+    "site": "Reine de Bohicon酒店",
+    "raw_text": "à Bohicon, à l’hôtel Reine de Bohicon"
+   },
+   "key_facts": [
+    {
+     "fact": "SUCOPPA项目于2026年11月11日至13日在博希孔举办研讨会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La rencontre s’est tenue du 11 au 13 novembre 2026 à l’hôtel Reine de Bohicon."
+    },
+    {
+     "fact": "约80名参与者参加研讨会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Elle a réuni près de 80 participants issus de plusieurs structures sanitaires et communautaires."
+    },
+    {
+     "fact": "参与者制定218条信息，围绕七个优先主题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les participants ont validé 218 messages autour de sept thématiques prioritaires."
+    },
+    {
+     "fact": "项目方称疟疾仍是卫生紧急状况",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Il a rappelé que le paludisme demeure une urgence sanitaire."
+    }
+   ],
+   "uncertainties": [],
+   "security_relevance": "none",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁：SUCOPPA项目制定218条信息以加强疟疾预防",
+   "summary_zh": "贝宁SUCOPPA项目于2026年11月11日至13日在博希孔举办共同构建研讨会，约80名参与者制定218条信息，旨在鼓励家庭良好行为并改善预防手段的使用。项目方表示，疟疾仍是卫生紧急状况，需将科学成果转化为可持续行为。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": "博希孔",
+    "site": "Reine de Bohicon酒店",
+    "raw_text": "à Bohicon, à l’hôtel Reine de Bohicon"
+   },
+   "key_facts": [
+    {
+     "fact": "SUCOPPA项目于2026年11月11日至13日在博希孔举办研讨会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La rencontre s’est tenue du 11 au 13 novembre 2026 à l’hôtel Reine de Bohicon."
+    },
+    {
+     "fact": "约80名参与者参加研讨会",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Elle a réuni près de 80 participants issus de plusieurs structures sanitaires et communautaires."
+    },
+    {
+     "fact": "参与者制定218条信息，围绕七个优先主题",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les participants ont validé 218 messages autour de sept thématiques prioritaires."
+    },
+    {
+     "fact": "项目方称疟疾仍是卫生紧急状况",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Il a rappelé que le paludisme demeure une urgence sanitaire."
+    }
+   ],
+   "uncertainties": [
+    "据Fraternite (官方日报)报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "none",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_17fb666305df6537",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
