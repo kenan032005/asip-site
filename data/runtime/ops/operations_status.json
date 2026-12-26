@@ -2,121 +2,6 @@
  "schema": "stage8c-package3-v1",
  "runs": [
   {
-   "run_id": "51283210564",
-   "workflow": "asip-production-orchestrator",
-   "started_at": "2026-12-23T09:17:16Z",
-   "completed_at": "2026-12-23T09:18:57Z",
-   "status": "completed",
-   "sources_attempted": 0,
-   "sources_succeeded": 0,
-   "sources_failed": 0,
-   "candidates_new": 0,
-   "ai_attempted": 0,
-   "ai_succeeded": 0,
-   "ai_failed": 0,
-   "ai_held": 0,
-   "safety_checked": 0,
-   "safety_corrected": 0,
-   "safety_held": 0,
-   "reports_full": 0,
-   "reports_fallback": 0,
-   "reports_low_data": 0,
-   "reports_hold": 0,
-   "build_status": "not_executed",
-   "deploy_status": "not_executed",
-   "token_usage": {},
-   "notes": [
-    "trigger=github_native_schedule",
-    "trigger_type=automation",
-    "automation=true",
-    "human=false",
-    "post_collection_skipped_ai_upstream_failed",
-    "mode=post_collection",
-    "alert:deploy_stall"
-   ],
-   "ai_usage": {
-    "by_component": {
-     "news_localization": {
-      "calls": 2,
-      "succeeded": 2,
-      "failed": 0,
-      "retries": 0,
-      "input_tokens": 2136,
-      "output_tokens": 1267,
-      "total_tokens": 3403,
-      "cache_hit_tokens": 0,
-      "cache_tokens_available_calls": 2,
-      "estimated_cost": 0.0,
-      "models": {
-       "deepseek-flash": 2
-      }
-     },
-     "daily_assessment": {
-      "calls": 1,
-      "succeeded": 1,
-      "failed": 0,
-      "retries": 0,
-      "input_tokens": 10590,
-      "output_tokens": 782,
-      "total_tokens": 11372,
-      "cache_hit_tokens": 128,
-      "cache_tokens_available_calls": 1,
-      "estimated_cost": 0.0,
-      "models": {
-       "deepseek-flash": 1
-      }
-     }
-    },
-    "totals": {
-     "calls": 3,
-     "succeeded": 3,
-     "failed": 0,
-     "retries": 0,
-     "input_tokens": 12726,
-     "output_tokens": 2049,
-     "total_tokens": 14775,
-     "cache_hit_tokens": 128,
-     "cache_tokens_available_calls": 3,
-     "estimated_cost": 0.0,
-     "estimated_cost_available": false,
-     "confirmed_cost": null
-    },
-    "pricing": {
-     "input_per_mtok": null,
-     "output_per_mtok": null,
-     "configured": false,
-     "currency": ""
-    },
-    "run_id": "51283210564",
-    "generated_at": "2026-12-23T09:18:57Z",
-    "records_for_run": 3,
-    "zero_calls_confirmed": false,
-    "verified": true,
-    "ok": true
-   },
-   "ai_ledger_verified": true,
-   "ai_calls_total": 3,
-   "ai_tokens_input": 12726,
-   "ai_tokens_output": 2049,
-   "ai_cache_hit_tokens": 128,
-   "ai_estimated_cost": 0.0,
-   "ai_cost_basis": "unpriced",
-   "deploy_requested": true,
-   "deploy_provenance": {
-    "trigger_type": "automation",
-    "trigger_source": "github_native_schedule",
-    "automation": true,
-    "human": false,
-    "mode": "production",
-    "root_orchestrator_run_id": "51283210564",
-    "report_date": null,
-    "report_classification": null,
-    "deploy_requested_at": "2026-12-23T09:18:57Z",
-    "reason": "ai_publication_changed",
-    "publication_localized_events": 2500
-   }
-  },
-  {
    "run_id": "51378303820",
    "workflow": "asip-production-orchestrator",
    "started_at": "2026-12-23T16:20:20Z",
@@ -2141,6 +2026,158 @@
    "ai_ledger_verified": true,
    "deploy_requested": false,
    "deploy_provenance": null
+  },
+  {
+   "run_id": "51968065318",
+   "workflow": "asip-production-orchestrator",
+   "started_at": "2026-12-26T16:58:04Z",
+   "completed_at": "2026-12-26T17:29:09Z",
+   "status": "completed",
+   "sources_attempted": 0,
+   "sources_succeeded": 0,
+   "sources_failed": 0,
+   "candidates_new": 0,
+   "ai_attempted": 4,
+   "ai_succeeded": 0,
+   "ai_failed": 0,
+   "ai_held": 0,
+   "safety_checked": 4,
+   "safety_corrected": 0,
+   "safety_held": 0,
+   "reports_full": 0,
+   "reports_fallback": 0,
+   "reports_low_data": 0,
+   "reports_hold": 0,
+   "build_status": "not_executed",
+   "deploy_status": "not_executed",
+   "token_usage": {
+    "social_enrichment": {
+     "calls": 4,
+     "input_tokens": 9766,
+     "output_tokens": 2225,
+     "total_tokens": 11991
+    }
+   },
+   "notes": [
+    "trigger=github_native_schedule",
+    "trigger_type=automation",
+    "automation=true",
+    "human=false",
+    "post_collection_queued_ai:social_ai",
+    "mode=post_collection",
+    "alert:deploy_stall"
+   ],
+   "ai_usage": {
+    "by_component": {
+     "social_ai": {
+      "calls": 4,
+      "succeeded": 4,
+      "failed": 0,
+      "retries": 0,
+      "input_tokens": 9766,
+      "output_tokens": 2225,
+      "total_tokens": 11991,
+      "cache_hit_tokens": 4096,
+      "cache_tokens_available_calls": 4,
+      "estimated_cost": 0.0,
+      "models": {
+       "deepseek-flash": 4
+      }
+     },
+     "news_localization": {
+      "calls": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "retries": 0,
+      "input_tokens": 1623,
+      "output_tokens": 972,
+      "total_tokens": 2595,
+      "cache_hit_tokens": 0,
+      "cache_tokens_available_calls": 2,
+      "estimated_cost": 0.0,
+      "models": {
+       "deepseek-flash": 2
+      }
+     },
+     "daily_assessment": {
+      "calls": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "retries": 0,
+      "input_tokens": 10483,
+      "output_tokens": 760,
+      "total_tokens": 11243,
+      "cache_hit_tokens": 128,
+      "cache_tokens_available_calls": 1,
+      "estimated_cost": 0.0,
+      "models": {
+       "deepseek-flash": 1
+      }
+     },
+     "homepage_brief": {
+      "calls": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "retries": 0,
+      "input_tokens": 7357,
+      "output_tokens": 4712,
+      "total_tokens": 12069,
+      "cache_hit_tokens": 256,
+      "cache_tokens_available_calls": 1,
+      "estimated_cost": 0.0,
+      "models": {
+       "deepseek-flash": 1
+      }
+     }
+    },
+    "totals": {
+     "calls": 8,
+     "succeeded": 8,
+     "failed": 0,
+     "retries": 0,
+     "input_tokens": 29229,
+     "output_tokens": 8669,
+     "total_tokens": 37898,
+     "cache_hit_tokens": 4480,
+     "cache_tokens_available_calls": 8,
+     "estimated_cost": 0.0,
+     "estimated_cost_available": false,
+     "confirmed_cost": null
+    },
+    "pricing": {
+     "input_per_mtok": null,
+     "output_per_mtok": null,
+     "configured": false,
+     "currency": ""
+    },
+    "run_id": "51968065318",
+    "generated_at": "2026-12-26T17:29:09Z",
+    "records_for_run": 8,
+    "zero_calls_confirmed": false,
+    "verified": true,
+    "ok": true
+   },
+   "ai_ledger_verified": true,
+   "ai_calls_total": 8,
+   "ai_tokens_input": 29229,
+   "ai_tokens_output": 8669,
+   "ai_cache_hit_tokens": 4480,
+   "ai_estimated_cost": 0.0,
+   "ai_cost_basis": "unpriced",
+   "deploy_requested": true,
+   "deploy_provenance": {
+    "trigger_type": "automation",
+    "trigger_source": "github_native_schedule",
+    "automation": true,
+    "human": false,
+    "mode": "production",
+    "root_orchestrator_run_id": "51968065318",
+    "report_date": null,
+    "report_classification": null,
+    "deploy_requested_at": "2026-12-26T17:29:09Z",
+    "reason": "ai_publication_changed",
+    "publication_localized_events": 2531
+   }
   }
  ]
 }

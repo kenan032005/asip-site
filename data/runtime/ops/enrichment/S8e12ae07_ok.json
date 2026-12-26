@@ -1,0 +1,126 @@
+{
+ "label": "S8e12ae07",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "7c77f81df4de6eab8ccc55d2d088252346e094c7d2c0d367ffd0792fb4b37325",
+ "tokens": {
+  "input_tokens": 2346,
+  "output_tokens": 593,
+  "total_tokens": 2939
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"击毙或逮捕四名高级恐怖分子头目的说法来自总统蒂努布的公开表态，尚未获得独立核实\", \"具体行动细节与身份信息未在文中提供交叉验证\"]",
+    "after": "[\"击毙或逮捕四名高级恐怖分子头目的说法来自总统蒂努布的公开表态，尚未获得独立核实\", \"具体行动细节与身份信息未在文中提供交叉验证\", \"据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚总统称已击毙或逮捕八名高级恐怖分子头目中的四人",
+   "summary_zh": "尼日利亚总统蒂努布在阿布贾举行的2026年国防情报局长年度会议开幕式上表示，尼日利亚安全部队已击毙或逮捕八名已确认的全球高级恐怖分子头目中的四人，并称这体现了该国瓦解恐怖网络能力的提升。他举例提到2026年5月击毙伊斯兰国高级头目Abu Bilal al-Minuki以及逮捕Omar Hassan Ma'adou。蒂努布还称近年超过2000起恐怖主义相关审判中已获得1000多项定罪。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "2026年国防情报局长年度会议开幕式",
+    "raw_text": "at the opening of the 2026 Chief of Defence Intelligence (CDI) Annual Conference, on Monday in Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚总统蒂努布称安全部队已击毙或逮捕八名已确认高级恐怖分子头目中的四人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "President Bola Tinubu says Nigerian security forces have killed or arrested four of eight identified senior global terrorist leaders"
+    },
+    {
+     "fact": "蒂努布由国家安全顾问Nuhu Ribadu代表在阿布贾举行的2026年国防情报局长年度会议开幕式上作出上述表态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tinubu, represented by the National Security Adviser (NSA), Malam Nuhu Ribadu, said this at the opening of the 2026 Chief of Defence Intelligence (CDI) Annual Conference, on Monday in Abuja."
+    },
+    {
+     "fact": "蒂努布举例称2026年5月击毙伊斯兰国高级头目Abu Bilal al-Minuki并逮捕Omar Hassan Ma'adou",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The President cited the elimination of senior Islamic State leader, Abu Bilal al-Minuki, in May 2026, and the arrest of Omar Hassan Ma’adou as notable examples of the gains recorded."
+    },
+    {
+     "fact": "蒂努布称近年超过2000起恐怖主义相关审判中已获得1000多项定罪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He revealed that more than 1,000 convictions had been secured following over 2,000 terrorism-related trials in recent years."
+    }
+   ],
+   "uncertainties": [
+    "击毙或逮捕四名高级恐怖分子头目的说法来自总统蒂努布的公开表态，尚未获得独立核实",
+    "具体行动细节与身份信息未在文中提供交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚总统称已击毙或逮捕八名高级恐怖分子头目中的四人",
+   "summary_zh": "尼日利亚总统蒂努布在阿布贾举行的2026年国防情报局长年度会议开幕式上表示，尼日利亚安全部队已击毙或逮捕八名已确认的全球高级恐怖分子头目中的四人，并称这体现了该国瓦解恐怖网络能力的提升。他举例提到2026年5月击毙伊斯兰国高级头目Abu Bilal al-Minuki以及逮捕Omar Hassan Ma'adou。蒂努布还称近年超过2000起恐怖主义相关审判中已获得1000多项定罪。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "2026年国防情报局长年度会议开幕式",
+    "raw_text": "at the opening of the 2026 Chief of Defence Intelligence (CDI) Annual Conference, on Monday in Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚总统蒂努布称安全部队已击毙或逮捕八名已确认高级恐怖分子头目中的四人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "President Bola Tinubu says Nigerian security forces have killed or arrested four of eight identified senior global terrorist leaders"
+    },
+    {
+     "fact": "蒂努布由国家安全顾问Nuhu Ribadu代表在阿布贾举行的2026年国防情报局长年度会议开幕式上作出上述表态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tinubu, represented by the National Security Adviser (NSA), Malam Nuhu Ribadu, said this at the opening of the 2026 Chief of Defence Intelligence (CDI) Annual Conference, on Monday in Abuja."
+    },
+    {
+     "fact": "蒂努布举例称2026年5月击毙伊斯兰国高级头目Abu Bilal al-Minuki并逮捕Omar Hassan Ma'adou",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The President cited the elimination of senior Islamic State leader, Abu Bilal al-Minuki, in May 2026, and the arrest of Omar Hassan Ma’adou as notable examples of the gains recorded."
+    },
+    {
+     "fact": "蒂努布称近年超过2000起恐怖主义相关审判中已获得1000多项定罪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He revealed that more than 1,000 convictions had been secured following over 2,000 terrorism-related trials in recent years."
+    }
+   ],
+   "uncertainties": [
+    "击毙或逮捕四名高级恐怖分子头目的说法来自总统蒂努布的公开表态，尚未获得独立核实",
+    "具体行动细节与身份信息未在文中提供交叉验证",
+    "据News Agency of Nigeria报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_1b4807528e12ae07",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
