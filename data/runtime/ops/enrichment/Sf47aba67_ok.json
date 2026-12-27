@@ -1,0 +1,129 @@
+{
+ "label": "Sf47aba67",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "6bee356a5a92704b87c07257f8b34133236fb78b0cf3d79e58d9eb3dae9153d8",
+ "tokens": {
+  "input_tokens": 2241,
+  "output_tokens": 565,
+  "total_tokens": 2806
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "非洲新闻综述：法语国家组织推迟秘书长选举、南非枪击案与刚果（金）埃博拉疫情",
+   "summary_zh": "法语国家国际组织在金边会议上决定将秘书长选举推迟一年，背景是刚果（金）与卢旺达因刚果（金）东部冲突关系紧张。南非比勒陀利亚和彼得马里茨堡发生两起枪击事件，至少17人死亡，当局仍在调查。埃塞俄比亚与苏丹相互指责对方支持跨境武装团体，地区紧张再度升级。刚果（金）埃博拉疫情暴发六个月，据非洲疾控中心数据累计病例超过1.1万例、死亡5400例。",
+   "event_type": "other_security",
+   "country_iso3": "ETH",
+   "location": {
+    "country_iso3": "ETH",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Ethiopia and Sudan shared border"
+   },
+   "key_facts": [
+    {
+     "fact": "法语国家国际组织决定将秘书长选举推迟一年",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "member states of the International Organisation of La Francophonie (OIF) decided to postpone the Secretary-General election by one year amid sharp tensions between Kinshasa and Kigali"
+    },
+    {
+     "fact": "南非比勒陀利亚和彼得马里茨堡两起枪击事件至少17人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "At least 17 people were killed in two separate shootings in Pretoria and Pietermaritzburg"
+    },
+    {
+     "fact": "埃塞俄比亚与苏丹相互指责对方支持跨境武装团体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tensions are flaring once again between Ethiopia and Sudan, with both countries trading accusations of backing armed groups operating across their shared border"
+    },
+    {
+     "fact": "刚果（金）埃博拉疫情累计病例超过1.1万例、死亡5400例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over 11,000 cases and 5,400 deaths recorded so far, according to Africa CDC"
+    },
+    {
+     "fact": "佛得角总统若泽·马里亚·内维斯赢得连任，得票近64%",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "incumbent President José Maria Neves has secured a second term, winning nearly 64% of the vote according to provisional results"
+    }
+   ],
+   "uncertainties": [
+    "埃塞俄比亚与苏丹的相互指控尚未得到独立证实",
+    "南非枪击事件的具体情况仍在调查中",
+    "佛得角选举结果为临时结果",
+    "本报道为单一来源（Africanews），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "非洲新闻综述：法语国家组织推迟秘书长选举、南非枪击案与刚果（金）埃博拉疫情",
+   "summary_zh": "法语国家国际组织在金边会议上决定将秘书长选举推迟一年，背景是刚果（金）与卢旺达因刚果（金）东部冲突关系紧张。南非比勒陀利亚和彼得马里茨堡发生两起枪击事件，至少17人死亡，当局仍在调查。埃塞俄比亚与苏丹相互指责对方支持跨境武装团体，地区紧张再度升级。刚果（金）埃博拉疫情暴发六个月，据非洲疾控中心数据累计病例超过1.1万例、死亡5400例。",
+   "event_type": "other_security",
+   "country_iso3": "ETH",
+   "location": {
+    "country_iso3": "ETH",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "Ethiopia and Sudan shared border"
+   },
+   "key_facts": [
+    {
+     "fact": "法语国家国际组织决定将秘书长选举推迟一年",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "member states of the International Organisation of La Francophonie (OIF) decided to postpone the Secretary-General election by one year amid sharp tensions between Kinshasa and Kigali"
+    },
+    {
+     "fact": "南非比勒陀利亚和彼得马里茨堡两起枪击事件至少17人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "At least 17 people were killed in two separate shootings in Pretoria and Pietermaritzburg"
+    },
+    {
+     "fact": "埃塞俄比亚与苏丹相互指责对方支持跨境武装团体",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tensions are flaring once again between Ethiopia and Sudan, with both countries trading accusations of backing armed groups operating across their shared border"
+    },
+    {
+     "fact": "刚果（金）埃博拉疫情累计病例超过1.1万例、死亡5400例",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over 11,000 cases and 5,400 deaths recorded so far, according to Africa CDC"
+    },
+    {
+     "fact": "佛得角总统若泽·马里亚·内维斯赢得连任，得票近64%",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "incumbent President José Maria Neves has secured a second term, winning nearly 64% of the vote according to provisional results"
+    }
+   ],
+   "uncertainties": [
+    "埃塞俄比亚与苏丹的相互指控尚未得到独立证实",
+    "南非枪击事件的具体情况仍在调查中",
+    "佛得角选举结果为临时结果",
+    "本报道为单一来源（Africanews），尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_55e78876f47aba67",
+ "disease_event_id": null,
+ "country_code": "ET"
+}
