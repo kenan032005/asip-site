@@ -1,0 +1,125 @@
+{
+ "label": "S1fa38e3d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "45d1492474144e62e4b7f6bb91e138c0c00db82845508750377112d5b11c6d5b",
+ "tokens": {
+  "input_tokens": 2089,
+  "output_tokens": 531,
+  "total_tokens": 2620
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚奥贡州一辆卡车撞死车辆检验局官员",
+   "summary_zh": "尼日利亚奥贡州警方证实，一辆Iveco卡车在阿格巴拉—联合利华快速路Korogboji路段撞倒车辆检验局（VIO）官员Oluwaseun Adeshina，致其重伤死亡。事发时该官员正在执行公务。警方已将卡车及司机带回警局作进一步调查，现场保持平静。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "奥贡州",
+    "city": null,
+    "site": "阿格巴拉—联合利华快速路Korogboji路段Tipper Garage对面",
+    "raw_text": "opposite Tipper Garage, Korogboji, along the Agbara–Unilever Expressway, Ogun State"
+   },
+   "key_facts": [
+    {
+     "fact": "奥贡州警方证实一辆Iveco卡车与VIO官员Oluwaseun Adeshina发生致命交通事故",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Ogun State Police Command confirms a fatal road accident involving an Iveco truck and a VIO official, Oluwaseun Adeshina"
+    },
+    {
+     "fact": "事故发生在2026年11月16日周一约11:10，地点为阿格巴拉—联合利华快速路Korogboji路段Tipper Garage对面",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "at about 11:10 am on Monday, 16 November 2026, opposite Tipper Garage, Korogboji, along the Agbara–Unilever Expressway"
+    },
+    {
+     "fact": "卡车在Adeshina执行公务时将其撞倒，造成致命伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the truck knocked down Adeshina while he was performing his lawful duty, resulting in fatal injuries"
+    },
+    {
+     "fact": "卡车及司机已被带回警局作进一步调查和车辆检验",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the truck and its driver had been taken to the station for further investigation and vehicle inspection"
+    },
+    {
+     "fact": "警方称事发区域保持平静",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The area remains calm"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "事故具体原因及司机责任尚未确认，有待警方调查"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚奥贡州一辆卡车撞死车辆检验局官员",
+   "summary_zh": "尼日利亚奥贡州警方证实，一辆Iveco卡车在阿格巴拉—联合利华快速路Korogboji路段撞倒车辆检验局（VIO）官员Oluwaseun Adeshina，致其重伤死亡。事发时该官员正在执行公务。警方已将卡车及司机带回警局作进一步调查，现场保持平静。",
+   "event_type": "other_security",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "奥贡州",
+    "city": null,
+    "site": "阿格巴拉—联合利华快速路Korogboji路段Tipper Garage对面",
+    "raw_text": "opposite Tipper Garage, Korogboji, along the Agbara–Unilever Expressway, Ogun State"
+   },
+   "key_facts": [
+    {
+     "fact": "奥贡州警方证实一辆Iveco卡车与VIO官员Oluwaseun Adeshina发生致命交通事故",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Ogun State Police Command confirms a fatal road accident involving an Iveco truck and a VIO official, Oluwaseun Adeshina"
+    },
+    {
+     "fact": "事故发生在2026年11月16日周一约11:10，地点为阿格巴拉—联合利华快速路Korogboji路段Tipper Garage对面",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "at about 11:10 am on Monday, 16 November 2026, opposite Tipper Garage, Korogboji, along the Agbara–Unilever Expressway"
+    },
+    {
+     "fact": "卡车在Adeshina执行公务时将其撞倒，造成致命伤",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the truck knocked down Adeshina while he was performing his lawful duty, resulting in fatal injuries"
+    },
+    {
+     "fact": "卡车及司机已被带回警局作进一步调查和车辆检验",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the truck and its driver had been taken to the station for further investigation and vehicle inspection"
+    },
+    {
+     "fact": "警方称事发区域保持平静",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The area remains calm"
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "事故具体原因及司机责任尚未确认，有待警方调查"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_e1080aa91fa38e3d",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
