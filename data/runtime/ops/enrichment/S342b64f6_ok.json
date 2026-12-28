@@ -1,0 +1,125 @@
+{
+ "label": "S342b64f6",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "e0438501f94d84b09ce256acc854ceae18ad18437d179003c4314c3861a0bc80",
+ "tokens": {
+  "input_tokens": 2542,
+  "output_tokens": 587,
+  "total_tokens": 3129
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚总统称该国在恐怖主义起诉与定罪方面领先全球",
+   "summary_zh": "尼日利亚总统博拉·蒂努布表示，尼日利亚在恐怖主义嫌疑人起诉与定罪方面已成为全球领先国家，并称该国迄今在11个阶段的恐怖主义审判中已取得2512项定罪，其中最新阶段为791项。蒂努布由国家安全顾问努胡·里巴杜代表，在阿布贾举行的国防情报局长年度会议2026开幕式上作出上述表态。报道称，该数据来自国家安全顾问办公室下属的国家恐怖主义中心记录。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "国防情报局长年度会议2026开幕式",
+    "raw_text": "Abuja, at the opening of the Chief of Defence Intelligence (CDI) Annual Conference 2026"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚总统蒂努布称尼日利亚在恐怖主义嫌疑人起诉与定罪方面领先全球",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "President Bola Tinubu says Nigeria has emerged as a leading country globally in the prosecution and conviction of terrorism suspects"
+    },
+    {
+     "fact": "尼日利亚迄今在11个阶段恐怖主义审判中取得2512项定罪，最新阶段为791项",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Nigeria has so far secured 2,512 convictions in 11 phases terrorism trials, with 791 convictions recorded in the latest phase"
+    },
+    {
+     "fact": "上述数据来自国家安全顾问办公室下属国家恐怖主义中心的记录",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "according to the record provided by the National Terrorism Centre (NCTC), in the Office of the National Security Adviser (ONSA)"
+    },
+    {
+     "fact": "蒂努布由国家安全顾问努胡·里巴杜代表，在阿布贾举行的国防情报局长年度会议2026开幕式上发言",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tinubu, represented by the National Security Adviser (NSA), Mallam Nuhu Ribadu, stated this in Abuja, at the opening of the Chief of Defence Intelligence (CDI) Annual Conference 2026"
+    },
+    {
+     "fact": "蒂努布称八名已识别的资深恐怖分子头目中已有四名被击毙或逮捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Under this administration, four of eight identified senior terrorist leaders have been killed or arrested"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（尼日利亚通讯社），定罪数量等数据尚未获得独立交叉验证",
+    "“全球领先”为总统方面的声称，未提供第三方比较依据"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚总统称该国在恐怖主义起诉与定罪方面领先全球",
+   "summary_zh": "尼日利亚总统博拉·蒂努布表示，尼日利亚在恐怖主义嫌疑人起诉与定罪方面已成为全球领先国家，并称该国迄今在11个阶段的恐怖主义审判中已取得2512项定罪，其中最新阶段为791项。蒂努布由国家安全顾问努胡·里巴杜代表，在阿布贾举行的国防情报局长年度会议2026开幕式上作出上述表态。报道称，该数据来自国家安全顾问办公室下属的国家恐怖主义中心记录。",
+   "event_type": "terrorism",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "国防情报局长年度会议2026开幕式",
+    "raw_text": "Abuja, at the opening of the Chief of Defence Intelligence (CDI) Annual Conference 2026"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日利亚总统蒂努布称尼日利亚在恐怖主义嫌疑人起诉与定罪方面领先全球",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "President Bola Tinubu says Nigeria has emerged as a leading country globally in the prosecution and conviction of terrorism suspects"
+    },
+    {
+     "fact": "尼日利亚迄今在11个阶段恐怖主义审判中取得2512项定罪，最新阶段为791项",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Nigeria has so far secured 2,512 convictions in 11 phases terrorism trials, with 791 convictions recorded in the latest phase"
+    },
+    {
+     "fact": "上述数据来自国家安全顾问办公室下属国家恐怖主义中心的记录",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "according to the record provided by the National Terrorism Centre (NCTC), in the Office of the National Security Adviser (ONSA)"
+    },
+    {
+     "fact": "蒂努布由国家安全顾问努胡·里巴杜代表，在阿布贾举行的国防情报局长年度会议2026开幕式上发言",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Tinubu, represented by the National Security Adviser (NSA), Mallam Nuhu Ribadu, stated this in Abuja, at the opening of the Chief of Defence Intelligence (CDI) Annual Conference 2026"
+    },
+    {
+     "fact": "蒂努布称八名已识别的资深恐怖分子头目中已有四名被击毙或逮捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Under this administration, four of eight identified senior terrorist leaders have been killed or arrested"
+    }
+   ],
+   "uncertainties": [
+    "报道为单一来源（尼日利亚通讯社），定罪数量等数据尚未获得独立交叉验证",
+    "“全球领先”为总统方面的声称，未提供第三方比较依据"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_9a11b336342b64f6",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

@@ -1,0 +1,127 @@
+{
+ "label": "S344a0818",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "fb6b64a87b4c9cbed2ef6884f2b41c08a1f25f7ef38ea352f0a3a3a981cdf856",
+ "tokens": {
+  "input_tokens": 2461,
+  "output_tokens": 563,
+  "total_tokens": 3024
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克Chókwè居民质疑水费账单与供水限制",
+   "summary_zh": "莫桑比克加沙省Chókwè居民据称连续五个月被收取每月最高2000梅蒂卡尔的水费，且账单金额未随供水受限而变化。加沙供水与卫生公司承诺调查固定费率可能存在的违规适用问题。洪水摧毁主要供水系统后，约2.6万人面临供水限制，涉及超过5000名用户。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "加沙省",
+    "city": "Chókwè",
+    "site": null,
+    "raw_text": "Chókwè, Gaza"
+   },
+   "key_facts": [
+    {
+     "fact": "Chókwè居民据称连续五个月被收取每月最高2000梅蒂卡尔水费",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Famílias de Chókwè denunciam alegadas cobranças mensais de até dois mil meticais há cinco meses"
+    },
+    {
+     "fact": "加沙供水与卫生公司承诺调查固定费率可能存在的违规适用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Águas e Saneamento de Gaza promete investigar possíveis irregularidades na aplicação das taxas fixas."
+    },
+    {
+     "fact": "洪水摧毁主要供水系统后约2.6万人面临供水限制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cerca de 26 mil pessoas enfrentam restrições no acesso à água, na sequência das cheias que destruíram o principal sistema de abastecimento do município"
+    },
+    {
+     "fact": "超过5000名用户自1月起面临供水限制，涉及Chókwè和Chilembene",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "São mais de cinco mil clientes, com maior destaque para Chókwè e Chilembene, que enfrentam restrições no abastecimento de água desde Janeiro."
+    },
+    {
+     "fact": "供水系统恢复预计投资9300万梅蒂卡尔，包括修复约12公里受损管网",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reabilitação de cerca de 12 quilómetros de rede destruída pelas enxurradas, uma intervenção orçada em 93 milhões de meticais"
+    }
+   ],
+   "uncertainties": [
+    "水费违规收取的指控尚未证实，公司仅承诺调查",
+    "固定费率是否被不当适用尚待核实",
+    "供水限制人数与用户数来自单一来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克Chókwè居民质疑水费账单与供水限制",
+   "summary_zh": "莫桑比克加沙省Chókwè居民据称连续五个月被收取每月最高2000梅蒂卡尔的水费，且账单金额未随供水受限而变化。加沙供水与卫生公司承诺调查固定费率可能存在的违规适用问题。洪水摧毁主要供水系统后，约2.6万人面临供水限制，涉及超过5000名用户。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "加沙省",
+    "city": "Chókwè",
+    "site": null,
+    "raw_text": "Chókwè, Gaza"
+   },
+   "key_facts": [
+    {
+     "fact": "Chókwè居民据称连续五个月被收取每月最高2000梅蒂卡尔水费",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Famílias de Chókwè denunciam alegadas cobranças mensais de até dois mil meticais há cinco meses"
+    },
+    {
+     "fact": "加沙供水与卫生公司承诺调查固定费率可能存在的违规适用",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Águas e Saneamento de Gaza promete investigar possíveis irregularidades na aplicação das taxas fixas."
+    },
+    {
+     "fact": "洪水摧毁主要供水系统后约2.6万人面临供水限制",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "cerca de 26 mil pessoas enfrentam restrições no acesso à água, na sequência das cheias que destruíram o principal sistema de abastecimento do município"
+    },
+    {
+     "fact": "超过5000名用户自1月起面临供水限制，涉及Chókwè和Chilembene",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "São mais de cinco mil clientes, com maior destaque para Chókwè e Chilembene, que enfrentam restrições no abastecimento de água desde Janeiro."
+    },
+    {
+     "fact": "供水系统恢复预计投资9300万梅蒂卡尔，包括修复约12公里受损管网",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "reabilitação de cerca de 12 quilómetros de rede destruída pelas enxurradas, uma intervenção orçada em 93 milhões de meticais"
+    }
+   ],
+   "uncertainties": [
+    "水费违规收取的指控尚未证实，公司仅承诺调查",
+    "固定费率是否被不当适用尚待核实",
+    "供水限制人数与用户数来自单一来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_de19717f344a0818",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
