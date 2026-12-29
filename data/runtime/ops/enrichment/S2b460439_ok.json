@@ -1,0 +1,126 @@
+{
+ "label": "S2b460439",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "b0d73dff3ad94e96ee963c7e89b8c468bab14da092a504efdf8845ffce9fa1a1",
+ "tokens": {
+  "input_tokens": 2258,
+  "output_tokens": 559,
+  "total_tokens": 2817
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"目前仅有一个来源（Sahelien）报道，尚缺乏交叉验证\", \"武器藏匿点的具体位置及涉案人员情况未获确认\"]",
+    "after": "[\"目前仅有一个来源（Sahelien）报道，尚缺乏交叉验证\", \"武器藏匿点的具体位置及涉案人员情况未获确认\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：迪法与塔瓦地区发现武器藏匿点",
+   "summary_zh": "尼日尔迪法与塔瓦地区在数日内查获两批武器弹药。迪法省恩吉格米县发现包括火箭筒、火箭弹及多种弹药在内的武器库；塔瓦地区11月15日的一次行动查获三支M80型突击步枪、34个AK-47弹匣及1000多发子弹。据当局称，这些装备藏匿于隐蔽点，行动由国家卫队执行。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "Diffa / Tahoua",
+    "city": null,
+    "site": "N’Guigmi县及Ibecetane附近",
+    "raw_text": "À Diffa, dans le département de N’Guigmi ... À Tahoua, une opération menée le 15 novembre près d’Ibecetane"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔迪法省恩吉格米县发现火箭筒、火箭弹及多种弹药组成的武器库",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À Diffa, dans le département de N’Guigmi, les forces de défense et de sécurité ont découvert un arsenal composé de lance-roquettes, de roquettes et de diverses munitions."
+    },
+    {
+     "fact": "塔瓦地区11月15日行动查获三支M80型突击步枪、34个AK-47弹匣及1000多发子弹",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À Tahoua, une opération menée le 15 novembre près d’Ibecetane a permis de saisir trois fusils d’assaut de type M80, 34 chargeurs de fusils AK-47 et plus de 1 000 cartouches."
+    },
+    {
+     "fact": "据当局称，两地的装备均藏匿于隐蔽点",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dans les deux régions, les équipements étaient dissimulés dans des caches, selon les autorités."
+    },
+    {
+     "fact": "行动由国家卫队执行，属领土安全任务",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces opérations ont été menées par la Garde nationale dans le cadre de ses missions de sécurisation du territoire."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Sahelien）报道，尚缺乏交叉验证",
+    "武器藏匿点的具体位置及涉案人员情况未获确认"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔：迪法与塔瓦地区发现武器藏匿点",
+   "summary_zh": "尼日尔迪法与塔瓦地区在数日内查获两批武器弹药。迪法省恩吉格米县发现包括火箭筒、火箭弹及多种弹药在内的武器库；塔瓦地区11月15日的一次行动查获三支M80型突击步枪、34个AK-47弹匣及1000多发子弹。据当局称，这些装备藏匿于隐蔽点，行动由国家卫队执行。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "Diffa / Tahoua",
+    "city": null,
+    "site": "N’Guigmi县及Ibecetane附近",
+    "raw_text": "À Diffa, dans le département de N’Guigmi ... À Tahoua, une opération menée le 15 novembre près d’Ibecetane"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔迪法省恩吉格米县发现火箭筒、火箭弹及多种弹药组成的武器库",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À Diffa, dans le département de N’Guigmi, les forces de défense et de sécurité ont découvert un arsenal composé de lance-roquettes, de roquettes et de diverses munitions."
+    },
+    {
+     "fact": "塔瓦地区11月15日行动查获三支M80型突击步枪、34个AK-47弹匣及1000多发子弹",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "À Tahoua, une opération menée le 15 novembre près d’Ibecetane a permis de saisir trois fusils d’assaut de type M80, 34 chargeurs de fusils AK-47 et plus de 1 000 cartouches."
+    },
+    {
+     "fact": "据当局称，两地的装备均藏匿于隐蔽点",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Dans les deux régions, les équipements étaient dissimulés dans des caches, selon les autorités."
+    },
+    {
+     "fact": "行动由国家卫队执行，属领土安全任务",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces opérations ont été menées par la Garde nationale dans le cadre de ses missions de sécurisation du territoire."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Sahelien）报道，尚缺乏交叉验证",
+    "武器藏匿点的具体位置及涉案人员情况未获确认",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 85
+  }
+ },
+ "event_id": "EVT_2b8555022b460439",
+ "disease_event_id": null,
+ "country_code": "NE"
+}

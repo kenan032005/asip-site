@@ -1,0 +1,129 @@
+{
+ "label": "Sadcf3086",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "2a1c1d34154230c935225de8fafd18cd2647f588bfe7cb44742bd38c21a60640",
+ "tokens": {
+  "input_tokens": 2393,
+  "output_tokens": 618,
+  "total_tokens": 3011
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克两名护林员因马赞巴地方长官死亡被拘留",
+   "summary_zh": "莫桑比克戈龙戈萨国家公园两名护林员因涉嫌参与马赞巴地方长官死亡事件被拘留。据称该长官被发现在运输约14公斤非法猎获的肉，随后发生追逐与冲突，其被送医约一周后死亡。目前死亡确切原因尚无官方结论，检方与地方当局正在调查，案件仍属单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "索法拉省",
+    "city": "马赞巴",
+    "site": "戈龙戈萨国家公园缓冲区",
+    "raw_text": "localidade de Mazamba, distrito de Cheringoma, na zona tampão do Parque Nacional da Gorongosa, em Sofala"
+   },
+   "key_facts": [
+    {
+     "fact": "两名戈龙戈萨国家公园护林员因涉嫌参与马赞巴地方长官死亡被拘留",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Os dois fiscais do Parque Nacional da Gorongosa, indiciados por alegada agressão e envolvimento na morte do chefe da localidade de Mazamba, em Cheringoma, já foram detidos."
+    },
+    {
+     "fact": "据称该地方长官被发现在运输约14公斤非法猎获的肉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o chefe da localidade foi supostamente encontrado a transportar cerca de 14 quilos de carne de caça furtiva"
+    },
+    {
+     "fact": "该长官在贝拉中央医院住院约一周后死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O dirigente morreu no Hospital Central da Beira, cerca de uma semana depois de ter sido internado."
+    },
+    {
+     "fact": "事件发生在索法拉省谢林戈马区马赞巴，位于戈龙戈萨国家公园缓冲区",
+     "evidence_field": "location",
+     "evidence_excerpt": "na localidade de Mazamba, distrito de Cheringoma, na zona tampão do Parque Nacional da Gorongosa, em Sofala"
+    },
+    {
+     "fact": "检方与地方当局正在调查事件确切情况，死亡原因尚无官方结论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O Ministério Público e as autoridades locais estão a investigar as circunstâncias exactas do sucedido. ... Até ao momento, não há uma conclusão oficial sobre a causa exacta da morte."
+    }
+   ],
+   "uncertainties": [
+    "死亡确切原因尚无官方结论，调查仍在进行",
+    "护林员被指实施身体侵害及参与死亡，属指控性质，尚未经司法认定",
+    "该长官被指运输非法猎获肉类的说法来自当局，尚未获独立证实",
+    "目前仅单一来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克两名护林员因马赞巴地方长官死亡被拘留",
+   "summary_zh": "莫桑比克戈龙戈萨国家公园两名护林员因涉嫌参与马赞巴地方长官死亡事件被拘留。据称该长官被发现在运输约14公斤非法猎获的肉，随后发生追逐与冲突，其被送医约一周后死亡。目前死亡确切原因尚无官方结论，检方与地方当局正在调查，案件仍属单一来源报道。",
+   "event_type": "other_security",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": "索法拉省",
+    "city": "马赞巴",
+    "site": "戈龙戈萨国家公园缓冲区",
+    "raw_text": "localidade de Mazamba, distrito de Cheringoma, na zona tampão do Parque Nacional da Gorongosa, em Sofala"
+   },
+   "key_facts": [
+    {
+     "fact": "两名戈龙戈萨国家公园护林员因涉嫌参与马赞巴地方长官死亡被拘留",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Os dois fiscais do Parque Nacional da Gorongosa, indiciados por alegada agressão e envolvimento na morte do chefe da localidade de Mazamba, em Cheringoma, já foram detidos."
+    },
+    {
+     "fact": "据称该地方长官被发现在运输约14公斤非法猎获的肉",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "o chefe da localidade foi supostamente encontrado a transportar cerca de 14 quilos de carne de caça furtiva"
+    },
+    {
+     "fact": "该长官在贝拉中央医院住院约一周后死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O dirigente morreu no Hospital Central da Beira, cerca de uma semana depois de ter sido internado."
+    },
+    {
+     "fact": "事件发生在索法拉省谢林戈马区马赞巴，位于戈龙戈萨国家公园缓冲区",
+     "evidence_field": "location",
+     "evidence_excerpt": "na localidade de Mazamba, distrito de Cheringoma, na zona tampão do Parque Nacional da Gorongosa, em Sofala"
+    },
+    {
+     "fact": "检方与地方当局正在调查事件确切情况，死亡原因尚无官方结论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "O Ministério Público e as autoridades locais estão a investigar as circunstâncias exactas do sucedido. ... Até ao momento, não há uma conclusão oficial sobre a causa exacta da morte."
+    }
+   ],
+   "uncertainties": [
+    "死亡确切原因尚无官方结论，调查仍在进行",
+    "护林员被指实施身体侵害及参与死亡，属指控性质，尚未经司法认定",
+    "该长官被指运输非法猎获肉类的说法来自当局，尚未获独立证实",
+    "目前仅单一来源报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_8d6d4fb4adcf3086",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}
