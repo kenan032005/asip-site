@@ -1,0 +1,158 @@
+{
+ "label": "S32db461d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "551c0fe7db52486e4555474cb9b02639ca47a330cda3eebcfafdd172650cf506",
+ "tokens": {
+  "input_tokens": 2532,
+  "output_tokens": 694,
+  "total_tokens": 3226
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "independent_source_count",
+    "marker": "single_source",
+    "field": "uncertainties",
+    "before": "[\"蒙德拉内关于起诉书存在严重违规、版本不一致及被扣留130天的说法为其本人指控，尚未获独立证实\", \"最高法院是否以“绕圈”方式拖延审判属蒙德拉内指控，有待核实\", \"抗议期间约7200人被拘留、411人死亡的数据来自早前平台数据，未在本文中交叉验证\"]",
+    "after": "[\"蒙德拉内关于起诉书存在严重违规、版本不一致及被扣留130天的说法为其本人指控，尚未获独立证实\", \"最高法院是否以“绕圈”方式拖延审判属蒙德拉内指控，有待核实\", \"抗议期间约7200人被拘留、411人死亡的数据来自早前平台数据，未在本文中交叉验证\", \"据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。\"]",
+    "rule_id": "SAFETY-CORR-D1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：蒙德拉内称其因选举后抗议被起诉一事“本应今天撤销”",
+   "summary_zh": "莫桑比克前总统候选人、Anamola党领袖韦南西奥·蒙德拉内表示，针对他参与选举后抗议的起诉因存在严重程序违规“本应今天撤销”，并指控最高法院以“绕圈”方式拖延审判。蒙德拉内面临包括煽动恐怖主义在内的五项指控，审判在最高法院刑事庭开始，庭审期间法院外有数十名支持者，警方部署严密。蒙德拉内还声称检方起诉书与最高法院送达的版本不同，并称检方扣留起诉书近130天。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院",
+    "raw_text": "Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "蒙德拉内称针对他的起诉因严重违规“本应今天撤销”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the indictment against him in connection with Mozambique’s post-election protests “should have fallen today” due to serious irregularities"
+    },
+    {
+     "fact": "蒙德拉内指控最高法院以“绕圈”方式拖延审判",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He further accused the Supreme Court of engaging in a “gymkhana” to keep the trial going"
+    },
+    {
+     "fact": "蒙德拉内面临包括煽动恐怖主义在内的五项指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "who faces five charges, including incitement to terrorism, in connection with the post-election protests"
+    },
+    {
+     "fact": "蒙德拉内声称检方起诉书与最高法院送达的版本不同",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "alleged that the indictment submitted in July 2025 by the Public Prosecutor’s Office was “different” from the version he had received from the Supreme Court"
+    },
+    {
+     "fact": "蒙德拉内指控检方扣留起诉书近130天",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "accused the PGR (Public Prosecutor’s Office) of failing to forward the same indictment to the Maputo City Court, “holding on to the case for almost 130 days”"
+    },
+    {
+     "fact": "审判在最高法院刑事庭由五名法官组成的合议庭进行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The trial is taking place in the Criminal Section of the Supreme Court before a panel of five Supreme Court judges"
+    },
+    {
+     "fact": "据早前数据，五个月抗议期间约7200人被拘留、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "around 7,200 people were detained during the five months of protests, which resulted in 411 deaths in clashes with the police"
+    }
+   ],
+   "uncertainties": [
+    "蒙德拉内关于起诉书存在严重违规、版本不一致及被扣留130天的说法为其本人指控，尚未获独立证实",
+    "最高法院是否以“绕圈”方式拖延审判属蒙德拉内指控，有待核实",
+    "抗议期间约7200人被拘留、411人死亡的数据来自早前平台数据，未在本文中交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "pt",
+   "title_zh": "莫桑比克：蒙德拉内称其因选举后抗议被起诉一事“本应今天撤销”",
+   "summary_zh": "莫桑比克前总统候选人、Anamola党领袖韦南西奥·蒙德拉内表示，针对他参与选举后抗议的起诉因存在严重程序违规“本应今天撤销”，并指控最高法院以“绕圈”方式拖延审判。蒙德拉内面临包括煽动恐怖主义在内的五项指控，审判在最高法院刑事庭开始，庭审期间法院外有数十名支持者，警方部署严密。蒙德拉内还声称检方起诉书与最高法院送达的版本不同，并称检方扣留起诉书近130天。",
+   "event_type": "political_instability",
+   "country_iso3": "MOZ",
+   "location": {
+    "country_iso3": "MOZ",
+    "admin1": null,
+    "city": "马普托",
+    "site": "最高法院",
+    "raw_text": "Supreme Court in Maputo"
+   },
+   "key_facts": [
+    {
+     "fact": "蒙德拉内称针对他的起诉因严重违规“本应今天撤销”",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the indictment against him in connection with Mozambique’s post-election protests “should have fallen today” due to serious irregularities"
+    },
+    {
+     "fact": "蒙德拉内指控最高法院以“绕圈”方式拖延审判",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "He further accused the Supreme Court of engaging in a “gymkhana” to keep the trial going"
+    },
+    {
+     "fact": "蒙德拉内面临包括煽动恐怖主义在内的五项指控",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "who faces five charges, including incitement to terrorism, in connection with the post-election protests"
+    },
+    {
+     "fact": "蒙德拉内声称检方起诉书与最高法院送达的版本不同",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "alleged that the indictment submitted in July 2025 by the Public Prosecutor’s Office was “different” from the version he had received from the Supreme Court"
+    },
+    {
+     "fact": "蒙德拉内指控检方扣留起诉书近130天",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "accused the PGR (Public Prosecutor’s Office) of failing to forward the same indictment to the Maputo City Court, “holding on to the case for almost 130 days”"
+    },
+    {
+     "fact": "审判在最高法院刑事庭由五名法官组成的合议庭进行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The trial is taking place in the Criminal Section of the Supreme Court before a panel of five Supreme Court judges"
+    },
+    {
+     "fact": "据早前数据，五个月抗议期间约7200人被拘留、411人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "around 7,200 people were detained during the five months of protests, which resulted in 411 deaths in clashes with the police"
+    }
+   ],
+   "uncertainties": [
+    "蒙德拉内关于起诉书存在严重违规、版本不一致及被扣留130天的说法为其本人指控，尚未获独立证实",
+    "最高法院是否以“绕圈”方式拖延审判属蒙德拉内指控，有待核实",
+    "抗议期间约7200人被拘留、411人死亡的数据来自早前平台数据，未在本文中交叉验证",
+    "据Club of Mozambique报道，目前仅获单一来源支持，尚缺乏交叉验证。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_16084dce32db461d",
+ "disease_event_id": null,
+ "country_code": "MZ"
+}

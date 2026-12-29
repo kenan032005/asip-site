@@ -1,0 +1,115 @@
+{
+ "label": "S0b230736",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "af2cc6f15318dbc98ab6bbd68f58d6c36810518bc0b940fbfebe575f12a3fa28",
+ "tokens": {
+  "input_tokens": 2344,
+  "output_tokens": 549,
+  "total_tokens": 2893
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得登革热疫情：交通部门动员参与防控",
+   "summary_zh": "面对登革热疫情，乍得交通、民航与国家气象部要求城市、城际、水运及湖运交通从业者立即执行新的卫生措施。当局要求每日清洁车辆和船只内部，清除可能积水的废弃物与容器，并在车站、旅行社及登船点周边定期开展卫生日活动。车辆消杀作业的具体指令将由该部与公共卫生和预防部协商后另行发布。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": null,
+    "raw_text": "Dans un communiqué diffusé à N'Djaména"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得交通部要求交通从业者立即执行新的卫生措施以应对登革热疫情",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des Transports, de l'Aviation civile et de la Météorologie nationale a enjoint l'ensemble des transporteurs urbains, interurbains, fluviaux et lacustres à appliquer sans délai de nouvelles mesures d'hygiène."
+    },
+    {
+     "fact": "当局要求每日清洁车辆和船只内部，清除可能积水的废弃物与容器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les autorités exigent un nettoyage quotidien de l'intérieur des véhicules et des embarcations pour en chasser tout déchet ou récipient susceptible de retenir de l'eau stagnante"
+    },
+    {
+     "fact": "车站、旅行社及登船点周边需定期组织卫生日活动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des journées de salubrité devront également être organisées régulièrement dans et autour des gares routières, des agences de voyage et des points d'embarquement."
+    },
+    {
+     "fact": "车辆消杀作业的具体指令将由交通部与公共卫生和预防部协商后另行发布",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Concernant les opérations de désinsectisation des véhicules, le ministère a indiqué qu'elles feront l'objet de directives ultérieures élaborées en concertation avec le ministère de la Santé publique et de la Prévention."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Alwihda Info）报道，尚缺乏交叉验证",
+    "车辆消杀作业的具体指令尚未发布，有待后续明确"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得登革热疫情：交通部门动员参与防控",
+   "summary_zh": "面对登革热疫情，乍得交通、民航与国家气象部要求城市、城际、水运及湖运交通从业者立即执行新的卫生措施。当局要求每日清洁车辆和船只内部，清除可能积水的废弃物与容器，并在车站、旅行社及登船点周边定期开展卫生日活动。车辆消杀作业的具体指令将由该部与公共卫生和预防部协商后另行发布。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": "恩贾梅纳",
+    "site": null,
+    "raw_text": "Dans un communiqué diffusé à N'Djaména"
+   },
+   "key_facts": [
+    {
+     "fact": "乍得交通部要求交通从业者立即执行新的卫生措施以应对登革热疫情",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des Transports, de l'Aviation civile et de la Météorologie nationale a enjoint l'ensemble des transporteurs urbains, interurbains, fluviaux et lacustres à appliquer sans délai de nouvelles mesures d'hygiène."
+    },
+    {
+     "fact": "当局要求每日清洁车辆和船只内部，清除可能积水的废弃物与容器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "les autorités exigent un nettoyage quotidien de l'intérieur des véhicules et des embarcations pour en chasser tout déchet ou récipient susceptible de retenir de l'eau stagnante"
+    },
+    {
+     "fact": "车站、旅行社及登船点周边需定期组织卫生日活动",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des journées de salubrité devront également être organisées régulièrement dans et autour des gares routières, des agences de voyage et des points d'embarquement."
+    },
+    {
+     "fact": "车辆消杀作业的具体指令将由交通部与公共卫生和预防部协商后另行发布",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Concernant les opérations de désinsectisation des véhicules, le ministère a indiqué qu'elles feront l'objet de directives ultérieures élaborées en concertation avec le ministère de la Santé publique et de la Prévention."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Alwihda Info）报道，尚缺乏交叉验证",
+    "车辆消杀作业的具体指令尚未发布，有待后续明确"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_cd16b13d0b230736",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
