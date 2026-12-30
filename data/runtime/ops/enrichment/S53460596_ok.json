@@ -1,0 +1,107 @@
+{
+ "label": "S53460596",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "52f51570e512f4ba6b9de66a4dbe8659da4ae01c3ad642a66fd65da3e60610bb",
+ "tokens": {
+  "input_tokens": 1981,
+  "output_tokens": 301,
+  "total_tokens": 2282
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "巴马科大巴扎发生火灾，据称43家商铺被烧毁",
+   "summary_zh": "据Sahelien报道，巴马科大巴扎发生火灾，标题称有43家商铺被烧毁。该报道为单一来源，正文内容不完整，具体损失与起火原因尚未获确认。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": "巴马科",
+    "site": "大巴扎",
+    "raw_text": "grand marché de Bamako"
+   },
+   "key_facts": [
+    {
+     "fact": "巴马科大巴扎发生火灾",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Incendie au grand marché de Bamako"
+    },
+    {
+     "fact": "报道称43家商铺被烧毁",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "« 43 boutiques parties en fumée »"
+    },
+    {
+     "fact": "该报道由Sahelien发布，日期为2026年11月11日",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "11 novembre 2026\nPar   Sahelien.com"
+    }
+   ],
+   "uncertainties": [
+    "商铺数量43家为报道标题所述，尚未获独立来源证实",
+    "起火原因与人员伤亡情况未在正文中说明",
+    "目前仅有一个来源（Sahelien），缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 55
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "巴马科大巴扎发生火灾，据称43家商铺被烧毁",
+   "summary_zh": "据Sahelien报道，巴马科大巴扎发生火灾，标题称有43家商铺被烧毁。该报道为单一来源，正文内容不完整，具体损失与起火原因尚未获确认。",
+   "event_type": "infrastructure_incident",
+   "country_iso3": "MLI",
+   "location": {
+    "country_iso3": "MLI",
+    "admin1": null,
+    "city": "巴马科",
+    "site": "大巴扎",
+    "raw_text": "grand marché de Bamako"
+   },
+   "key_facts": [
+    {
+     "fact": "巴马科大巴扎发生火灾",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "Incendie au grand marché de Bamako"
+    },
+    {
+     "fact": "报道称43家商铺被烧毁",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "« 43 boutiques parties en fumée »"
+    },
+    {
+     "fact": "该报道由Sahelien发布，日期为2026年11月11日",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "11 novembre 2026\nPar   Sahelien.com"
+    }
+   ],
+   "uncertainties": [
+    "商铺数量43家为报道标题所述，尚未获独立来源证实",
+    "起火原因与人员伤亡情况未在正文中说明",
+    "目前仅有一个来源（Sahelien），缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 55
+  }
+ },
+ "event_id": "EVT_0569612a53460596",
+ "disease_event_id": null,
+ "country_code": "NE"
+}

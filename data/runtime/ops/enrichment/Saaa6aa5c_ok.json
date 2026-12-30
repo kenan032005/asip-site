@@ -1,0 +1,115 @@
+{
+ "label": "Saaa6aa5c",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "681c6f75cb52498af74b4f0e8193a662f8d4eddb9d376d89db01fbcd0b4e7881",
+ "tokens": {
+  "input_tokens": 2149,
+  "output_tokens": 559,
+  "total_tokens": 2708
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "乍得登革热疫情：交通部门呼吁运输业者加强卫生措施",
+   "summary_zh": "乍得交通、民航与国家气象部于2026年11月17日发布公告，呼吁城市、城际、内河及湖泊运输业者加强卫生措施以应对登革热。该部门要求每日清洁车辆和船只、清除垃圾并消除可能积水的容器，并在车站、旅行社和登船点组织卫生日。车辆灭虫行动将另行发布指令，并与公共卫生和预防部协商制定。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "乍得交通、民航与国家气象部发布公告，呼吁运输业者加强卫生措施以应对登革热",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des Transports, de l’Aviation civile et de la Météorologie nationale a appelé, dans un communiqué publié ce mardi 17 novembre 2026, les transporteurs urbains, interurbains, fluviaux et lacustres à renforcer les mesures d’hygiène dans le cadre de la lutte contre la dengue."
+    },
+    {
+     "fact": "该部门要求每日清洁车辆和船只、清除垃圾并消除可能积水的容器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le département ministériel insiste notamment sur le nettoyage quotidien des véhicules et des embarcations, l’élimination des déchets ainsi que la suppression des récipients susceptibles de retenir de l’eau."
+    },
+    {
+     "fact": "要求在车站、旅行社和登船点组织卫生日",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Il demande également l’organisation de journées de salubrité dans les gares routières, les agences de voyage et les points d’embarquement."
+    },
+    {
+     "fact": "车辆灭虫行动将另行发布指令，并与公共卫生和预防部协商制定",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des transports précise que les opérations de désinsectisation des véhicules feront l’objet de directives ultérieures, élaborées en concertation avec le ministère de la Santé publique et de la Prévention."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Le Pays Tchad），尚缺乏交叉验证",
+    "车辆灭虫行动的具体指令尚未发布"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "乍得登革热疫情：交通部门呼吁运输业者加强卫生措施",
+   "summary_zh": "乍得交通、民航与国家气象部于2026年11月17日发布公告，呼吁城市、城际、内河及湖泊运输业者加强卫生措施以应对登革热。该部门要求每日清洁车辆和船只、清除垃圾并消除可能积水的容器，并在车站、旅行社和登船点组织卫生日。车辆灭虫行动将另行发布指令，并与公共卫生和预防部协商制定。",
+   "event_type": "other_security",
+   "country_iso3": "TCD",
+   "location": {
+    "country_iso3": "TCD",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": ""
+   },
+   "key_facts": [
+    {
+     "fact": "乍得交通、民航与国家气象部发布公告，呼吁运输业者加强卫生措施以应对登革热",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des Transports, de l’Aviation civile et de la Météorologie nationale a appelé, dans un communiqué publié ce mardi 17 novembre 2026, les transporteurs urbains, interurbains, fluviaux et lacustres à renforcer les mesures d’hygiène dans le cadre de la lutte contre la dengue."
+    },
+    {
+     "fact": "该部门要求每日清洁车辆和船只、清除垃圾并消除可能积水的容器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le département ministériel insiste notamment sur le nettoyage quotidien des véhicules et des embarcations, l’élimination des déchets ainsi que la suppression des récipients susceptibles de retenir de l’eau."
+    },
+    {
+     "fact": "要求在车站、旅行社和登船点组织卫生日",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Il demande également l’organisation de journées de salubrité dans les gares routières, les agences de voyage et les points d’embarquement."
+    },
+    {
+     "fact": "车辆灭虫行动将另行发布指令，并与公共卫生和预防部协商制定",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le ministère des transports précise que les opérations de désinsectisation des véhicules feront l’objet de directives ultérieures, élaborées en concertation avec le ministère de la Santé publique et de la Prévention."
+    }
+   ],
+   "uncertainties": [
+    "目前仅有一个来源（Le Pays Tchad），尚缺乏交叉验证",
+    "车辆灭虫行动的具体指令尚未发布"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 75
+  }
+ },
+ "event_id": "EVT_717d7a96aaa6aa5c",
+ "disease_event_id": null,
+ "country_code": "TD"
+}
