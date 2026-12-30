@@ -1,0 +1,115 @@
+{
+ "label": "Sa0f1d231",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "9d2d0a76ad9eb9406d1232bed8df15b1b26b2236e61607f11ca180d9d1cba6b6",
+ "tokens": {
+  "input_tokens": 2135,
+  "output_tokens": 472,
+  "total_tokens": 2607
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "YPP总统候选人谴责针对奥比与宽夸索车队的袭击",
+   "summary_zh": "青年进步党（YPP）总统候选人彼得·阿加达谴责针对尼日利亚民主党大会总统候选人彼得·奥比及其竞选搭档拉比乌·宽夸索参议员车队的袭击。他警告称，政治暴力日益加剧可能使尼日利亚人、尤其是专业人士退出民主进程。阿加达在阿布贾发布竞选纲领时表示，针对政治车队的袭击、竞选横幅和广告牌被毁以及对立阵营支持者之间的冲突，正使2027年大选前的政治氛围日益敌对。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "YPP总统候选人彼得·阿加达谴责针对奥比与宽夸索车队的袭击",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "YPP presidential candidate condemns attacks on Obi, Kwankwaso"
+    },
+    {
+     "fact": "阿加达警告政治暴力可能使尼日利亚人尤其是专业人士退出民主进程",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "warning that the growing political violence could discourage Nigerians, particularly professionals, from participating in the democratic process"
+    },
+    {
+     "fact": "阿加达称针对政治车队的袭击、竞选横幅和广告牌被毁及支持者冲突正使政治氛围日益敌对",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "attacks on political convoys, destruction of campaign banners and billboards, and clashes among supporters of rival political groups were creating an increasingly hostile political atmosphere ahead of the 2027 general elections"
+    },
+    {
+     "fact": "阿加达于周二在阿布贾发布竞选纲领时发表上述言论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "spoke on Tuesday at the unveiling of his manifesto in Abuja"
+    }
+   ],
+   "uncertainties": [
+    "袭击事件的具体细节、责任方及伤亡情况未在文中说明",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "YPP总统候选人谴责针对奥比与宽夸索车队的袭击",
+   "summary_zh": "青年进步党（YPP）总统候选人彼得·阿加达谴责针对尼日利亚民主党大会总统候选人彼得·奥比及其竞选搭档拉比乌·宽夸索参议员车队的袭击。他警告称，政治暴力日益加剧可能使尼日利亚人、尤其是专业人士退出民主进程。阿加达在阿布贾发布竞选纲领时表示，针对政治车队的袭击、竞选横幅和广告牌被毁以及对立阵营支持者之间的冲突，正使2027年大选前的政治氛围日益敌对。",
+   "event_type": "civil_unrest",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": null,
+    "raw_text": "Abuja"
+   },
+   "key_facts": [
+    {
+     "fact": "YPP总统候选人彼得·阿加达谴责针对奥比与宽夸索车队的袭击",
+     "evidence_field": "title_original",
+     "evidence_excerpt": "YPP presidential candidate condemns attacks on Obi, Kwankwaso"
+    },
+    {
+     "fact": "阿加达警告政治暴力可能使尼日利亚人尤其是专业人士退出民主进程",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "warning that the growing political violence could discourage Nigerians, particularly professionals, from participating in the democratic process"
+    },
+    {
+     "fact": "阿加达称针对政治车队的袭击、竞选横幅和广告牌被毁及支持者冲突正使政治氛围日益敌对",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "attacks on political convoys, destruction of campaign banners and billboards, and clashes among supporters of rival political groups were creating an increasingly hostile political atmosphere ahead of the 2027 general elections"
+    },
+    {
+     "fact": "阿加达于周二在阿布贾发布竞选纲领时发表上述言论",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "spoke on Tuesday at the unveiling of his manifesto in Abuja"
+    }
+   ],
+   "uncertainties": [
+    "袭击事件的具体细节、责任方及伤亡情况未在文中说明",
+    "目前仅单一来源（Punch）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_3f328589a0f1d231",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

@@ -1,0 +1,125 @@
+{
+ "label": "Sd146571e",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "8840d8858f257f8fb85ebe68c68b302cce36531c77cd853ac0e13218eadda34c",
+ "tokens": {
+  "input_tokens": 2550,
+  "output_tokens": 534,
+  "total_tokens": 3084
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚独立国家选举委员会警告勿发布非官方选举结果",
+   "summary_zh": "尼日利亚独立国家选举委员会（INEC）在阿布贾举行的利益相关方圆桌会议上表示，独立选举结果统计必须补充而非取代其法定计票程序，非官方预测或私人汇总数据不得作为官方宣布的选举结果传播。会议还讨论了人工智能驱动的虚假信息、选举相关暴力等问题，有发言者援引报告称大选后60天内全国记录126人死亡。该报道为单一来源。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "利益相关方圆桌会议",
+    "raw_text": "Abuja at a stakeholder roundtable organised by Yiaga Africa"
+   },
+   "key_facts": [
+    {
+     "fact": "INEC表示独立选举结果统计必须补充而非取代其法定计票程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Independent National Electoral Commission (INEC) says independent election results tabulation must complement, not replace, its statutory collation process ahead of the 2027 general elections."
+    },
+    {
+     "fact": "INEC主席在阿布贾举行的利益相关方圆桌会议上作出上述表态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "INEC Chairman, Prof. Joash Amupitan, stated this on Tuesday in Abuja at a stakeholder roundtable organised by Yiaga Africa"
+    },
+    {
+     "fact": "INEC称非官方预测或私人汇总数据不得作为官方宣布的选举结果传播",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "nor should unofficial projections or privately aggregated figures be communicated as officially declared election results"
+    },
+    {
+     "fact": "INEC表示正在加强BVAS、IReV和验证检查以提升选举结果可追溯性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "INEC was strengthening the Bimodal Voter Accreditation System (BVAS), the INEC Result Viewing Portal (IReV) and validation checks"
+    },
+    {
+     "fact": "有发言者援引报告称大选后60天内全国记录126人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "citing a report of 126 deaths recorded across the country within 60 days of the general election"
+    }
+   ],
+   "uncertainties": [
+    "该报道为单一来源，尚缺乏交叉验证",
+    "关于大选后60天内126人死亡的数据系发言者援引的报告，尚未获独立确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚独立国家选举委员会警告勿发布非官方选举结果",
+   "summary_zh": "尼日利亚独立国家选举委员会（INEC）在阿布贾举行的利益相关方圆桌会议上表示，独立选举结果统计必须补充而非取代其法定计票程序，非官方预测或私人汇总数据不得作为官方宣布的选举结果传播。会议还讨论了人工智能驱动的虚假信息、选举相关暴力等问题，有发言者援引报告称大选后60天内全国记录126人死亡。该报道为单一来源。",
+   "event_type": "political_instability",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": null,
+    "city": "阿布贾",
+    "site": "利益相关方圆桌会议",
+    "raw_text": "Abuja at a stakeholder roundtable organised by Yiaga Africa"
+   },
+   "key_facts": [
+    {
+     "fact": "INEC表示独立选举结果统计必须补充而非取代其法定计票程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The Independent National Electoral Commission (INEC) says independent election results tabulation must complement, not replace, its statutory collation process ahead of the 2027 general elections."
+    },
+    {
+     "fact": "INEC主席在阿布贾举行的利益相关方圆桌会议上作出上述表态",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "INEC Chairman, Prof. Joash Amupitan, stated this on Tuesday in Abuja at a stakeholder roundtable organised by Yiaga Africa"
+    },
+    {
+     "fact": "INEC称非官方预测或私人汇总数据不得作为官方宣布的选举结果传播",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "nor should unofficial projections or privately aggregated figures be communicated as officially declared election results"
+    },
+    {
+     "fact": "INEC表示正在加强BVAS、IReV和验证检查以提升选举结果可追溯性",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "INEC was strengthening the Bimodal Voter Accreditation System (BVAS), the INEC Result Viewing Portal (IReV) and validation checks"
+    },
+    {
+     "fact": "有发言者援引报告称大选后60天内全国记录126人死亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "citing a report of 126 deaths recorded across the country within 60 days of the general election"
+    }
+   ],
+   "uncertainties": [
+    "该报道为单一来源，尚缺乏交叉验证",
+    "关于大选后60天内126人死亡的数据系发言者援引的报告，尚未获独立确认"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_32755bb8d146571e",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
