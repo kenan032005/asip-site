@@ -1,0 +1,128 @@
+{
+ "label": "Safc53ce9",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "414f73ea95dc91ea62e6b80df0a687a600e681a28c3d1fd7894e22d20ba49d93",
+ "tokens": {
+  "input_tokens": 2884,
+  "output_tokens": 567,
+  "total_tokens": 3451
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"报道未提供具体案件数量、涉案人数或判决细节\", \"报道未说明具体发生地点或时间\", \"报道为单一来源（Fraternité）\"]",
+    "after": "[\"报道未提供具体案件数量、涉案人数或判决细节\", \"报道未说明具体发生地点或时间\", \"报道为单一来源（Fraternité）\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁性犯罪案件致数千人入狱，刑罚严厉",
+   "summary_zh": "贝宁国家妇女研究所（INF）在2021年至2026年间登记了数千起与性别相关的投诉，并有多人因强奸、性骚扰、性侵犯及女性生殖器切割等罪行被判入狱。报道介绍了贝宁2021年12月11日关于惩处性别相关犯罪和保护妇女的法律条款及相应刑罚。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "République du Bénin"
+   },
+   "key_facts": [
+    {
+     "fact": "2021年至2026年间，贝宁国家妇女研究所登记了数千起投诉并作出司法裁决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Entre 2021 et 2026, des milliers de plaintes ont été enregistrées par l’INF et des décisions de justice ont été rendues."
+    },
+    {
+     "fact": "贝宁有多人因强奸、性骚扰、性侵犯或女性生殖器切割等性别相关罪行入狱",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des béninois croupissent en prison pour diverses infractions liées au sexe. Si pour certains c’est du viol, pour d’autres, c’est le harcèlement sexuel, l’agression sexuelle ou, les mutilations génitales féminines."
+    },
+    {
+     "fact": "贝宁2021年12月11日法律对性别相关犯罪规定了严厉刑罚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la loi 2021 du 11 décembre 2021 portant dispositions spéciales de répression des infractions commises à raison du sexe des personnes et de protection de la femme en République du Bénin"
+    },
+    {
+     "fact": "女性生殖器切割可被判处6个月至3年监禁及10万至200万非洲法郎罚款，针对未成年人则为3至5年监禁及50万至300万非洲法郎罚款",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "est puni d’un emprisonnement de six (06) mois à trois (03) ans et d’une amende de cent mille (100 000) francs CFA à deux millions de (2000 000) de francs CFA"
+    }
+   ],
+   "uncertainties": [
+    "报道未提供具体案件数量、涉案人数或判决细节",
+    "报道未说明具体发生地点或时间",
+    "报道为单一来源（Fraternité）"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 70
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "贝宁性犯罪案件致数千人入狱，刑罚严厉",
+   "summary_zh": "贝宁国家妇女研究所（INF）在2021年至2026年间登记了数千起与性别相关的投诉，并有多人因强奸、性骚扰、性侵犯及女性生殖器切割等罪行被判入狱。报道介绍了贝宁2021年12月11日关于惩处性别相关犯罪和保护妇女的法律条款及相应刑罚。",
+   "event_type": "other_security",
+   "country_iso3": "BEN",
+   "location": {
+    "country_iso3": "BEN",
+    "admin1": null,
+    "city": null,
+    "site": null,
+    "raw_text": "République du Bénin"
+   },
+   "key_facts": [
+    {
+     "fact": "2021年至2026年间，贝宁国家妇女研究所登记了数千起投诉并作出司法裁决",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Entre 2021 et 2026, des milliers de plaintes ont été enregistrées par l’INF et des décisions de justice ont été rendues."
+    },
+    {
+     "fact": "贝宁有多人因强奸、性骚扰、性侵犯或女性生殖器切割等性别相关罪行入狱",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des béninois croupissent en prison pour diverses infractions liées au sexe. Si pour certains c’est du viol, pour d’autres, c’est le harcèlement sexuel, l’agression sexuelle ou, les mutilations génitales féminines."
+    },
+    {
+     "fact": "贝宁2021年12月11日法律对性别相关犯罪规定了严厉刑罚",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "la loi 2021 du 11 décembre 2021 portant dispositions spéciales de répression des infractions commises à raison du sexe des personnes et de protection de la femme en République du Bénin"
+    },
+    {
+     "fact": "女性生殖器切割可被判处6个月至3年监禁及10万至200万非洲法郎罚款，针对未成年人则为3至5年监禁及50万至300万非洲法郎罚款",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "est puni d’un emprisonnement de six (06) mois à trois (03) ans et d’une amende de cent mille (100 000) francs CFA à deux millions de (2000 000) de francs CFA"
+    }
+   ],
+   "uncertainties": [
+    "报道未提供具体案件数量、涉案人数或判决细节",
+    "报道未说明具体发生地点或时间",
+    "报道为单一来源（Fraternité）",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 70
+  }
+ },
+ "event_id": "EVT_951ad192afc53ce9",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
