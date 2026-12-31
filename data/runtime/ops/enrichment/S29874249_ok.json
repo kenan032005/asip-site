@@ -1,0 +1,148 @@
+{
+ "label": "S29874249",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "598c06fa3a3b6194120c7d874a083a3f4968f5b760c5e5b15fe7b1a95003d9b1",
+ "tokens": {
+  "input_tokens": 2428,
+  "output_tokens": 643,
+  "total_tokens": 3071
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "alleged_claimed",
+    "field": "uncertainties",
+    "before": "[\"袭击的具体经过和伤亡人数尚未公布\", \"将袭击归因于武装组织Lakurawa的说法来自社交媒体信息，尚未证实\", \"目前仅有一个来源（RFI）报道，尚缺乏交叉验证\"]",
+    "after": "[\"袭击的具体经过和伤亡人数尚未公布\", \"将袭击归因于武装组织Lakurawa的说法来自社交媒体信息，尚未证实\", \"目前仅有一个来源（RFI）报道，尚缺乏交叉验证\", \"据称，尚未获得独立证实。\"]",
+    "rule_id": "SAFETY-CORR-A1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔西南部多索地区发生新的袭击",
+   "summary_zh": "据RFI报道，尼日尔西南部多索地区迪翁杜省上周发生袭击，尼日尔国家通讯社称有四个村庄成为目标，但未说明袭击经过和伤亡情况。多索地区州长称袭击由“本地子弟”实施并呼吁其放下武器，社交媒体上的慰问信息则将暴力归因于武装组织Lakurawa。目前尚无官方伤亡统计，相关说法尚未获得交叉验证。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "多索地区",
+    "city": null,
+    "site": "迪翁杜省",
+    "raw_text": "département de Dioundou, dans la région de Dosso, dans le sud-ouest du pays"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔西南部多索地区迪翁杜省上周发生袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au Niger, une attaque a eu lieu la semaine dernière dans le département de Dioundou, dans la région de Dosso, dans le sud-ouest du pays."
+    },
+    {
+     "fact": "目前尚无官方伤亡统计公布",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Pour l'instant, aucun bilan officiel n'a été communiqué."
+    },
+    {
+     "fact": "尼日尔国家通讯社称有四个村庄成为袭击目标，但未说明袭击经过和伤亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le média d'État nigérien cite quatre villages ciblés, sans précisions sur les circonstances des attaques, ni sur leur bilan."
+    },
+    {
+     "fact": "多索地区州长称袭击由“本地子弟”实施并呼吁其放下武器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces attaques, selon le gouverneur, ont été menées par des « enfants du terroir », qu'il appelle à déposer les armes."
+    },
+    {
+     "fact": "社交媒体慰问信息将暴力归因于武装组织Lakurawa",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des messages de condoléances, publiés sur les réseaux sociaux, attribuent ces violences au groupe armé Lakurawa."
+    },
+    {
+     "fact": "上周蒂拉贝里地区也发生袭击，蒂利姆村民在前往泰拉集市途中遭伏击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La semaine dernière a aussi été marquée par une attaque dans la région de Tillabéry. Des villageois de Tillim sont tombés dans une embuscade alors qu'ils se rendaient à la foire hebdomadaire de Tera"
+    }
+   ],
+   "uncertainties": [
+    "袭击的具体经过和伤亡人数尚未公布",
+    "将袭击归因于武装组织Lakurawa的说法来自社交媒体信息，尚未证实",
+    "目前仅有一个来源（RFI）报道，尚缺乏交叉验证"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "尼日尔西南部多索地区发生新的袭击",
+   "summary_zh": "据RFI报道，尼日尔西南部多索地区迪翁杜省上周发生袭击，尼日尔国家通讯社称有四个村庄成为目标，但未说明袭击经过和伤亡情况。多索地区州长称袭击由“本地子弟”实施并呼吁其放下武器，社交媒体上的慰问信息则将暴力归因于武装组织Lakurawa。目前尚无官方伤亡统计，相关说法尚未获得交叉验证。",
+   "event_type": "other_security",
+   "country_iso3": "NER",
+   "location": {
+    "country_iso3": "NER",
+    "admin1": "多索地区",
+    "city": null,
+    "site": "迪翁杜省",
+    "raw_text": "département de Dioundou, dans la région de Dosso, dans le sud-ouest du pays"
+   },
+   "key_facts": [
+    {
+     "fact": "尼日尔西南部多索地区迪翁杜省上周发生袭击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Au Niger, une attaque a eu lieu la semaine dernière dans le département de Dioundou, dans la région de Dosso, dans le sud-ouest du pays."
+    },
+    {
+     "fact": "目前尚无官方伤亡统计公布",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Pour l'instant, aucun bilan officiel n'a été communiqué."
+    },
+    {
+     "fact": "尼日尔国家通讯社称有四个村庄成为袭击目标，但未说明袭击经过和伤亡",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le média d'État nigérien cite quatre villages ciblés, sans précisions sur les circonstances des attaques, ni sur leur bilan."
+    },
+    {
+     "fact": "多索地区州长称袭击由“本地子弟”实施并呼吁其放下武器",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Ces attaques, selon le gouverneur, ont été menées par des « enfants du terroir », qu'il appelle à déposer les armes."
+    },
+    {
+     "fact": "社交媒体慰问信息将暴力归因于武装组织Lakurawa",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Des messages de condoléances, publiés sur les réseaux sociaux, attribuent ces violences au groupe armé Lakurawa."
+    },
+    {
+     "fact": "上周蒂拉贝里地区也发生袭击，蒂利姆村民在前往泰拉集市途中遭伏击",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "La semaine dernière a aussi été marquée par une attaque dans la région de Tillabéry. Des villageois de Tillim sont tombés dans une embuscade alors qu'ils se rendaient à la foire hebdomadaire de Tera"
+    }
+   ],
+   "uncertainties": [
+    "袭击的具体经过和伤亡人数尚未公布",
+    "将袭击归因于武装组织Lakurawa的说法来自社交媒体信息，尚未证实",
+    "目前仅有一个来源（RFI）报道，尚缺乏交叉验证",
+    "据称，尚未获得独立证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_000a9d0629874249",
+ "disease_event_id": null,
+ "country_code": "NE"
+}

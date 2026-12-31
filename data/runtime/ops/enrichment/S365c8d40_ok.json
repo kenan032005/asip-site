@@ -1,0 +1,125 @@
+{
+ "label": "S365c8d40",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "5c40847e9e4a66f96fcf81ae7b9134dc3d08477d507803d809538deec1ced66b",
+ "tokens": {
+  "input_tokens": 2664,
+  "output_tokens": 641,
+  "total_tokens": 3305
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "fr",
+   "title_zh": "塞内加尔：Balla Gaye 2 呼吁释放自6月起被羁押的 Liss Ndiago",
+   "summary_zh": "塞内加尔摔跤手 Balla Gaye 2 于11月17日在济金绍尔公开呼吁共和国检察官对因涉毒品程序被羁押的摔跤手 Liss Ndiago 从宽处理并予以释放。Liss Ndiago 自6月17日起被羁押，被指涉嫌犯罪团伙及毒品贩运，但他本人否认参与贩运，称自己只是消费者。该报道为单一来源。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "SEN",
+   "location": {
+    "country_iso3": "SEN",
+    "admin1": "济金绍尔",
+    "city": "济金绍尔",
+    "site": "Aline Sitoé Diatta 体育场",
+    "raw_text": "Ziguinchor, stade Aline Sitoé Diatta"
+   },
+   "key_facts": [
+    {
+     "fact": "Balla Gaye 2 呼吁共和国检察官对 Liss Ndiago 从宽处理并释放",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Balla Gaye 2 a demandé au procureur de la République de faire preuve de clémence envers le lutteur Liss Ndiago, détenu depuis juin dans une procédure liée à des stupéfiants."
+    },
+    {
+     "fact": "该呼吁于11月17日在济金绍尔 Aline Sitoé Diatta 体育场公开作出",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’ancien roi des arènes s’est exprimé mardi 17 novembre, lors de son open press au stade Aline Sitoé Diatta de Ziguinchor."
+    },
+    {
+     "fact": "Liss Ndiago 自6月17日起被羁押，涉及毒品相关程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 17 juin, le juge du deuxième cabinet d’instruction du tribunal de grande instance de Pikine-Guédiawaye l’avait placé sous mandat de dépôt pour association de malfaiteurs et trafic présumé de stupéfiants."
+    },
+    {
+     "fact": "Liss Ndiago 否认参与贩运，自称是消费者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le lutteur avait contesté toute implication dans un trafic et s’était présenté comme un consommateur."
+    },
+    {
+     "fact": "Balla Gaye 2 与 Ada Fass 的比赛定于11月29日在达喀尔举行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Balla Gaye 2 doit affronter Ada Fass le 29 novembre à Dakar."
+    }
+   ],
+   "uncertainties": [
+    "Liss Ndiago 涉毒品贩运的指控尚未经审判证实，其本人否认相关指控",
+    "该报道为单一来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  },
+  "corrected_output": {
+   "source_language": "fr",
+   "title_zh": "塞内加尔：Balla Gaye 2 呼吁释放自6月起被羁押的 Liss Ndiago",
+   "summary_zh": "塞内加尔摔跤手 Balla Gaye 2 于11月17日在济金绍尔公开呼吁共和国检察官对因涉毒品程序被羁押的摔跤手 Liss Ndiago 从宽处理并予以释放。Liss Ndiago 自6月17日起被羁押，被指涉嫌犯罪团伙及毒品贩运，但他本人否认参与贩运，称自己只是消费者。该报道为单一来源。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "SEN",
+   "location": {
+    "country_iso3": "SEN",
+    "admin1": "济金绍尔",
+    "city": "济金绍尔",
+    "site": "Aline Sitoé Diatta 体育场",
+    "raw_text": "Ziguinchor, stade Aline Sitoé Diatta"
+   },
+   "key_facts": [
+    {
+     "fact": "Balla Gaye 2 呼吁共和国检察官对 Liss Ndiago 从宽处理并释放",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Balla Gaye 2 a demandé au procureur de la République de faire preuve de clémence envers le lutteur Liss Ndiago, détenu depuis juin dans une procédure liée à des stupéfiants."
+    },
+    {
+     "fact": "该呼吁于11月17日在济金绍尔 Aline Sitoé Diatta 体育场公开作出",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "L’ancien roi des arènes s’est exprimé mardi 17 novembre, lors de son open press au stade Aline Sitoé Diatta de Ziguinchor."
+    },
+    {
+     "fact": "Liss Ndiago 自6月17日起被羁押，涉及毒品相关程序",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Le 17 juin, le juge du deuxième cabinet d’instruction du tribunal de grande instance de Pikine-Guédiawaye l’avait placé sous mandat de dépôt pour association de malfaiteurs et trafic présumé de stupéfiants."
+    },
+    {
+     "fact": "Liss Ndiago 否认参与贩运，自称是消费者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "le lutteur avait contesté toute implication dans un trafic et s’était présenté comme un consommateur."
+    },
+    {
+     "fact": "Balla Gaye 2 与 Ada Fass 的比赛定于11月29日在达喀尔举行",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Balla Gaye 2 doit affronter Ada Fass le 29 novembre à Dakar."
+    }
+   ],
+   "uncertainties": [
+    "Liss Ndiago 涉毒品贩运的指控尚未经审判证实，其本人否认相关指控",
+    "该报道为单一来源，尚缺乏交叉验证"
+   ],
+   "security_relevance": "indirect",
+   "classification_confidence": 72
+  }
+ },
+ "event_id": "EVT_d3059a29365c8d40",
+ "disease_event_id": null,
+ "country_code": "BJ"
+}
