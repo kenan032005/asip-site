@@ -1,0 +1,128 @@
+{
+ "label": "Sffc7d87d",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "12a42f6f42bb7b364567cb0d02f457d534e6c72e0e4b12b214e02bcd1b761523",
+ "tokens": {
+  "input_tokens": 2123,
+  "output_tokens": 494,
+  "total_tokens": 2617
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "FAIL",
+  "corrections": [
+   {
+    "fact_id": "<text>",
+    "marker": "unconfirmed",
+    "field": "uncertainties",
+    "before": "[\"相关绑架、杀害及策划情节均为警方指控，尚未经司法确认\", \"目前仅有一个来源（Punch）报道，尚缺乏交叉验证\", \"案件细节来自卡诺州警方声明，独立核实有限\"]",
+    "after": "[\"相关绑架、杀害及策划情节均为警方指控，尚未经司法确认\", \"目前仅有一个来源（Punch）报道，尚缺乏交叉验证\", \"案件细节来自卡诺州警方声明，独立核实有限\", \"相关情况尚未证实。\"]",
+    "rule_id": "SAFETY-CORR-B1",
+    "numeric_anchor": null
+   }
+  ],
+  "post_status": "PASS",
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚卡诺一名女子被指策划杀害同夫妻子四名子女以争夺遗产",
+   "summary_zh": "尼日利亚卡诺州警方称，一名20岁女子及其他三人因涉嫌绑架并杀害一名14岁男孩被捕。据称，嫌疑人策划杀害该女子丈夫与另一名妻子所生的四名子女，以便让其独子成为丈夫财产的唯一继承人。警方表示，受害者母亲于2026年4月29日报案称其子失踪，男孩据称在九天前被一名嫌疑人诱骗。目前该案为单一来源报道，相关指控尚未经司法确认。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "卡诺州",
+    "city": "卡诺",
+    "site": null,
+    "raw_text": "Kano, Kano State, Nigeria"
+   },
+   "key_facts": [
+    {
+     "fact": "一名20岁女子及另外三人因涉嫌绑架并杀害一名14岁男孩在卡诺被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 20-year-old woman and three others have been arrested over the alleged abduction and killing of a 14-year-old boy in Kano"
+    },
+    {
+     "fact": "警方称嫌疑人被指策划杀害同夫妻子的四名子女，以让其独子成为唯一继承人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the suspects allegedly planned to eliminate all four children of the woman’s co-wife so that her son would become the sole heir to his father’s properties"
+    },
+    {
+     "fact": "受害者母亲于2026年4月29日报案称其子失踪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the victim’s mother reported his disappearance on April 29, 2026"
+    },
+    {
+     "fact": "男孩据称在九天前被一名嫌疑人诱骗",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The boy, identified as Mahmoud Auwal, 14, was allegedly lured by one of the suspects nine days earlier"
+    }
+   ],
+   "uncertainties": [
+    "相关绑架、杀害及策划情节均为警方指控，尚未经司法确认",
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "案件细节来自卡诺州警方声明，独立核实有限"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚卡诺一名女子被指策划杀害同夫妻子四名子女以争夺遗产",
+   "summary_zh": "尼日利亚卡诺州警方称，一名20岁女子及其他三人因涉嫌绑架并杀害一名14岁男孩被捕。据称，嫌疑人策划杀害该女子丈夫与另一名妻子所生的四名子女，以便让其独子成为丈夫财产的唯一继承人。警方表示，受害者母亲于2026年4月29日报案称其子失踪，男孩据称在九天前被一名嫌疑人诱骗。目前该案为单一来源报道，相关指控尚未经司法确认。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "NGA",
+    "admin1": "卡诺州",
+    "city": "卡诺",
+    "site": null,
+    "raw_text": "Kano, Kano State, Nigeria"
+   },
+   "key_facts": [
+    {
+     "fact": "一名20岁女子及另外三人因涉嫌绑架并杀害一名14岁男孩在卡诺被捕",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A 20-year-old woman and three others have been arrested over the alleged abduction and killing of a 14-year-old boy in Kano"
+    },
+    {
+     "fact": "警方称嫌疑人被指策划杀害同夫妻子的四名子女，以让其独子成为唯一继承人",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the suspects allegedly planned to eliminate all four children of the woman’s co-wife so that her son would become the sole heir to his father’s properties"
+    },
+    {
+     "fact": "受害者母亲于2026年4月29日报案称其子失踪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the victim’s mother reported his disappearance on April 29, 2026"
+    },
+    {
+     "fact": "男孩据称在九天前被一名嫌疑人诱骗",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "The boy, identified as Mahmoud Auwal, 14, was allegedly lured by one of the suspects nine days earlier"
+    }
+   ],
+   "uncertainties": [
+    "相关绑架、杀害及策划情节均为警方指控，尚未经司法确认",
+    "目前仅有一个来源（Punch）报道，尚缺乏交叉验证",
+    "案件细节来自卡诺州警方声明，独立核实有限",
+    "相关情况尚未证实。"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 78
+  }
+ },
+ "event_id": "EVT_f97bab8cffc7d87d",
+ "disease_event_id": null,
+ "country_code": "NG"
+}

@@ -1,0 +1,127 @@
+{
+ "label": "S1daff3f7",
+ "task_type": "stage4_event_enrichment",
+ "requested_model": "deepseek-v4-flash",
+ "returned_model": "deepseek-flash",
+ "provider_status": "succeeded",
+ "finish_reason": "stop",
+ "thinking_requested": "disabled",
+ "reasoning_tokens": 0,
+ "cache_hit": false,
+ "ai_input_hash": "58527a6bda7c89195c32203707577195910e914dec4386934edf96f124c75850",
+ "tokens": {
+  "input_tokens": 2085,
+  "output_tokens": 566,
+  "total_tokens": 2651
+ },
+ "schema_pass": true,
+ "status": "ok",
+ "safety": {
+  "gate": "PASS",
+  "pre_status": "PASS",
+  "corrections": [],
+  "post_status": null,
+  "publication_eligible": true,
+  "report_input_eligible": true,
+  "manual_review_required": false,
+  "original_ai_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚男子因涉嫌持枪绑架及枪击被美国警方通缉",
+   "summary_zh": "美国费城警方正在通缉一名尼日利亚男子Olunkayode Taiwo，其被指涉嫌持枪绑架一名受害者，并于随后向同一受害者开枪。据Fox Philadelphia报道，费城警察局特别受害者小组请求公众协助寻找仍在逃的Taiwo。警方称涉嫌绑架发生于11月2日晚约10时，枪击发生于11月15日。目前该信息为单一来源报道，相关指控尚未经证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "USA",
+    "admin1": "宾夕法尼亚州",
+    "city": "费城",
+    "site": "West Seybert Street 1500街区及Rugby Street 7600街区",
+    "raw_text": "Philadelphia, United States; 1500 block of West Seybert Street in the 22nd Police District; 7600 block of Rugby Street"
+   },
+   "key_facts": [
+    {
+     "fact": "美国费城警方通缉尼日利亚男子Olunkayode Taiwo",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Nigerian man, Olunkayode Taiwo, is wanted by police in Philadelphia, United States"
+    },
+    {
+     "fact": "Taiwo被指涉嫌持枪绑架一名受害者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over an alleged gunpoint abduction and a subsequent shooting involving the same victim"
+    },
+    {
+     "fact": "涉嫌绑架发生于11月2日晚约10时，地点为West Seybert Street 1500街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the alleged abduction occurred at about 10pm on November 2 on the 1500 block of West Seybert Street in the 22nd Police District"
+    },
+    {
+     "fact": "Taiwo被指于11月15日在Rugby Street 7600街区向同一受害者开枪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Taiwo allegedly fired shots at the same victim on November 15 near her home on the 7600 block of Rugby Street"
+    },
+    {
+     "fact": "费城警察局特别受害者小组请求公众协助寻找仍在逃的Taiwo",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Philadelphia Police Department’s Special Victims Unit disclosed this in a report seeking public assistance to locate Taiwo, who remains at large"
+    }
+   ],
+   "uncertainties": [
+    "相关绑架与枪击指控尚未经证实，仅为警方指控",
+    "信息目前仅来自单一来源（Punch援引Fox Philadelphia），尚缺乏交叉验证",
+    "Taiwo仍在逃，尚未被抓获"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  },
+  "corrected_output": {
+   "source_language": "en",
+   "title_zh": "尼日利亚男子因涉嫌持枪绑架及枪击被美国警方通缉",
+   "summary_zh": "美国费城警方正在通缉一名尼日利亚男子Olunkayode Taiwo，其被指涉嫌持枪绑架一名受害者，并于随后向同一受害者开枪。据Fox Philadelphia报道，费城警察局特别受害者小组请求公众协助寻找仍在逃的Taiwo。警方称涉嫌绑架发生于11月2日晚约10时，枪击发生于11月15日。目前该信息为单一来源报道，相关指控尚未经证实。",
+   "event_type": "crime_kidnapping",
+   "country_iso3": "NGA",
+   "location": {
+    "country_iso3": "USA",
+    "admin1": "宾夕法尼亚州",
+    "city": "费城",
+    "site": "West Seybert Street 1500街区及Rugby Street 7600街区",
+    "raw_text": "Philadelphia, United States; 1500 block of West Seybert Street in the 22nd Police District; 7600 block of Rugby Street"
+   },
+   "key_facts": [
+    {
+     "fact": "美国费城警方通缉尼日利亚男子Olunkayode Taiwo",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "A Nigerian man, Olunkayode Taiwo, is wanted by police in Philadelphia, United States"
+    },
+    {
+     "fact": "Taiwo被指涉嫌持枪绑架一名受害者",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "over an alleged gunpoint abduction and a subsequent shooting involving the same victim"
+    },
+    {
+     "fact": "涉嫌绑架发生于11月2日晚约10时，地点为West Seybert Street 1500街区",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the alleged abduction occurred at about 10pm on November 2 on the 1500 block of West Seybert Street in the 22nd Police District"
+    },
+    {
+     "fact": "Taiwo被指于11月15日在Rugby Street 7600街区向同一受害者开枪",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "Taiwo allegedly fired shots at the same victim on November 15 near her home on the 7600 block of Rugby Street"
+    },
+    {
+     "fact": "费城警察局特别受害者小组请求公众协助寻找仍在逃的Taiwo",
+     "evidence_field": "body_extracted",
+     "evidence_excerpt": "the Philadelphia Police Department’s Special Victims Unit disclosed this in a report seeking public assistance to locate Taiwo, who remains at large"
+    }
+   ],
+   "uncertainties": [
+    "相关绑架与枪击指控尚未经证实，仅为警方指控",
+    "信息目前仅来自单一来源（Punch援引Fox Philadelphia），尚缺乏交叉验证",
+    "Taiwo仍在逃，尚未被抓获"
+   ],
+   "security_relevance": "direct",
+   "classification_confidence": 82
+  }
+ },
+ "event_id": "EVT_770d37a51daff3f7",
+ "disease_event_id": null,
+ "country_code": "NG"
+}
